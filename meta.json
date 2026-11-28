@@ -15,27 +15,27 @@
   12
  ],
  "opp_week": 12,
- "games_in_latest_week": 4,
+ "games_in_latest_week": 5,
  "opp_week_note": "INTENTIONAL: the opponent week follows the schedule clock, not the charted weeks. Every tab must show Wk12 opponents; a sheet showing any other week is stale and must be overwritten with this build, even if that looks like going backwards. Teams yet to play their Monday game keep that opponent under the Wk12 header: none. Teams on bye show BYE with zero rates.",
- "book_games_in_latest_week": 4,
+ "book_games_in_latest_week": 5,
  "forecast": {
   "active": true,
   "reason": "ok",
-  "built_at_utc": "2026-11-28T10:03:46Z",
+  "built_at_utc": "2026-11-28T14:12:07Z",
   "week": 12,
   "norm_only": [
    "disguise",
    "run_blitz"
   ]
  },
- "built_at_utc": "2026-11-28T10:09:05.502031Z",
+ "built_at_utc": "2026-11-28T15:37:16.550569Z",
  "players": 542,
  "defenses": 32,
  "manzone_lookup_cols": 83,
  "def_lookup_cols": 23,
  "fav_cols": 8,
  "align_cols": 4,
- "qbs": 55,
+ "qbs": 56,
  "qb_cols": 122,
  "rbs": 101,
  "rb_cols": 135,

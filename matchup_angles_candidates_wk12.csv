@@ -1,10 +1,10 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,score_agrees,publish,hold_reason,best_for_defence
-12,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,SF,zone YPRR,4.17,1,61,0.339,1.0,180,zone rate,0.822,6,0.873,9 of 10,0.9,,77,0.334,5.17,"Jaxon Smith-Njigba vs zone coverage
+12,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,SF,zone YPRR,4.17,1,61,0.339,1.0,180,zone rate,0.822,6,0.873,9 of 10,0.9,,74,0.334,5.17,"Jaxon Smith-Njigba vs zone coverage
 
 4.17 YPRR (1st of 61 WRs) | 34% TPRR (1st) on 180 routes
 
 SF plays zone on 82% of dropbacks (6th most) and 9 of 10 opponents saw more zone vs SF than in their other games",207,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Drake London,WR,ATL,MIN,zone YPRR,3.2,2,61,0.286,4.0,199,zone rate,0.868,1,0.922,10 of 10,1.0,"MIN missing Isaiah Rodgers (CB, out), Harrison Smith (S, doubt)",94,-0.232,4.69,"Drake London vs zone coverage
+12,zone-beater vs zone-heavy defence,Drake London,WR,ATL,MIN,zone YPRR,3.2,2,61,0.286,4.0,199,zone rate,0.868,1,0.922,10 of 10,1.0,"MIN missing Isaiah Rodgers (CB, out), Harrison Smith (S, doubt)",94,-0.23,4.69,"Drake London vs zone coverage
 
 3.20 YPRR (2nd of 61 WRs) | 29% TPRR (4th) on 199 routes
 
@@ -26,7 +26,7 @@ LAR plays man on 30% of dropbacks (3rd most) and 9 of 11 opponents saw more man 
 1.18 YPRR (6th of 14 TEs) | 14% TPRR (10th) on 73 routes
 
 CLE plays man on 44% of dropbacks (most in the NFL) and 9 of 10 opponents saw more man vs CLE than in their other games",208,2026-11-29 20:20,True,False,False,Matchup Score below 60,True
-12,zone-beater vs zone-heavy defence,George Kittle,TE,SF,SEA,zone YPRR,2.31,2,27,0.236,3.0,144,zone rate,0.858,2,0.846,9 of 10,0.9,,14,-0.523,3.81,"George Kittle vs zone coverage
+12,zone-beater vs zone-heavy defence,George Kittle,TE,SF,SEA,zone YPRR,2.31,2,27,0.236,3.0,144,zone rate,0.858,2,0.846,9 of 10,0.9,,11,-0.523,3.81,"George Kittle vs zone coverage
 
 2.31 YPRR (2nd of 27 TEs) | 24% TPRR (3rd) on 144 routes
 
@@ -41,16 +41,16 @@ NO pressures on 33% of dropbacks (7th lowest) and 9 of 10 opponents were pressur
 +0.34 EPA per dropback (8th of 22 QBs) on 192 dropbacks | -0.29 under pressure
 
 ARI pressures on 30% of dropbacks (2nd lowest) and 8 of 11 opponents were pressured less vs ARI than in their other games",237,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,61,0.208,25.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,40,0.336,2.25,"Tetairoa McMillan vs zone coverage
+12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,61,0.208,25.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,78,0.336,2.25,"Tetairoa McMillan vs zone coverage
 
 2.17 YPRR (15th of 61 WRs) | 21% TPRR (25th) on 226 routes
 
-TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",208,2026-11-30 20:15,True,False,False,Matchup Score below 60,True
-12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,27,0.172,21.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,60,0.276,2.23,"Darren Waller vs zone coverage
+TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",208,2026-11-30 20:15,True,True,True,,True
+12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,27,0.172,21.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,58,0.276,2.23,"Darren Waller vs zone coverage
 
 1.92 YPRR (7th of 27 TEs) | 17% TPRR (21st) on 145 routes
 
-TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",203,2026-11-30 20:15,True,True,True,,False
+TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",203,2026-11-30 20:15,True,False,False,Matchup Score below 60,False
 12,zone-beater vs zone-heavy defence,Chigoziem Okonkwo,TE,WAS,ARI,zone YPRR,1.64,12,27,0.183,15.0,120,zone rate,0.842,3,0.868,10 of 11,0.91,"ARI missing Andrew Wingard (S, out)",93,1.04,2.22,"Chigoziem Okonkwo vs zone coverage
 
 1.64 YPRR (12th of 27 TEs) | 18% TPRR (15th) on 120 routes
@@ -58,7 +58,7 @@ TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone
 ARI plays zone on 84% of dropbacks (3rd most) and 10 of 11 opponents saw more zone vs ARI than in their other games
 
 ARI missing Andrew Wingard (S, out)",248,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,GB,zone YPRR,1.59,13,27,0.187,14.0,150,zone rate,0.806,8,0.833,8 of 11,0.73,,27,-0.838,1.29,"Tyler Higbee vs zone coverage
+12,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,GB,zone YPRR,1.59,13,27,0.187,14.0,150,zone rate,0.806,8,0.833,8 of 11,0.73,,28,-0.838,1.29,"Tyler Higbee vs zone coverage
 
 1.59 YPRR (13th of 27 TEs) | 19% TPRR (14th) on 150 routes
 

@@ -10,12 +10,12 @@ SF plays zone on 82% of dropbacks (6th most) and 9 of 10 opponents saw more zone
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 10 of 10 opponents saw more zone vs MIN than in their other games
 
-MIN missing Isaiah Rodgers (CB, out)",249,2026-11-29 13:00,True,True,True,,True
+MIN missing Isaiah Rodgers (CB, out)",249,2026-11-29 13:00,False,True,False,game already kicked off,True
 12,QB clean pocket vs low-pressure defence,Trevor Lawrence,QB,JAX,TEN,clean-pocket EPA/DB,0.495,1,22,,,227,pressure rate,0.289,1,0.319,9 of 10,0.9,,99,2.645,4.64,"Trevor Lawrence from a clean pocket
 
 +0.49 EPA per dropback (1st of 22 QBs) on 227 dropbacks | -0.34 under pressure
 
-TEN pressures on 29% of dropbacks (lowest in the NFL) and 9 of 10 opponents were pressured less vs TEN than in their other games",245,2026-11-29 13:00,True,True,True,,True
+TEN pressures on 29% of dropbacks (lowest in the NFL) and 9 of 10 opponents were pressured less vs TEN than in their other games",245,2026-11-29 13:00,False,True,False,game already kicked off,True
 12,man-beater vs man-heavy defence,Matthew Golden,WR,GB,LAR,man YPRR,3.38,1,52,0.361,1.0,72,man rate,0.302,3,0.277,9 of 11,0.82,,54,0.089,3.97,"Matthew Golden vs man coverage
 
 3.38 YPRR (1st of 52 WRs) | 36% TPRR (1st) on 72 routes
@@ -35,7 +35,7 @@ SEA plays zone on 86% of dropbacks (2nd most) and 9 of 10 opponents saw more zon
 
 +0.40 EPA per dropback (3rd of 22 QBs) on 286 dropbacks | +0.04 under pressure
 
-NO pressures on 33% of dropbacks (7th lowest) and 9 of 10 opponents were pressured less vs NO than in their other games",231,2026-11-29 13:00,True,True,True,,True
+NO pressures on 33% of dropbacks (7th lowest) and 9 of 10 opponents were pressured less vs NO than in their other games",231,2026-11-29 13:00,False,True,False,game already kicked off,True
 12,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,ARI,clean-pocket EPA/DB,0.336,8,22,,,192,pressure rate,0.298,2,0.341,8 of 11,0.73,,84,1.404,2.53,"Jayden Daniels from a clean pocket
 
 +0.34 EPA per dropback (8th of 22 QBs) on 192 dropbacks | -0.29 under pressure

@@ -1,12 +1,12 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,score_agrees,publish,hold_reason,best_for_defence
-12,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,SF,zone YPRR,4.17,1,61,0.339,1.0,180,zone rate,0.822,6,0.873,9 of 10,0.9,,73,0.336,5.17,"Jaxon Smith-Njigba vs zone coverage
+12,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,SF,zone YPRR,4.17,1,60,0.339,1.0,180,zone rate,0.822,6,0.873,9 of 10,0.9,,72,0.336,5.15,"Jaxon Smith-Njigba vs zone coverage
 
-4.17 YPRR (1st of 61 WRs) | 34% TPRR (1st) on 180 routes
+4.17 YPRR (1st of 60 WRs) | 34% TPRR (1st) on 180 routes
 
 SF plays zone on 82% of dropbacks (6th most) and 9 of 10 opponents saw more zone vs SF than in their other games",207,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Drake London,WR,ATL,MIN,zone YPRR,3.2,2,61,0.286,4.0,199,zone rate,0.868,1,0.922,10 of 10,1.0,,93,-0.228,4.69,"Drake London vs zone coverage
+12,zone-beater vs zone-heavy defence,Drake London,WR,ATL,MIN,zone YPRR,3.2,2,60,0.286,4.0,199,zone rate,0.868,1,0.922,10 of 10,1.0,,93,-0.228,4.68,"Drake London vs zone coverage
 
-3.20 YPRR (2nd of 61 WRs) | 29% TPRR (4th) on 199 routes
+3.20 YPRR (2nd of 60 WRs) | 29% TPRR (4th) on 199 routes
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 10 of 10 opponents saw more zone vs MIN than in their other games",211,2026-11-29 13:00,False,True,False,game already kicked off,True
 12,QB clean pocket vs low-pressure defence,Trevor Lawrence,QB,JAX,TEN,clean-pocket EPA/DB,0.495,1,22,,,227,pressure rate,0.289,1,0.319,9 of 10,0.9,,99,2.645,4.64,"Trevor Lawrence from a clean pocket
@@ -14,7 +14,7 @@ MIN plays zone on 87% of dropbacks (most in the NFL) and 10 of 10 opponents saw 
 +0.49 EPA per dropback (1st of 22 QBs) on 227 dropbacks | -0.34 under pressure
 
 TEN pressures on 29% of dropbacks (lowest in the NFL) and 9 of 10 opponents were pressured less vs TEN than in their other games",245,2026-11-29 13:00,False,True,False,game already kicked off,True
-12,man-beater vs man-heavy defence,Matthew Golden,WR,GB,LAR,man YPRR,3.38,1,52,0.361,1.0,72,man rate,0.302,3,0.277,9 of 11,0.82,,54,0.089,3.97,"Matthew Golden vs man coverage
+12,man-beater vs man-heavy defence,Matthew Golden,WR,GB,LAR,man YPRR,3.38,1,52,0.361,1.0,72,man rate,0.302,3,0.277,9 of 11,0.82,,53,0.089,3.97,"Matthew Golden vs man coverage
 
 3.38 YPRR (1st of 52 WRs) | 36% TPRR (1st) on 72 routes
 
@@ -39,9 +39,9 @@ NO pressures on 33% of dropbacks (7th lowest) and 9 of 10 opponents were pressur
 +0.34 EPA per dropback (8th of 22 QBs) on 192 dropbacks | -0.29 under pressure
 
 ARI pressures on 30% of dropbacks (2nd lowest) and 8 of 11 opponents were pressured less vs ARI than in their other games",237,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,61,0.208,25.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,77,0.339,2.25,"Tetairoa McMillan vs zone coverage
+12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,60,0.208,24.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,76,0.338,2.25,"Tetairoa McMillan vs zone coverage
 
-2.17 YPRR (15th of 61 WRs) | 21% TPRR (25th) on 226 routes
+2.17 YPRR (15th of 60 WRs) | 21% TPRR (24th) on 226 routes
 
 TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",208,2026-11-30 20:15,True,True,True,,True
 12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,27,0.172,21.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,58,0.276,2.23,"Darren Waller vs zone coverage
@@ -56,12 +56,12 @@ TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone
 ARI plays zone on 84% of dropbacks (3rd most) and 10 of 11 opponents saw more zone vs ARI than in their other games
 
 ARI missing Andrew Wingard (S, out)",248,2026-11-29 16:25,True,True,True,,True
-12,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,GB,zone YPRR,1.59,13,27,0.187,14.0,150,zone rate,0.806,8,0.833,8 of 11,0.73,,28,-0.838,1.29,"Tyler Higbee vs zone coverage
+12,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,GB,zone YPRR,1.59,13,27,0.187,14.0,150,zone rate,0.806,8,0.833,8 of 11,0.73,,27,-0.838,1.29,"Tyler Higbee vs zone coverage
 
 1.59 YPRR (13th of 27 TEs) | 19% TPRR (14th) on 150 routes
 
 GB plays zone on 81% of dropbacks (8th most) and 8 of 11 opponents saw more zone vs GB than in their other games",203,2026-11-25 20:00,False,False,False,game already kicked off,True
-12,man-beater vs man-heavy defence,Tucker Kraft,TE,GB,LAR,man YPRR,0.22,14,14,0.079,14.0,63,man rate,0.302,3,0.277,9 of 11,0.82,,35,-0.584,0.57,"Tucker Kraft vs man coverage
+12,man-beater vs man-heavy defence,Tucker Kraft,TE,GB,LAR,man YPRR,0.22,14,14,0.079,14.0,63,man rate,0.302,3,0.277,9 of 11,0.82,,34,-0.584,0.57,"Tucker Kraft vs man coverage
 
 0.22 YPRR (14th of 14 TEs) | 8% TPRR (14th) on 63 routes
 

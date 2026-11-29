@@ -1,23 +1,11 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,score_agrees,publish,best_for_defence
-12,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,SF,zone YPRR,4.17,1,60,0.339,1.0,180,zone rate,0.822,6,0.873,9 of 10,0.9,,72,0.336,5.15,"Jaxon Smith-Njigba vs zone coverage
-
-4.17 YPRR (1st of 60 WRs) | 34% TPRR (1st) on 180 routes
-
-SF plays zone on 82% of dropbacks (6th most) and 9 of 10 opponents saw more zone vs SF than in their other games",207,2026-11-29 16:25,True,True,True,True
-12,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,ARI,clean-pocket EPA/DB,0.336,8,22,,,192,pressure rate,0.298,2,0.341,8 of 11,0.73,,84,1.404,2.53,"Jayden Daniels from a clean pocket
-
-+0.34 EPA per dropback (8th of 22 QBs) on 192 dropbacks | -0.29 under pressure
-
-ARI pressures on 30% of dropbacks (2nd lowest) and 8 of 11 opponents were pressured less vs ARI than in their other games",237,2026-11-29 16:25,True,True,True,True
 12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,60,0.208,24.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,76,0.338,2.25,"Tetairoa McMillan vs zone coverage
 
 2.17 YPRR (15th of 60 WRs) | 21% TPRR (24th) on 226 routes
 
 TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",208,2026-11-30 20:15,True,True,True,True
-12,zone-beater vs zone-heavy defence,Chigoziem Okonkwo,TE,WAS,ARI,zone YPRR,1.64,12,27,0.183,15.0,120,zone rate,0.842,3,0.868,10 of 11,0.91,"ARI missing Andrew Wingard (S, out)",93,1.04,2.22,"Chigoziem Okonkwo vs zone coverage
+12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,26,0.172,20.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,62,0.294,2.24,"Darren Waller vs zone coverage
 
-1.64 YPRR (12th of 27 TEs) | 18% TPRR (15th) on 120 routes
+1.92 YPRR (7th of 26 TEs) | 17% TPRR (20th) on 145 routes
 
-ARI plays zone on 84% of dropbacks (3rd most) and 10 of 11 opponents saw more zone vs ARI than in their other games
-
-ARI missing Andrew Wingard (S, out)",248,2026-11-29 16:25,True,True,True,True
+TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",203,2026-11-30 20:15,True,True,True,False

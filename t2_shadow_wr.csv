@@ -32,6 +32,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 61100,DeVonta Smith,PHI,WR,6,1.0,17.0,0.0,Will Lee III,0.375,0.464,0.161,0.0,DAL
 129604,Roman Wilson,PIT,WR,7,1.0,13.0,0.0,Marcus Jones,0.238,0.293,0.47,0.0,DEN
 11873,Mack Hollins,NE,WR,6,1.0,15.0,0.0,Asante Samuel Jr.,0.195,0.535,0.27,0.0,LAC
+123101,Savion Williams,GB,WR,6,1.0,10.0,0.0,Roger McCreary,0.259,0.129,0.597,0.014,LAR
 77965,Tutu Atwell,LAR,WR,8,1.0,10.0,0.0,Kalen King,0.188,0.203,0.609,0.0,GB
 12087,Tim Patrick,NYJ,WR,4,1.0,15.0,0.0,Charles Woods,0.361,0.426,0.164,0.049,MIA
 162481,Denzel Boston,CLE,WR,10,1.0,,,Joshua Williams,0.478,0.424,0.097,0.0,LV
@@ -140,7 +141,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 97400,John Metchie III,CAR,WR,9,0.0,15.0,0.0,,0.178,0.283,0.539,0.0,TB
 122730,Jordan Watkins,SF,WR,8,0.0,4.0,0.0,,0.324,0.412,0.264,0.0,SEA
 44920,Olamide Zaccheaus,ATL,WR,9,0.0,16.0,0.0,,0.113,0.191,0.695,0.0,MIN
-123101,Savion Williams,GB,WR,6,0.0,10.0,0.0,,0.259,0.129,0.597,0.014,LAR
 48274,Deebo Samuel,SF,WR,7,0.0,16.0,0.0,,0.241,0.321,0.438,0.0,SEA
 84425,Brycen Tremayne,CAR,WR,10,0.0,16.0,0.0,,0.378,0.326,0.296,0.0,TB
 42388,Noah Fant,NO,TE,9,0.0,15.0,0.0,,0.054,0.038,0.215,0.692,CIN

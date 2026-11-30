@@ -1,7 +1,2 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
-ARI,Andrew Wingard,S,0.74,out,0.0,0.8,reserve,False
 CAR,Pat Jones II,EDGE,0.72,out,0.0,0.8,out,False
-LAC,Daiyan Henley,LB,0.63,out,0.0,0.8,out,False
-LAC,Akheem Mesidor,EDGE,0.55,out,0.0,0.82,out,False
-LAC,Tarheeb Still,CB,0.75,out,0.0,0.82,out,False
-WAS,Amik Robertson,CB,0.76,out,0.0,0.82,out,False

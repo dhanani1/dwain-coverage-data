@@ -1,10 +1,10 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,score_agrees,publish,best_for_defence
-12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,60,0.208,24.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,76,0.338,2.25,"Tetairoa McMillan vs zone coverage
+12,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,TB,zone YPRR,2.17,15,60,0.208,24.0,226,zone rate,0.829,4,0.844,7 of 10,0.7,,77,0.34,2.25,"Tetairoa McMillan vs zone coverage
 
 2.17 YPRR (15th of 60 WRs) | 21% TPRR (24th) on 226 routes
 
 TB plays zone on 83% of dropbacks (4th most) and 7 of 10 opponents saw more zone vs TB than in their other games",208,2026-11-30 20:15,True,True,True,True
-12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,26,0.172,20.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,62,0.294,2.24,"Darren Waller vs zone coverage
+12,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,TB,zone YPRR,1.92,7,26,0.172,20.0,145,zone rate,0.829,4,0.844,7 of 10,0.7,,61,0.294,2.24,"Darren Waller vs zone coverage
 
 1.92 YPRR (7th of 26 TEs) | 17% TPRR (20th) on 145 routes
 

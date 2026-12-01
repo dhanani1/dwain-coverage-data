@@ -20,7 +20,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 55717,Marcus Jones,NE,Sometimes,Slot,Yes,11,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.085,0.19,0.725,BUF
 100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,11,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.006,0.987,MIA
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,11,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.004,0.007,0.989,CHI
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,11,2,11.0,1.0,"Savion Williams, Kendrick Bourne, Christian Kirk",0.215,0.231,0.554,ATL
 49335,Carlton Davis III,NE,Sometimes,Both sides,No,5,1,17.0,2.0,"Rashid Shaheed, Isaiah Bond, D.K. Metcalf",0.59,0.388,0.022,BUF
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,KC
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,4,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.642,0.358,0.0,SF
@@ -34,6 +33,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 144980,Justin Walley,IND,Sometimes,Outside + slot,No,10,1,,,Nico Collins,0.299,0.117,0.583,BYE
 72191,Trent McDuffie,LAR,Sometimes,Both sides,No,8,1,13.0,1.0,"Malik Nabers, Amon-Ra St. Brown",0.455,0.378,0.167,KC
 157129,Davison Igbinosun,BUF,No,Both sides,,11,1,,,,0.529,0.436,0.035,NE
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,11,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.215,0.231,0.554,ATL
 34057,Mike Hughes,ATL,Sometimes,Both sides,,11,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.474,0.337,0.189,DET
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,CHI
 49564,Rock Ya-Sin,DET,Sometimes,Both sides,,9,0,15.0,2.0,"D.K. Metcalf, A.J. Brown",0.537,0.41,0.053,ATL

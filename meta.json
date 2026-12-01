@@ -28,8 +28,8 @@
    "run_blitz"
   ]
  },
- "built_at_utc": "2026-12-01T23:24:20.206433Z",
- "players": 552,
+ "built_at_utc": "2026-12-01T23:37:53.794017Z",
+ "players": 551,
  "defenses": 32,
  "manzone_lookup_cols": 83,
  "def_lookup_cols": 23,
@@ -39,6 +39,6 @@
  "qb_cols": 122,
  "rbs": 101,
  "rb_cols": 135,
- "manzone_rows": 548,
+ "manzone_rows": 547,
  "manzone_cols": 80
 }

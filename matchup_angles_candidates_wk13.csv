@@ -1,10 +1,10 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-13,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,3,55,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,15,-1.082,4.27,"CeeDee Lamb vs zone coverage
+13,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,3,55,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,14,-1.082,4.27,"CeeDee Lamb vs zone coverage
 
 3.12 YPRR (3rd of 55 WRs) | 33% TPRR (1st) on 263 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",203,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,14,0.278,1.0,54,man rate,0.26,6,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",73,-0.059,3.8,"George Kittle vs man coverage
+13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,14,0.278,1.0,54,man rate,0.26,6,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",74,-0.059,3.8,"George Kittle vs man coverage
 
 3.26 YPRR (1st of 14 TEs) | 28% TPRR (1st) on 54 routes
 
@@ -28,7 +28,7 @@ MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw 
 ARI plays zone on 85% of dropbacks (3rd most) and 11 of 12 opponents saw more zone vs ARI than in their other games
 
 ARI missing Andrew Wingard (S, out)",242,2026-12-06 16:05,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,7,23,0.165,16.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,38,-0.247,3.25,"Darren Waller vs zone coverage
+13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,7,23,0.165,16.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,39,-0.247,3.25,"Darren Waller vs zone coverage
 
 1.85 YPRR (7th of 23 TEs) | 16% TPRR (16th) on 158 routes
 
@@ -43,14 +43,14 @@ TEN pressures on 28% of dropbacks (lowest in the NFL) and 10 of 11 opponents wer
 2.22 YPRR (14th of 55 WRs) | 24% TPRR (13th) on 261 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",208,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,False
-13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,2.11,2,14,0.175,6.0,57,man rate,0.302,3,0.293,9 of 11,0.82,"LAR missing Kamren Curl (S, doubt)",54,-0.448,3.08,"Travis Kelce vs man coverage
+13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,2.11,2,14,0.175,6.0,57,man rate,0.302,3,0.293,9 of 11,0.82,"LAR missing Kamren Curl (S, doubt)",55,-0.448,3.08,"Travis Kelce vs man coverage
 
 2.11 YPRR (2nd of 14 TEs) | 18% TPRR (6th) on 57 routes
 
 LAR plays man on 30% of dropbacks (3rd most) and 9 of 11 opponents saw more man vs LAR than in their other games
 
 LAR missing Kamren Curl (S, doubt)",235,2026-12-03 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,23,0.228,3.0,184,zone rate,0.813,7,0.825,9 of 11,0.82,,68,-0.101,2.73,"Isaiah Likely vs zone coverage
+13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,23,0.228,3.0,184,zone rate,0.813,7,0.825,9 of 11,0.82,,69,-0.101,2.73,"Isaiah Likely vs zone coverage
 
 2.15 YPRR (4th of 23 TEs) | 23% TPRR (3rd) on 184 routes
 
@@ -65,7 +65,7 @@ SF plays zone on 81% of dropbacks (7th most) and 9 of 11 opponents saw more zone
 2.28 YPRR (12th of 55 WRs) | 26% TPRR (10th) on 274 routes
 
 GB plays zone on 81% of dropbacks (8th most) and 8 of 11 opponents saw more zone vs GB than in their other games",202,2026-12-06 13:00,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.47,11,47,0.177,34.0,62,man rate,0.256,8,0.302,7 of 11,0.64,,66,-0.472,1.88,"Konata Mumpfield vs man coverage
+13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.47,11,47,0.177,34.0,62,man rate,0.256,8,0.302,7 of 11,0.64,,72,-0.472,1.88,"Konata Mumpfield vs man coverage
 
 2.47 YPRR (11th of 47 WRs) | 18% TPRR (34th) on 62 routes
 

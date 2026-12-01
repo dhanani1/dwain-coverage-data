@@ -1,0 +1,28 @@
+week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
+13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,14,0.278,1.0,54,man rate,0.26,6,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",64,-0.05,3.81,"George Kittle vs man coverage
+
+3.26 YPRR (1st of 14 TEs) | 28% TPRR (1st) on 54 routes
+
+NYG plays man on 26% of dropbacks (6th most) and 8 of 11 opponents saw more man vs NYG than in their other games
+
+NYG missing Greg Newsome II (CB, out)",239,2026-12-06 13:00,True,True,True,True,ready,True
+13,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,TEN,clean-pocket EPA/DB,0.328,10,19,,,216,pressure rate,0.283,1,0.337,10 of 11,0.91,,99,2.664,3.14,"Jayden Daniels from a clean pocket
+
++0.33 EPA per dropback (10th of 19 QBs) on 216 dropbacks | -0.34 under pressure
+
+TEN pressures on 28% of dropbacks (lowest in the NFL) and 10 of 11 opponents were pressured less vs TEN than in their other games",246,2026-12-06 13:00,True,True,True,True,ready,True
+13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.16,4,23,0.23,3.0,183,zone rate,0.813,7,0.836,10 of 11,0.91,,60,-0.082,2.93,"Isaiah Likely vs zone coverage
+
+2.16 YPRR (4th of 23 TEs) | 23% TPRR (3rd) on 183 routes
+
+SF plays zone on 81% of dropbacks (7th most) and 10 of 11 opponents saw more zone vs SF than in their other games",203,2026-12-06 13:00,True,True,True,True,ready,True
+13,zone-beater vs zone-heavy defence,Malik Nabers,WR,NYG,SF,zone YPRR,2.24,12,56,0.283,6.0,198,zone rate,0.813,7,0.836,10 of 11,0.91,,85,0.263,2.61,"Malik Nabers vs zone coverage
+
+2.24 YPRR (12th of 56 WRs) | 28% TPRR (6th) on 198 routes
+
+SF plays zone on 81% of dropbacks (7th most) and 10 of 11 opponents saw more zone vs SF than in their other games",203,2026-12-06 13:00,True,True,True,True,ready,False
+13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.47,11,47,0.177,34.0,62,man rate,0.256,8,0.302,7 of 11,0.64,,60,-0.465,1.88,"Konata Mumpfield vs man coverage
+
+2.47 YPRR (11th of 47 WRs) | 18% TPRR (34th) on 62 routes
+
+KC plays man on 26% of dropbacks (8th most) and 7 of 11 opponents saw more man vs KC than in their other games",203,2026-12-03 20:15,True,True,True,True,ready,True

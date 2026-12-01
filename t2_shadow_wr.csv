@@ -11,15 +11,14 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 63707,Rashid Shaheed,SEA,WR,9,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.347,0.383,0.27,0.0,DAL
 48236,Darnell Mooney,NYG,WR,11,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.235,0.554,0.0,SF
 151069,Malachi Fields,NYG,WR,11,2.0,,,"Tariq Woolen, Jaylen Watson",0.433,0.357,0.21,0.0,SF
-146760,Brian Thomas Jr.,JAX,WR,11,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.388,0.306,0.306,0.0,CHI
 8642,Mike Evans,SF,WR,8,1.0,8.0,3.0,"Josh Jobe, Rasul Douglas, Sauce Gardner, Derek Stingley Jr.",0.431,0.377,0.192,0.0,NYG
 84470,Amon-Ra St. Brown,DET,WR,11,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.264,0.267,0.466,0.003,ATL
+145055,Emeka Egbuka,TB,WR,9,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.281,0.417,0.299,0.003,LAC
 123085,Quentin Johnston,LAC,WR,10,1.0,14.0,2.0,"Christian Gonzalez, Adoree' Jackson, Pat Surtain II",0.439,0.297,0.264,0.0,TB
-145055,Emeka Egbuka,TB,WR,8,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.246,0.421,0.329,0.004,CAR
 101735,Wan'Dale Robinson,TEN,WR,9,1.0,16.0,2.0,"Myles Harden, Amik Robertson, Reddy Steward",0.115,0.127,0.758,0.0,WAS
 124087,Kayshon Boutte,HOU,WR,10,1.0,14.0,2.0,"Maxwell Hairston, Rasul Douglas, Jack Jones",0.262,0.463,0.275,0.0,PIT
 84355,Chris Olave,NO,WR,11,1.0,16.0,1.0,"DJ Turner II, Christian Benford",0.373,0.359,0.268,0.0,GB
-158735,Tetairoa McMillan,CAR,WR,10,1.0,17.0,1.0,"Pat Surtain II, A.J. Terrell",0.412,0.315,0.272,0.0,TB
+158735,Tetairoa McMillan,CAR,WR,11,1.0,17.0,1.0,"Pat Surtain II, A.J. Terrell",0.414,0.308,0.278,0.0,MIN
 129758,Jaxon Smith-Njigba,SEA,WR,11,1.0,17.0,1.0,"Christian Gonzalez, A.J. Terrell",0.38,0.348,0.272,0.0,DAL
 97405,Garrett Wilson,NYJ,WR,11,1.0,7.0,1.0,"Christian Gonzalez, Pat Surtain II",0.402,0.371,0.227,0.0,BYE
 61103,Jerry Jeudy,CLE,WR,11,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.324,0.385,0.291,0.0,CIN
@@ -44,6 +43,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 148151,Bryce Lance,NO,WR,11,1.0,,,Asante Samuel Jr.,0.371,0.378,0.251,0.0,GB
 156321,Chris Bell,MIA,WR,10,1.0,,,DJ Turner II,0.428,0.358,0.214,0.0,DEN
 156395,Omar Cooper Jr.,NYJ,WR,6,1.0,,,Marcus Jones,0.241,0.161,0.598,0.0,BYE
+146760,Brian Thomas Jr.,JAX,WR,11,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.388,0.306,0.306,0.0,CHI
 48164,Courtland Sutton,DEN,WR,11,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.391,0.349,0.26,0.0,MIA
 48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,BUF
 109811,Andrei Iosivas,CIN,WR,3,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.265,0.25,0.485,0.0,CLE
@@ -59,9 +59,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 129918,Chimere Dike,TEN,WR,11,0.0,17.0,2.0,"Upton Stout, Marcus Jones",0.308,0.32,0.36,0.012,WAS
 102585,Xavier Smith,LAR,WR,5,0.0,14.0,2.0,"Devon Witherspoon, Upton Stout",0.247,0.117,0.636,0.0,KC
 47468,Jakobi Meyers,JAX,WR,11,0.0,16.0,1.0,Riley Moss,0.285,0.411,0.304,0.0,CHI
+143068,Jalen Coker,CAR,WR,10,0.0,11.0,1.0,Jarvis Brownlee Jr.,0.293,0.271,0.436,0.0,MIN
 157170,Luther Burden III,CHI,WR,11,0.0,15.0,1.0,Cooper DeJean,0.273,0.193,0.533,0.0,JAX
 11028,Kalif Raymond,CHI,WR,11,0.0,14.0,1.0,Fabian Moreau,0.241,0.299,0.457,0.003,JAX
-143068,Jalen Coker,CAR,WR,9,0.0,11.0,1.0,Jarvis Brownlee Jr.,0.297,0.255,0.448,0.0,TB
 129799,Parker Washington,JAX,WR,10,0.0,16.0,1.0,Kenny Moore II,0.277,0.228,0.491,0.003,CHI
 144949,Keon Coleman,BUF,WR,11,0.0,13.0,1.0,A.J. Terrell,0.319,0.398,0.251,0.032,NE
 84088,Jaylen Waddle,DEN,WR,11,0.0,16.0,1.0,Maxwell Hairston,0.273,0.353,0.375,0.0,MIA
@@ -70,10 +70,10 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 145598,Konata Mumpfield,LAR,WR,11,0.0,16.0,1.0,A.J. Terrell,0.303,0.338,0.359,0.0,KC
 146712,Adonai Mitchell,NYJ,WR,8,0.0,16.0,1.0,Mike Hughes,0.406,0.393,0.192,0.009,BYE
 145056,Marvin Harrison Jr.,HOU,WR,8,0.0,12.0,1.0,L'Jarius Sneed,0.478,0.351,0.171,0.0,PIT
+123709,Tez Johnson,TB,WR,11,0.0,16.0,1.0,Amik Robertson,0.374,0.239,0.387,0.0,LAC
 48262,Calvin Ridley,TEN,WR,10,0.0,7.0,1.0,Pat Surtain II,0.346,0.484,0.17,0.0,WAS
 146567,Troy Franklin,DEN,WR,11,0.0,17.0,1.0,Kenny Moore II,0.318,0.248,0.42,0.013,MIA
 125155,Jaylin Noel,HOU,WR,7,0.0,17.0,1.0,Upton Stout,0.184,0.102,0.714,0.0,PIT
-123709,Tez Johnson,TB,WR,10,0.0,16.0,1.0,Amik Robertson,0.378,0.224,0.399,0.0,CAR
 48229,Terry McLaurin,WAS,WR,5,0.0,10.0,1.0,Paulson Adebo,0.432,0.341,0.227,0.0,TEN
 128232,Tory Horton,SEA,WR,10,0.0,8.0,1.0,Kindle Vildor,0.304,0.393,0.304,0.0,DAL
 29049,Michael Pittman Jr.,PIT,WR,4,0.0,17.0,1.0,Pat Surtain II,0.343,0.407,0.25,0.0,HOU
@@ -88,19 +88,19 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 163104,Harold Fannin Jr.,CLE,TE,11,0.0,16.0,0.0,,0.079,0.076,0.379,0.466,CIN
 101106,Tre Tucker,LV,WR,12,0.0,17.0,0.0,,0.363,0.39,0.247,0.0,BYE
 83955,Isaiah Likely,NYG,TE,11,0.0,14.0,0.0,,0.059,0.081,0.764,0.096,SF
+11839,Chris Godwin,TB,WR,11,0.0,9.0,0.0,,0.254,0.209,0.537,0.0,LAC
 10657,Laquon Treadwell,IND,WR,12,0.0,4.0,0.0,,0.426,0.41,0.164,0.0,BYE
 122906,Michael Mayer,LV,TE,12,0.0,13.0,0.0,,0.043,0.036,0.222,0.699,BYE
+61071,Cade Otton,TB,TE,11,0.0,16.0,0.0,,0.056,0.108,0.389,0.448,LAC
 84296,Rashod Bateman,BAL,WR,12,0.0,13.0,0.0,,0.326,0.373,0.298,0.003,BYE
 101690,Sam LaPorta,DET,TE,11,0.0,9.0,0.0,,0.056,0.065,0.382,0.497,ATL
 104034,Tucker Kraft,GB,TE,11,0.0,8.0,0.0,,0.063,0.041,0.33,0.565,NO
 11824,Cooper Kupp,SEA,WR,11,0.0,16.0,0.0,,0.274,0.223,0.503,0.0,DAL
-11839,Chris Godwin,TB,WR,10,0.0,9.0,0.0,,0.271,0.211,0.518,0.0,CAR
 7844,Travis Kelce,KC,TE,11,0.0,17.0,0.0,,0.104,0.111,0.332,0.453,LAR
 158540,Colston Loveland,CHI,TE,11,0.0,16.0,0.0,,0.134,0.114,0.295,0.456,JAX
 129433,AJ Barner,SEA,TE,11,0.0,17.0,0.0,,0.03,0.047,0.27,0.652,DAL
 129798,Tyler Warren,IND,TE,10,0.0,17.0,0.0,,0.066,0.076,0.483,0.376,BYE
 9579,Stefon Diggs,WAS,WR,10,0.0,17.0,0.0,,0.164,0.196,0.64,0.0,TEN
-61071,Cade Otton,TB,TE,10,0.0,16.0,0.0,,0.049,0.119,0.409,0.423,CAR
 84085,Pat Freiermuth,PIT,TE,11,0.0,17.0,0.0,,0.049,0.049,0.685,0.217,HOU
 47304,Dalton Schultz,HOU,TE,11,0.0,17.0,0.0,,0.064,0.089,0.425,0.421,PIT
 47436,Mark Andrews,BAL,TE,12,0.0,17.0,0.0,,0.125,0.104,0.486,0.286,BYE
@@ -109,6 +109,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 172430,Isaac TeSlaa,DET,WR,11,0.0,17.0,0.0,,0.366,0.272,0.351,0.011,ATL
 122676,Tre Harris,LAC,WR,10,0.0,17.0,0.0,,0.28,0.31,0.41,0.0,TB
 84375,Jahan Dotson,ATL,WR,10,0.0,17.0,0.0,,0.354,0.412,0.235,0.0,DET
+9637,Darren Waller,CAR,TE,11,0.0,9.0,0.0,,0.125,0.121,0.559,0.195,MIN
 84000,Chigoziem Okonkwo,WAS,TE,9,0.0,17.0,0.0,,0.062,0.094,0.523,0.32,TEN
 101694,Brenton Strange,JAX,TE,11,0.0,12.0,0.0,,0.094,0.098,0.32,0.488,CHI
 146715,Brock Bowers,LV,TE,8,0.0,12.0,0.0,,0.188,0.212,0.455,0.145,BYE
@@ -117,7 +118,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 100632,Puka Nacua,LAR,WR,7,0.0,16.0,0.0,,0.268,0.456,0.272,0.004,KC
 10744,Tyler Higbee,LAR,TE,11,0.0,10.0,0.0,,0.101,0.089,0.304,0.506,KC
 11778,Evan Engram,DEN,TE,11,0.0,16.0,0.0,,0.066,0.058,0.386,0.49,MIA
-9637,Darren Waller,CAR,TE,10,0.0,9.0,0.0,,0.118,0.118,0.567,0.197,TB
 144726,Gunnar Helm,TEN,TE,11,0.0,16.0,0.0,,0.047,0.047,0.609,0.296,WAS
 40912,T.J. Hockenson,MIN,TE,10,0.0,15.0,0.0,,0.075,0.057,0.445,0.423,CAR
 10669,Hunter Henry,NE,TE,11,0.0,17.0,0.0,,0.018,0.096,0.468,0.417,BUF
@@ -128,12 +128,12 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 61081,Jake Ferguson,DAL,TE,9,0.0,17.0,0.0,,0.024,0.057,0.51,0.41,SEA
 48027,Jauan Jennings,MIN,WR,8,0.0,15.0,0.0,,0.226,0.207,0.567,0.0,CAR
 157122,Mason Taylor,NYJ,TE,10,0.0,13.0,0.0,,0.039,0.029,0.413,0.519,BYE
+84025,Tommy Tremble,CAR,TE,11,0.0,17.0,0.0,,0.039,0.059,0.377,0.525,MIN
 144046,Oronde Gadsden II,LAC,TE,11,0.0,15.0,0.0,,0.109,0.184,0.333,0.373,TB
 124030,Ladd McConkey,LAC,WR,8,0.0,16.0,0.0,,0.238,0.286,0.466,0.011,TB
 128374,Kyle Williams,NE,WR,11,0.0,17.0,0.0,,0.606,0.319,0.074,0.0,BUF
 99711,Dontayvion Wicks,PHI,WR,6,0.0,14.0,0.0,,0.378,0.33,0.292,0.0,ARI
 144886,Tai Felton,MIN,WR,8,0.0,5.0,0.0,,0.398,0.337,0.265,0.0,CAR
-84025,Tommy Tremble,CAR,TE,10,0.0,17.0,0.0,,0.033,0.039,0.378,0.55,TB
 144800,Pat Bryant,DEN,WR,7,0.0,15.0,0.0,,0.197,0.272,0.532,0.0,MIA
 35883,Dawson Knox,BUF,TE,11,0.0,17.0,0.0,,0.058,0.081,0.285,0.576,NE
 124044,Darnell Washington,PIT,TE,11,0.0,16.0,0.0,,0.035,0.035,0.298,0.632,HOU
@@ -141,21 +141,21 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 60878,Noah Gray,KC,TE,11,0.0,16.0,0.0,,0.072,0.102,0.319,0.506,LAR
 42388,Noah Fant,NO,TE,10,0.0,15.0,0.0,,0.068,0.043,0.248,0.64,GB
 48274,Deebo Samuel,SF,WR,8,0.0,16.0,0.0,,0.244,0.306,0.45,0.0,NYG
+97400,John Metchie III,CAR,WR,10,0.0,15.0,0.0,,0.171,0.278,0.551,0.0,MIN
 44920,Olamide Zaccheaus,ATL,WR,10,0.0,16.0,0.0,,0.124,0.203,0.673,0.0,DET
-97400,John Metchie III,CAR,WR,9,0.0,15.0,0.0,,0.178,0.283,0.539,0.0,TB
 122730,Jordan Watkins,SF,WR,8,0.0,4.0,0.0,,0.324,0.412,0.264,0.0,NYG
 60917,Charlie Kolar,LAC,TE,9,0.0,17.0,0.0,,0.058,0.095,0.241,0.606,TB
+84425,Brycen Tremayne,CAR,WR,11,0.0,16.0,0.0,,0.38,0.321,0.299,0.0,MIN
 146771,Jack Bech,LV,WR,8,0.0,15.0,0.0,,0.175,0.248,0.577,0.0,BYE
 145773,Devontez Walker,BAL,WR,11,0.0,9.0,0.0,,0.353,0.309,0.338,0.0,BYE
-84425,Brycen Tremayne,CAR,WR,10,0.0,16.0,0.0,,0.378,0.326,0.296,0.0,TB
 141521,Efton Chism III,NE,WR,10,0.0,6.0,0.0,,0.252,0.382,0.351,0.015,BUF
 98027,Elijah Higgins,ARI,TE,12,0.0,17.0,0.0,,0.147,0.109,0.233,0.512,PHI
+147486,Mitchell Evans,CAR,TE,11,0.0,17.0,0.0,,0.055,0.071,0.236,0.638,MIN
 52266,Colby Parkinson,LAR,TE,9,0.0,15.0,0.0,,0.04,0.088,0.128,0.744,KC
 47259,Drew Sample,CIN,TE,11,0.0,17.0,0.0,,0.008,0.024,0.073,0.894,CLE
 84424,Simi Fehoko,ARI,WR,8,0.0,4.0,0.0,,0.306,0.455,0.24,0.0,PHI
 77986,Dyami Brown,WAS,WR,7,0.0,13.0,0.0,,0.398,0.331,0.271,0.0,TEN
 163442,Jalen Royals,KC,WR,10,0.0,4.0,0.0,,0.386,0.307,0.254,0.053,LAR
-147486,Mitchell Evans,CAR,TE,10,0.0,17.0,0.0,,0.053,0.08,0.239,0.628,TB
 60994,Brock Wright,DET,TE,11,0.0,11.0,0.0,,0.067,0.029,0.173,0.731,ATL
 61448,Cody White,MIN,WR,11,0.0,9.0,0.0,,0.452,0.308,0.24,0.0,CAR
 99697,Davis Allen,LAR,TE,11,0.0,17.0,0.0,,0.087,0.136,0.136,0.641,KC
@@ -201,9 +201,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 170362,KC Concepcion,CLE,WR,11,0.0,,,,0.194,0.186,0.62,0.0,CIN
 156241,Antonio Williams,WAS,WR,11,0.0,,,,0.296,0.286,0.418,0.0,TEN
 170273,Carnell Tate,TEN,WR,9,0.0,,,,0.399,0.347,0.254,0.0,WAS
+187922,Ted Hurst,TB,WR,11,0.0,,,,0.416,0.292,0.292,0.0,LAC
 157740,Caleb Douglas,MIA,WR,8,0.0,,,,0.319,0.474,0.207,0.0,DEN
 143800,Dohnte Meyers,CIN,WR,11,0.0,,,,0.223,0.191,0.586,0.0,CLE
-187922,Ted Hurst,TB,WR,10,0.0,,,,0.432,0.267,0.301,0.0,CAR
 174132,Kenyon Sadiq,NYJ,TE,12,0.0,,,,0.062,0.097,0.438,0.403,BYE
 176638,Ja'Kobi Lane,BAL,WR,8,0.0,,,,0.41,0.37,0.22,0.0,BYE
 160756,Kevin Coleman Jr.,MIA,WR,11,0.0,,,,0.314,0.284,0.396,0.006,DEN

@@ -1,1 +1,1 @@
-{"ok": true, "at_utc": "2026-11-30T23:26:40.361820+00:00", "week": 13}
+{"ok": false, "at_utc": "2026-12-01T06:20:12.145793+00:00", "error": "01:20:05 loading plays\n01:20:07 loading offense\n01:20:11 schedule clock: opponent week 13\nCHART COVERAGE HELD for Week 13: {'missing_finals': ['2026_12_CAR_TB'], 'missing_charts': [], 'pending_late': []}"}

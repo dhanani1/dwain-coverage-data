@@ -21,14 +21,14 @@
  "forecast": {
   "active": true,
   "reason": "ok",
-  "built_at_utc": "2026-12-02T15:09:19Z",
+  "built_at_utc": "2026-12-02T18:16:49Z",
   "week": 13,
   "norm_only": [
    "disguise",
    "run_blitz"
   ]
  },
- "built_at_utc": "2026-12-02T15:24:41.979746Z",
+ "built_at_utc": "2026-12-02T18:18:46.861667Z",
  "players": 551,
  "defenses": 32,
  "manzone_lookup_cols": 83,

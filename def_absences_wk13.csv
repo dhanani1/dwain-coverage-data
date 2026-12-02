@@ -1,6 +1,8 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 ARI,Andrew Wingard,S,0.5,out,0.0,0.8,reserve,False
 CAR,Pat Jones II,EDGE,0.54,out,0.05,0.8,out,True
+DET,Derrick Moore,EDGE,0.74,out,0.29,0.92,listed,True
+DET,Malcolm Rodriguez,LB,0.79,out,0.3,0.93,listed,True
 LAC,Tarheeb Still,CB,0.53,limited,1.0,0.82,healthy,False
 NYG,Greg Newsome II,CB,0.52,out,0.0,0.8,reserve,False
 WAS,Amik Robertson,CB,0.52,limited,1.0,0.82,healthy,False

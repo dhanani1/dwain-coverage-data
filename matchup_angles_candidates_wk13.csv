@@ -4,14 +4,14 @@ week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,t
 3.12 YPRR (4th of 55 WRs) | 33% TPRR (1st) on 263 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",203,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,15,0.278,1.0,54,man rate,0.26,6,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",68,-0.086,3.87,"George Kittle vs man coverage
+13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,15,0.278,1.0,54,man rate,0.26,6,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",68,-0.087,3.87,"George Kittle vs man coverage
 
 3.26 YPRR (1st of 15 TEs) | 28% TPRR (1st) on 54 routes
 
 NYG plays man on 26% of dropbacks (6th most) and 8 of 11 opponents saw more man vs NYG than in their other games
 
 NYG missing Greg Newsome II (CB, out)",239,2026-12-06 13:00,True,True,True,True,,ready,True
-13,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,MIN,zone YPRR,2.32,11,55,0.217,17.0,244,zone rate,0.869,1,0.923,11 of 11,1.0,,56,-0.352,3.53,"Tetairoa McMillan vs zone coverage
+13,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,MIN,zone YPRR,2.32,11,55,0.217,17.0,244,zone rate,0.869,1,0.923,11 of 11,1.0,,56,-0.353,3.53,"Tetairoa McMillan vs zone coverage
 
 2.32 YPRR (11th of 55 WRs) | 22% TPRR (17th) on 244 routes
 
@@ -21,34 +21,34 @@ MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw 
 2.30 YPRR (12th of 55 WRs) | 18% TPRR (28th) on 193 routes
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",212,2026-12-06 16:25,True,True,False,False,Matchup Score below 60,ready,False
-13,zone-beater vs zone-heavy defence,DeVonta Smith,WR,PHI,ARI,zone YPRR,2.41,10,55,0.3,3.0,120,zone rate,0.848,3,0.894,11 of 12,0.92,"ARI missing Andrew Wingard (S, out)",26,0.358,3.21,"DeVonta Smith vs zone coverage
+13,zone-beater vs zone-heavy defence,DeVonta Smith,WR,PHI,ARI,zone YPRR,2.41,10,55,0.3,3.0,120,zone rate,0.848,3,0.894,11 of 12,0.92,"ARI missing Andrew Wingard (S, out)",26,0.357,3.21,"DeVonta Smith vs zone coverage
 
 2.41 YPRR (10th of 55 WRs) | 30% TPRR (3rd) on 120 routes
 
 ARI plays zone on 85% of dropbacks (3rd most) and 11 of 12 opponents saw more zone vs ARI than in their other games
 
 ARI missing Andrew Wingard (S, out)",243,2026-12-06 16:05,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,8,24,0.165,17.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,39,-0.248,3.21,"Darren Waller vs zone coverage
+13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,8,24,0.165,17.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,39,-0.251,3.21,"Darren Waller vs zone coverage
 
 1.85 YPRR (8th of 24 TEs) | 16% TPRR (17th) on 158 routes
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",213,2026-12-06 16:25,True,True,False,False,Matchup Score below 60,ready,False
-13,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,TEN,clean-pocket EPA/DB,0.328,10,18,,,216,pressure rate,0.283,1,0.334,10 of 11,0.91,,97,2.667,3.11,"Jayden Daniels from a clean pocket
+13,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,TEN,clean-pocket EPA/DB,0.328,10,18,,,216,pressure rate,0.283,1,0.334,10 of 11,0.91,,96,2.666,3.11,"Jayden Daniels from a clean pocket
 
 +0.33 EPA per dropback (10th of 18 QBs) on 216 dropbacks | -0.34 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 10 of 11 opponents were pressured less vs TEN than in their other games",246,2026-12-06 13:00,True,True,True,True,,ready,True
-13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,2.11,2,15,0.175,6.0,57,man rate,0.302,3,0.293,9 of 11,0.82,,55,-0.444,3.1,"Travis Kelce vs man coverage
+13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,2.11,2,15,0.175,6.0,57,man rate,0.302,3,0.293,9 of 11,0.82,,55,-0.446,3.1,"Travis Kelce vs man coverage
 
 2.11 YPRR (2nd of 15 TEs) | 18% TPRR (6th) on 57 routes
 
 LAR plays man on 30% of dropbacks (3rd most) and 9 of 11 opponents saw more man vs LAR than in their other games",199,2026-12-03 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,George Pickens,WR,DAL,SEA,zone YPRR,2.22,15,55,0.241,13.0,261,zone rate,0.854,2,0.9,10 of 11,0.91,,40,-1.155,3.03,"George Pickens vs zone coverage
+13,zone-beater vs zone-heavy defence,George Pickens,WR,DAL,SEA,zone YPRR,2.22,15,55,0.241,13.0,261,zone rate,0.854,2,0.9,10 of 11,0.91,,40,-1.156,3.03,"George Pickens vs zone coverage
 
 2.22 YPRR (15th of 55 WRs) | 24% TPRR (13th) on 261 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",208,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,False
-13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,24,0.228,3.0,184,zone rate,0.813,7,0.826,9 of 11,0.82,,63,-0.096,2.69,"Isaiah Likely vs zone coverage
+13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,24,0.228,3.0,184,zone rate,0.813,7,0.826,9 of 11,0.82,,63,-0.098,2.69,"Isaiah Likely vs zone coverage
 
 2.15 YPRR (4th of 24 TEs) | 23% TPRR (3rd) on 184 routes
 
@@ -58,7 +58,7 @@ SF plays zone on 81% of dropbacks (7th most) and 9 of 11 opponents saw more zone
 2.23 YPRR (14th of 55 WRs) | 29% TPRR (6th) on 199 routes
 
 SF plays zone on 81% of dropbacks (7th most) and 9 of 11 opponents saw more zone vs SF than in their other games",202,2026-12-06 13:00,True,True,True,True,,ready,False
-13,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,GB,zone YPRR,2.28,13,55,0.259,10.0,274,zone rate,0.806,8,0.851,8 of 11,0.73,,27,-1.214,2.12,"Chris Olave vs zone coverage
+13,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,GB,zone YPRR,2.28,13,55,0.259,10.0,274,zone rate,0.806,8,0.851,8 of 11,0.73,,27,-1.215,2.12,"Chris Olave vs zone coverage
 
 2.28 YPRR (13th of 55 WRs) | 26% TPRR (10th) on 274 routes
 
@@ -68,7 +68,7 @@ GB plays zone on 81% of dropbacks (8th most) and 8 of 11 opponents saw more zone
 2.47 YPRR (11th of 47 WRs) | 18% TPRR (35th) on 62 routes
 
 KC plays man on 26% of dropbacks (8th most) and 7 of 11 opponents saw more man vs KC than in their other games",203,2026-12-03 20:15,True,True,True,True,,ready,True
-13,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,PIT,clean-pocket EPA/DB,0.345,7,18,,,261,pressure rate,0.317,3,0.361,7 of 11,0.64,,48,-0.342,1.81,"C.J. Stroud from a clean pocket
+13,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,PIT,clean-pocket EPA/DB,0.345,7,18,,,261,pressure rate,0.317,3,0.361,7 of 11,0.64,,44,-0.344,1.81,"C.J. Stroud from a clean pocket
 
 +0.34 EPA per dropback (7th of 18 QBs) on 261 dropbacks | -0.07 under pressure
 

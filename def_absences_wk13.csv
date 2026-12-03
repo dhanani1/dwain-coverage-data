@@ -4,8 +4,8 @@ ARI,Zaven Collins,EDGE,0.5,out,0.18,0.93,out,True
 ARI,Budda Baker,LB,0.95,doubt,0.58,1.0,listed,True
 ARI,Josh Sweat,EDGE,0.62,doubt,0.66,0.99,listed,True
 CLE,Mason Graham,DL,0.71,out,0.39,0.92,listed,True
-DET,Derrick Moore,EDGE,0.74,out,0.29,0.92,listed,True
-DET,Malcolm Rodriguez,LB,0.79,out,0.3,0.93,listed,True
+DET,Derrick Moore,EDGE,0.74,out,0.09,0.92,out,True
+DET,Malcolm Rodriguez,LB,0.79,out,0.1,0.93,out,True
 GB,Chris McClellan,DL,0.5,doubt,0.79,0.92,listed,True
 HOU,Jake Hansen,LB,0.53,out,0.28,0.93,listed,True
 LAC,Tarheeb Still,CB,0.53,out,0.08,0.8,out,True
@@ -20,7 +20,4 @@ PHI,Cooper DeJean,slot CB,0.75,out,0.46,0.96,listed,True
 SF,DeForest Buckner,DL,0.64,out,0.36,0.92,listed,True
 SF,Ji'Ayir Brown,S,0.66,doubt,0.6,0.96,listed,True
 SF,Renardo Green,CB,0.78,doubt,0.71,0.96,listed,True
-TEN,Alontae Taylor,slot CB,0.64,doubt,0.62,0.96,listed,True
-TEN,John Franklin-Myers,DL,0.51,doubt,0.64,0.92,listed,True
-WAS,Amik Robertson,CB,0.52,out,0.09,0.8,out,True
-WAS,Odafe Oweh,EDGE,0.59,out,0.44,0.93,listed,True
+WAS,Amik Robertson,CB,0.52,out,0.03,0.8,out,True

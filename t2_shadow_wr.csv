@@ -12,6 +12,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 63707,Rashid Shaheed,SEA,WR,9,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.347,0.383,0.27,0.0,DAL
 48236,Darnell Mooney,NYG,WR,11,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.235,0.554,0.0,SF
 151069,Malachi Fields,NYG,WR,11,2.0,,,"Tariq Woolen, Jaylen Watson",0.433,0.357,0.21,0.0,SF
+148151,Bryce Lance,NO,WR,11,2.0,,,"Asante Samuel Jr., D.J. Reed",0.371,0.378,0.251,0.0,GB
 8642,Mike Evans,SF,WR,8,1.0,8.0,3.0,"Josh Jobe, Rasul Douglas, Sauce Gardner, Derek Stingley Jr.",0.431,0.377,0.192,0.0,NYG
 84470,Amon-Ra St. Brown,DET,WR,11,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.264,0.267,0.466,0.003,ATL
 145055,Emeka Egbuka,TB,WR,9,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.281,0.417,0.299,0.003,LAC
@@ -40,7 +41,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 12087,Tim Patrick,NYJ,WR,5,1.0,15.0,0.0,Charles Woods,0.365,0.429,0.159,0.048,BYE
 162481,Denzel Boston,CLE,WR,10,1.0,,,Joshua Williams,0.478,0.424,0.097,0.0,CIN
 158374,Germie Bernard,PIT,WR,11,1.0,,,Charles Woods,0.18,0.313,0.503,0.003,HOU
-148151,Bryce Lance,NO,WR,11,1.0,,,Asante Samuel Jr.,0.371,0.378,0.251,0.0,GB
 156321,Chris Bell,MIA,WR,10,1.0,,,DJ Turner II,0.428,0.358,0.214,0.0,DEN
 156395,Omar Cooper Jr.,NYJ,WR,6,1.0,,,Marcus Jones,0.241,0.161,0.598,0.0,BYE
 48164,Courtland Sutton,DEN,WR,11,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.391,0.349,0.26,0.0,MIA

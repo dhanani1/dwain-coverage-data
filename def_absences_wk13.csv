@@ -1,5 +1,8 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 ARI,Andrew Wingard,S,0.5,out,0.0,0.8,reserve,False
+ARI,Zaven Collins,EDGE,0.5,out,0.18,0.93,out,True
+ARI,Budda Baker,LB,0.95,doubt,0.58,1.0,listed,True
+ARI,Josh Sweat,EDGE,0.62,doubt,0.66,0.99,listed,True
 CAR,Pat Jones II,EDGE,0.54,out,0.05,0.8,out,True
 CLE,Mason Graham,DL,0.71,out,0.39,0.92,listed,True
 DET,Derrick Moore,EDGE,0.74,out,0.29,0.92,listed,True
@@ -7,6 +10,7 @@ DET,Malcolm Rodriguez,LB,0.79,out,0.3,0.93,listed,True
 GB,Chris McClellan,DL,0.5,doubt,0.79,0.92,listed,True
 HOU,Jake Hansen,LB,0.53,out,0.28,0.93,listed,True
 LAC,Tarheeb Still,CB,0.53,out,0.08,0.8,out,True
+MIA,JuJu Brents,CB,0.53,out,0.37,1.0,listed,True
 NE,Christian Elliss,LB,0.92,out,0.49,0.93,listed,True
 NYG,Greg Newsome II,CB,0.52,out,0.0,0.8,reserve,False
 NYG,Dru Phillips,slot CB,0.63,out,0.34,1.0,listed,True
@@ -14,6 +18,9 @@ NYG,Abdul Carter,EDGE,0.8,doubt,0.6,0.93,listed,True
 NYG,Deonte Banks,CB,0.99,doubt,0.78,0.96,listed,True
 PHI,Marcus Epps,S,0.56,out,0.11,0.96,out,True
 PHI,Cooper DeJean,slot CB,0.75,out,0.46,0.96,listed,True
+SF,DeForest Buckner,DL,0.64,out,0.36,0.92,listed,True
+SF,Ji'Ayir Brown,S,0.66,doubt,0.6,0.96,listed,True
+SF,Renardo Green,CB,0.78,doubt,0.71,0.96,listed,True
 TEN,Alontae Taylor,slot CB,0.64,doubt,0.62,0.96,listed,True
 TEN,John Franklin-Myers,DL,0.51,doubt,0.64,0.92,listed,True
 WAS,Amik Robertson,CB,0.52,out,0.09,0.8,out,True

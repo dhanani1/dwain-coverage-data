@@ -1,5 +1,5 @@
 player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2025 G,2025 Shadow G,Shadowed,Left %,Right %,Slot %,Wk 13 Opp
-156083,Joshua Williams,TEN,Yes,Both sides,No,6,4,,,"Brian Thomas Jr., George Pickens, Tee Higgins, Denzel Boston",0.506,0.485,0.009,WAS
+156083,Joshua Williams,TEN,Yes,Both sides,No,6,3,,,"George Pickens, Tee Higgins, Denzel Boston",0.506,0.485,0.009,WAS
 83119,Pat Surtain II,DEN,Yes,Both sides,No,8,2,14.0,8.0,"Tetairoa McMillan, Davante Adams, Brian Thomas Jr., Christian Watson, Garrett Wilson",0.427,0.534,0.038,MIA
 101376,DJ Turner II,CIN,Yes,Both sides,No,11,5,17.0,6.0,"Chris Olave, D.K. Metcalf, Chris Bell, Emeka Egbuka, Zay Flowers",0.504,0.455,0.041,CLE
 131679,Christian Gonzalez,NE,Yes,Both sides,No,9,7,14.0,2.0,"Quentin Johnston, Amon-Ra St. Brown, Matthew Golden, Garrett Wilson, Brian Thomas Jr.",0.526,0.407,0.066,BUF
@@ -20,6 +20,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 55717,Marcus Jones,NE,Sometimes,Slot,Yes,11,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.085,0.19,0.725,BUF
 100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,11,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.006,0.987,MIA
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,11,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.004,0.007,0.989,CHI
+72191,Trent McDuffie,LAR,Sometimes,Both sides,Yes,9,2,13.0,1.0,"Josh Downs, Malik Nabers, Amon-Ra St. Brown",0.422,0.384,0.194,KC
 49335,Carlton Davis III,NE,Sometimes,Both sides,No,5,1,17.0,2.0,"Rashid Shaheed, Isaiah Bond, D.K. Metcalf",0.59,0.388,0.022,BUF
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,KC
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,4,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.642,0.358,0.0,SF
@@ -31,7 +32,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 146727,Kamari Lassiter,HOU,Sometimes,Right side,Yes,11,1,16.0,2.0,"Darnell Mooney, Brian Thomas Jr., Emeka Egbuka",0.051,0.843,0.105,PIT
 98253,Derek Stingley Jr.,HOU,Sometimes,Left side,No,11,1,17.0,2.0,"Malik Nabers, Courtland Sutton, Mike Evans",0.918,0.077,0.005,PIT
 144980,Justin Walley,IND,Sometimes,Outside + slot,No,10,1,,,Nico Collins,0.299,0.117,0.583,BYE
-72191,Trent McDuffie,LAR,Sometimes,Both sides,No,8,1,13.0,1.0,"Malik Nabers, Amon-Ra St. Brown",0.455,0.378,0.167,KC
 157129,Davison Igbinosun,BUF,No,Both sides,,11,1,,,,0.529,0.436,0.035,NE
 83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,11,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.215,0.231,0.554,ATL
 34057,Mike Hughes,ATL,Sometimes,Both sides,,11,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.474,0.337,0.189,DET
@@ -47,7 +47,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 146602,Kool-Aid McKinstry,NO,Sometimes,Both sides,No,11,1,17.0,1.0,"Justin Jefferson, Beaux Collins",0.491,0.485,0.024,GB
 45644,Brandon Stephens,NYJ,Sometimes,Right side,,12,0,16.0,2.0,"Xavier Legette, Calvin Austin III",0.0,0.964,0.036,BYE
 99734,Jarvis Brownlee Jr.,NYJ,No,Slot,,7,0,9.0,1.0,,0.014,0.021,0.964,BYE
-97676,Josh Wallace,LAR,No,Outside + slot,,11,1,6.0,0.0,,0.327,0.204,0.469,KC
+97676,Josh Wallace,LAR,No,Outside + slot,,12,1,6.0,0.0,,0.327,0.222,0.45,KC
 101364,Joey Porter Jr.,DAL,No,Both sides,,7,0,14.0,1.0,,0.488,0.494,0.018,SEA
 50437,Mike Jackson,CAR,No,Both sides,,5,0,17.0,1.0,,0.46,0.54,0.0,MIN
 101384,Deonte Banks,NYG,No,Right side,,9,1,14.0,0.0,,0.176,0.804,0.019,SF
@@ -64,7 +64,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 44027,Byron Murphy Jr.,MIN,No,Outside + slot,,11,0,17.0,1.0,,0.414,0.311,0.275,CAR
 144143,Nate Wiggins,BAL,No,Left side,,11,0,17.0,1.0,,0.949,0.008,0.043,BYE
 11815,Chidobe Awuzie,BAL,No,Right side,,12,0,14.0,0.0,,0.018,0.973,0.009,BYE
-42894,Kristian Fulton,KC,No,Both sides,,10,0,8.0,0.0,,0.308,0.665,0.027,LAR
+42894,Kristian Fulton,KC,No,Both sides,,11,0,8.0,0.0,,0.305,0.663,0.032,LAR
 49377,Donte Jackson,LAC,No,Both sides,,8,0,17.0,0.0,,0.731,0.237,0.032,TB
 49511,Taron Johnson,LV,No,Slot,,12,0,13.0,0.0,,0.0,0.0,1.0,BYE
 49558,Denzel Ward,CLE,No,Left side,,11,0,15.0,0.0,,0.916,0.063,0.021,CIN
@@ -93,10 +93,10 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 104163,Kei'Trel Clark,ARI,No,Both sides,,12,0,10.0,0.0,,0.505,0.495,0.0,PHI
 122628,Trey Amos,WAS,No,Both sides,,6,0,10.0,0.0,,0.472,0.492,0.036,TEN
 123105,Jahdae Barron,DEN,No,Both sides,,9,0,17.0,0.0,,0.404,0.409,0.187,MIA
-124166,Emmanuel Forbes,LAR,No,Both sides,,9,0,17.0,0.0,,0.379,0.605,0.017,KC
+124166,Emmanuel Forbes,LAR,No,Both sides,,10,0,17.0,0.0,,0.401,0.584,0.015,KC
 124194,Kris Abrams-Draine,DEN,No,Both sides,,4,0,8.0,0.0,,0.507,0.493,0.0,MIA
 124215,Ennis Rakestraw Jr.,DET,No,Both sides,,7,0,,,,0.415,0.528,0.057,ATL
-128375,Nohl Williams,KC,No,Left side,,11,0,14.0,0.0,,0.838,0.146,0.016,LAR
+128375,Nohl Williams,KC,No,Left side,,12,0,14.0,0.0,,0.848,0.137,0.016,LAR
 129889,Max Melton,ARI,No,Both sides,,10,0,9.0,0.0,,0.454,0.534,0.011,PHI
 138344,Keyon Martin,BAL,No,Slot,,8,0,,,,0.024,0.0,0.976,BYE
 144638,Billy Bowman Jr.,ATL,No,Slot,,5,0,6.0,0.0,,0.008,0.0,0.992,DET
@@ -104,7 +104,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 156277,Azareye'h Thomas,NYJ,No,Left side,,12,0,7.0,0.0,,0.975,0.008,0.018,BYE
 156555,Hezekiah Masses,LV,No,Right side,,12,0,,,,0.0,0.843,0.157,BYE
 157079,Daylen Everette,PIT,No,Both sides,,9,0,,,,0.407,0.455,0.138,HOU
-157650,Mansoor Delane,KC,No,Right side,,8,0,,,,0.055,0.918,0.027,LAR
+157650,Mansoor Delane,KC,No,Right side,,9,0,,,,0.05,0.92,0.029,LAR
 158794,Chris Johnson,MIA,No,Outside + slot,,11,0,,,,0.422,0.007,0.571,DEN
 163644,Keionte Scott,TB,No,Slot,,11,0,,,,0.0,0.0,1.0,LAC
 170031,Avieon Terrell,ATL,No,Outside + slot,,8,0,,,,0.38,0.333,0.287,DET

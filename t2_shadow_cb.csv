@@ -2,7 +2,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 156083,Joshua Williams,TEN,Yes,Both sides,No,6,3,,,"George Pickens, Tee Higgins, Denzel Boston",0.506,0.485,0.009,WAS
 83119,Pat Surtain II,DEN,Yes,Both sides,No,8,2,14.0,8.0,"Tetairoa McMillan, Davante Adams, Brian Thomas Jr., Christian Watson, Garrett Wilson",0.427,0.534,0.038,MIA
 101376,DJ Turner II,CIN,Yes,Both sides,No,11,5,17.0,6.0,"Chris Olave, D.K. Metcalf, Chris Bell, Emeka Egbuka, Zay Flowers",0.504,0.455,0.041,CLE
-131679,Christian Gonzalez,NE,Yes,Both sides,No,9,6,14.0,2.0,"Quentin Johnston, Amon-Ra St. Brown, Matthew Golden, Garrett Wilson, D.K. Metcalf",0.526,0.407,0.066,BUF
+131679,Christian Gonzalez,NE,Yes,Both sides,No,9,7,14.0,2.0,"Quentin Johnston, Amon-Ra St. Brown, Matthew Golden, Garrett Wilson, Brian Thomas Jr.",0.526,0.407,0.066,BUF
 79181,Christian Benford,BUF,Sometimes,Both sides,No,8,1,14.0,5.0,"Nico Collins, Ja'Marr Chase, D.K. Metcalf, Drake London, Chris Olave",0.434,0.504,0.062,NE
 26940,D.J. Reed,DET,Sometimes,Both sides,Yes,8,1,11.0,4.0,"Michael Wilson, Jordan Addison, Marquez Valdes-Scantling, Romeo Doubs, Jerry Jeudy",0.463,0.502,0.036,ATL
 100903,Sauce Gardner,IND,Sometimes,Right side,,10,0,11.0,5.0,"Drake London, Courtland Sutton, George Pickens, Mike Evans, D.K. Metcalf",0.014,0.931,0.055,BYE
@@ -21,6 +21,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,11,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.006,0.987,MIA
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,11,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.004,0.007,0.989,CHI
 72191,Trent McDuffie,LAR,Sometimes,Both sides,Yes,9,2,13.0,1.0,"Josh Downs, Malik Nabers, Amon-Ra St. Brown",0.422,0.384,0.194,KC
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,11,2,11.0,1.0,"Savion Williams, Kendrick Bourne, Christian Kirk",0.215,0.231,0.554,ATL
 49335,Carlton Davis III,NE,Sometimes,Both sides,No,5,1,17.0,2.0,"Rashid Shaheed, Isaiah Bond, D.K. Metcalf",0.59,0.388,0.022,BUF
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,KC
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,4,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.642,0.358,0.0,SF
@@ -33,7 +34,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 98253,Derek Stingley Jr.,HOU,Sometimes,Left side,No,11,1,17.0,2.0,"Malik Nabers, Courtland Sutton, Mike Evans",0.918,0.077,0.005,PIT
 144980,Justin Walley,IND,Sometimes,Outside + slot,No,10,1,,,Nico Collins,0.299,0.117,0.583,BYE
 157129,Davison Igbinosun,BUF,No,Both sides,,11,1,,,,0.529,0.436,0.035,NE
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,11,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.215,0.231,0.554,ATL
 34057,Mike Hughes,ATL,Sometimes,Both sides,,11,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.474,0.337,0.189,DET
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,CHI
 49564,Rock Ya-Sin,DET,Sometimes,Both sides,,9,0,15.0,2.0,"D.K. Metcalf, A.J. Brown",0.537,0.41,0.053,ATL

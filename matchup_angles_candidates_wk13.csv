@@ -4,7 +4,7 @@ week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,t
 3.12 YPRR (4th of 56 WRs) | 33% TPRR (1st) on 263 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",203,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,13,0.278,1.0,54,man rate,0.26,7,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out), Deonte Banks (CB, doubt)",86,-0.067,3.81,"George Kittle vs man coverage
+13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,13,0.278,1.0,54,man rate,0.26,7,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out), Deonte Banks (CB, doubt)",86,-0.067,3.8,"George Kittle vs man coverage
 
 3.26 YPRR (1st of 13 TEs) | 28% TPRR (1st) on 54 routes
 
@@ -60,9 +60,9 @@ LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man
 SF plays zone on 81% of dropbacks (7th most) and 9 of 11 opponents saw more zone vs SF than in their other games
 
 SF missing Ji'Ayir Brown (S, doubt), Renardo Green (CB, doubt)",266,2026-12-06 13:00,True,True,True,True,,ready,True
-13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,1.74,2,13,0.159,6.0,69,man rate,0.301,3,0.293,10 of 12,0.83,,46,-0.474,2.62,"Travis Kelce vs man coverage
+13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,1.76,2,13,0.162,6.0,68,man rate,0.301,3,0.293,10 of 12,0.83,,46,-0.473,2.65,"Travis Kelce vs man coverage
 
-1.74 YPRR (2nd of 13 TEs) | 16% TPRR (6th) on 69 routes
+1.76 YPRR (2nd of 13 TEs) | 16% TPRR (6th) on 68 routes
 
 LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games",200,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,False
 13,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,GB,zone YPRR,2.28,13,56,0.259,9.0,274,zone rate,0.806,8,0.851,8 of 11,0.73,"GB missing Javon Bullard (slot CB, out), Keisean Nixon (CB, doubt)",35,-1.217,2.13,"Chris Olave vs zone coverage
@@ -72,7 +72,7 @@ LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man
 GB plays zone on 81% of dropbacks (8th most) and 8 of 11 opponents saw more zone vs GB than in their other games
 
 GB missing Javon Bullard (slot CB, out), Keisean Nixon (CB, doubt)",269,2026-12-06 13:00,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.36,9,46,0.178,33.0,73,man rate,0.265,6,0.302,8 of 12,0.67,,67,-0.494,2.01,"Konata Mumpfield vs man coverage
+13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.36,9,46,0.178,33.0,73,man rate,0.265,6,0.302,8 of 12,0.67,,67,-0.492,2.01,"Konata Mumpfield vs man coverage
 
 2.36 YPRR (9th of 46 WRs) | 18% TPRR (33rd) on 73 routes
 
@@ -87,7 +87,7 @@ PIT pressures on 32% of dropbacks (3rd lowest) and 7 of 11 opponents were pressu
 1.33 YPRR (15th of 21 TEs) | 21% TPRR (6th) on 138 routes
 
 CAR plays zone on 84% of dropbacks (4th most) and 9 of 10 opponents saw more zone vs CAR than in their other games",206,2026-12-06 16:25,True,True,True,True,,ready,True
-13,man-beater vs man-heavy defence,Tyler Higbee,TE,LAR,KC,man YPRR,0.65,10,13,0.154,8.0,52,man rate,0.265,6,0.302,8 of 12,0.67,,22,-0.226,0.43,"Tyler Higbee vs man coverage
+13,man-beater vs man-heavy defence,Tyler Higbee,TE,LAR,KC,man YPRR,0.65,10,13,0.154,8.0,52,man rate,0.265,6,0.302,8 of 12,0.67,,22,-0.226,0.42,"Tyler Higbee vs man coverage
 
 0.65 YPRR (10th of 13 TEs) | 15% TPRR (8th) on 52 routes
 

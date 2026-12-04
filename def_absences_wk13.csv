@@ -1,7 +1,8 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 ARI,Andrew Wingard,S,0.5,out,0.0,0.8,reserve,False
 ARI,Zaven Collins,EDGE,0.5,doubt,0.53,1.0,listed,False
-DET,Malcolm Rodriguez,LB,0.79,doubt,0.54,0.88,listed,False
+CIN,Demetrius Knight Jr.,LB,0.81,doubt,0.76,0.93,listed,False
+DET,Malcolm Rodriguez,LB,0.79,out,0.0,0.82,out,False
 DET,Derrick Moore,EDGE,0.74,doubt,0.54,0.87,listed,False
 DET,Brian Branch,S,0.99,doubt,0.77,0.95,listed,False
 GB,Javon Bullard,slot CB,0.57,out,0.29,0.86,listed,False
@@ -14,7 +15,6 @@ MIA,JuJu Brents,CB,0.53,out,0.43,1.0,listed,False
 MIA,Dante Trader Jr.,S,0.63,doubt,0.73,0.95,listed,False
 MIA,Jason Marshall Jr.,CB,0.68,doubt,0.73,0.96,listed,False
 MIA,Chris Johnson,CB,0.98,doubt,0.77,0.97,listed,False
-NE,Christian Elliss,LB,0.92,doubt,0.7,1.0,listed,False
 NO,Martin Emerson Jr.,CB,0.61,doubt,0.56,0.92,listed,False
 NYG,Greg Newsome II,CB,0.52,out,0.0,0.8,reserve,False
 NYG,Abdul Carter,EDGE,0.8,doubt,0.7,1.0,listed,False

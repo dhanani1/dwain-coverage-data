@@ -1,75 +1,80 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-13,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,4,57,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,27,-1.082,4.2,"CeeDee Lamb vs zone coverage
+13,man-beater vs man-heavy defence,Tee Higgins,WR,CIN,CLE,man YPRR,3.31,2,48,0.31,4.0,58,man rate,0.43,1,0.376,10 of 11,0.91,,3,-0.2,5.73,"Tee Higgins vs man coverage
 
-3.12 YPRR (4th of 57 WRs) | 33% TPRR (1st) on 263 routes
+3.31 YPRR (2nd of 48 WRs) | 31% TPRR (4th) on 58 routes
+
+CLE plays man on 43% of dropbacks (most in the NFL) and 10 of 11 opponents saw more man vs CLE than in their other games",206,2026-12-06 13:00,True,True,False,False,Matchup Score below 60,ready,True
+13,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,4,58,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,27,-1.082,4.19,"CeeDee Lamb vs zone coverage
+
+3.12 YPRR (4th of 58 WRs) | 33% TPRR (1st) on 263 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",203,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,13,0.278,1.0,54,man rate,0.26,7,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",86,-0.07,3.8,"George Kittle vs man coverage
+13,man-beater vs man-heavy defence,George Kittle,TE,SF,NYG,man YPRR,3.26,1,15,0.278,1.0,54,man rate,0.26,7,0.233,8 of 11,0.73,"NYG missing Greg Newsome II (CB, out)",88,-0.056,3.9,"George Kittle vs man coverage
 
-3.26 YPRR (1st of 13 TEs) | 28% TPRR (1st) on 54 routes
+3.26 YPRR (1st of 15 TEs) | 28% TPRR (1st) on 54 routes
 
 NYG plays man on 26% of dropbacks (7th most) and 8 of 11 opponents saw more man vs NYG than in their other games
 
 NYG missing Greg Newsome II (CB, out)",239,2026-12-06 13:00,True,True,True,True,,ready,True
-13,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,MIN,zone YPRR,2.32,11,57,0.217,16.0,244,zone rate,0.869,1,0.923,11 of 11,1.0,,67,-0.363,3.57,"Tetairoa McMillan vs zone coverage
+13,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,MIN,zone YPRR,2.32,11,58,0.217,16.0,244,zone rate,0.869,1,0.923,11 of 11,1.0,,68,-0.363,3.56,"Tetairoa McMillan vs zone coverage
 
-2.32 YPRR (11th of 57 WRs) | 22% TPRR (16th) on 244 routes
+2.32 YPRR (11th of 58 WRs) | 22% TPRR (16th) on 244 routes
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",218,2026-12-06 16:25,True,True,True,True,,ready,True
-13,zone-beater vs zone-heavy defence,Jalen Coker,WR,CAR,MIN,zone YPRR,2.3,12,57,0.176,28.0,193,zone rate,0.869,1,0.923,11 of 11,1.0,,47,-0.365,3.54,"Jalen Coker vs zone coverage
+13,zone-beater vs zone-heavy defence,Jalen Coker,WR,CAR,MIN,zone YPRR,2.3,12,58,0.176,29.0,193,zone rate,0.869,1,0.923,11 of 11,1.0,,47,-0.365,3.53,"Jalen Coker vs zone coverage
 
-2.30 YPRR (12th of 57 WRs) | 18% TPRR (28th) on 193 routes
+2.30 YPRR (12th of 58 WRs) | 18% TPRR (29th) on 193 routes
 
 MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",212,2026-12-06 16:25,True,True,False,False,Matchup Score below 60,ready,False
-13,zone-beater vs zone-heavy defence,DeVonta Smith,WR,PHI,ARI,zone YPRR,2.41,10,57,0.3,3.0,120,zone rate,0.848,3,0.894,11 of 12,0.92,"ARI missing Andrew Wingard (S, out)",7,0.352,3.24,"DeVonta Smith vs zone coverage
+13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,7,23,0.165,15.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,43,-0.248,3.27,"Darren Waller vs zone coverage
 
-2.41 YPRR (10th of 57 WRs) | 30% TPRR (3rd) on 120 routes
+1.85 YPRR (7th of 23 TEs) | 16% TPRR (15th) on 158 routes
+
+MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",213,2026-12-06 16:25,True,True,False,False,Matchup Score below 60,ready,False
+13,zone-beater vs zone-heavy defence,DeVonta Smith,WR,PHI,ARI,zone YPRR,2.41,10,58,0.3,3.0,120,zone rate,0.848,3,0.894,11 of 12,0.92,"ARI missing Andrew Wingard (S, out)",7,0.352,3.23,"DeVonta Smith vs zone coverage
+
+2.41 YPRR (10th of 58 WRs) | 30% TPRR (3rd) on 120 routes
 
 ARI plays zone on 85% of dropbacks (3rd most) and 11 of 12 opponents saw more zone vs ARI than in their other games
 
 ARI missing Andrew Wingard (S, out)",243,2026-12-06 16:05,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,MIN,zone YPRR,1.85,7,21,0.165,15.0,158,zone rate,0.869,1,0.923,11 of 11,1.0,,40,-0.269,3.17,"Darren Waller vs zone coverage
-
-1.85 YPRR (7th of 21 TEs) | 16% TPRR (15th) on 158 routes
-
-MIN plays zone on 87% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",213,2026-12-06 16:25,True,True,False,False,Matchup Score below 60,ready,False
 13,QB clean pocket vs low-pressure defence,Jayden Daniels,QB,WAS,TEN,clean-pocket EPA/DB,0.328,10,18,,,216,pressure rate,0.283,1,0.334,10 of 11,0.91,,95,2.661,3.14,"Jayden Daniels from a clean pocket
 
 +0.33 EPA per dropback (10th of 18 QBs) on 216 dropbacks | -0.34 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 10 of 11 opponents were pressured less vs TEN than in their other games",246,2026-12-06 13:00,True,True,True,True,,ready,True
-13,zone-beater vs zone-heavy defence,George Pickens,WR,DAL,SEA,zone YPRR,2.22,14,57,0.241,12.0,261,zone rate,0.854,2,0.9,10 of 11,0.91,,55,-1.163,3.06,"George Pickens vs zone coverage
+13,zone-beater vs zone-heavy defence,George Pickens,WR,DAL,SEA,zone YPRR,2.22,15,58,0.241,12.0,261,zone rate,0.854,2,0.9,10 of 11,0.91,,55,-1.163,3.05,"George Pickens vs zone coverage
 
-2.22 YPRR (14th of 57 WRs) | 24% TPRR (12th) on 261 routes
+2.22 YPRR (15th of 58 WRs) | 24% TPRR (12th) on 261 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",208,2026-12-07 20:15,True,True,False,False,Matchup Score below 60,ready,False
-13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,1.76,2,13,0.162,6.0,68,man rate,0.301,3,0.293,10 of 12,0.83,,46,-0.477,2.65,"Travis Kelce vs man coverage
+13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,23,0.228,3.0,184,zone rate,0.813,7,0.826,9 of 11,0.82,"SF missing Ji'Ayir Brown (S, doubt), Renardo Green (CB, doubt)",77,-0.095,2.73,"Isaiah Likely vs zone coverage
 
-1.76 YPRR (2nd of 13 TEs) | 16% TPRR (6th) on 68 routes
-
-LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games",200,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,True
-13,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SF,zone YPRR,2.15,4,21,0.228,3.0,184,zone rate,0.813,7,0.826,9 of 11,0.82,"SF missing Ji'Ayir Brown (S, doubt), Renardo Green (CB, doubt)",74,-0.114,2.65,"Isaiah Likely vs zone coverage
-
-2.15 YPRR (4th of 21 TEs) | 23% TPRR (3rd) on 184 routes
+2.15 YPRR (4th of 23 TEs) | 23% TPRR (3rd) on 184 routes
 
 SF plays zone on 81% of dropbacks (7th most) and 9 of 11 opponents saw more zone vs SF than in their other games
 
 SF missing Ji'Ayir Brown (S, doubt), Renardo Green (CB, doubt)",266,2026-12-06 13:00,True,True,True,True,,ready,True
-13,man-beater vs man-heavy defence,Josh Downs,WR,KC,LAR,man YPRR,2.23,11,47,0.325,2.0,77,man rate,0.301,3,0.293,10 of 12,0.83,,41,-0.036,2.63,"Josh Downs vs man coverage
+13,man-beater vs man-heavy defence,Travis Kelce,TE,KC,LAR,man YPRR,1.76,3,15,0.162,8.0,68,man rate,0.301,3,0.293,10 of 12,0.83,,50,-0.459,2.66,"Travis Kelce vs man coverage
 
-2.23 YPRR (11th of 47 WRs) | 32% TPRR (2nd) on 77 routes
+1.76 YPRR (3rd of 15 TEs) | 16% TPRR (8th) on 68 routes
+
+LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games",200,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,True
+13,man-beater vs man-heavy defence,Josh Downs,WR,KC,LAR,man YPRR,2.23,12,48,0.325,2.0,77,man rate,0.301,3,0.293,10 of 12,0.83,,41,-0.036,2.56,"Josh Downs vs man coverage
+
+2.23 YPRR (12th of 48 WRs) | 32% TPRR (2nd) on 77 routes
 
 LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games",199,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,False
-13,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,GB,zone YPRR,2.28,13,57,0.259,9.0,274,zone rate,0.806,8,0.851,8 of 11,0.73,"GB missing Javon Bullard (slot CB, out), Keisean Nixon (CB, doubt)",36,-1.217,2.15,"Chris Olave vs zone coverage
+13,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,GB,zone YPRR,2.28,13,58,0.259,9.0,274,zone rate,0.806,8,0.851,8 of 11,0.73,"GB missing Javon Bullard (slot CB, out), Keisean Nixon (CB, doubt)",33,-1.217,2.14,"Chris Olave vs zone coverage
 
-2.28 YPRR (13th of 57 WRs) | 26% TPRR (9th) on 274 routes
+2.28 YPRR (13th of 58 WRs) | 26% TPRR (9th) on 274 routes
 
 GB plays zone on 81% of dropbacks (8th most) and 8 of 11 opponents saw more zone vs GB than in their other games
 
 GB missing Javon Bullard (slot CB, out), Keisean Nixon (CB, doubt)",269,2026-12-06 13:00,True,True,False,False,Matchup Score below 60,ready,True
-13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.36,10,47,0.178,34.0,73,man rate,0.265,6,0.302,8 of 12,0.67,,68,-0.492,1.98,"Konata Mumpfield vs man coverage
+13,man-beater vs man-heavy defence,Konata Mumpfield,WR,LAR,KC,man YPRR,2.36,11,48,0.178,35.0,73,man rate,0.265,6,0.302,8 of 12,0.67,,68,-0.492,1.91,"Konata Mumpfield vs man coverage
 
-2.36 YPRR (10th of 47 WRs) | 18% TPRR (34th) on 73 routes
+2.36 YPRR (11th of 48 WRs) | 18% TPRR (35th) on 73 routes
 
 KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",203,2026-12-03 20:15,False,True,True,False,game already kicked off,ready,True
 13,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,PIT,clean-pocket EPA/DB,0.345,8,18,,,261,pressure rate,0.317,3,0.361,7 of 11,0.64,,9,-0.348,1.82,"C.J. Stroud from a clean pocket
@@ -77,13 +82,13 @@ KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man v
 +0.34 EPA per dropback (8th of 18 QBs) on 261 dropbacks | -0.07 under pressure
 
 PIT pressures on 32% of dropbacks (3rd lowest) and 7 of 11 opponents were pressured less vs PIT than in their other games",234,2026-12-06 20:20,True,True,False,False,Matchup Score below 60,ready,True
-13,zone-beater vs zone-heavy defence,T.J. Hockenson,TE,MIN,CAR,zone YPRR,1.33,15,21,0.21,6.0,138,zone rate,0.84,4,0.915,9 of 10,0.9,,82,0.083,1.6,"T.J. Hockenson vs zone coverage
+13,zone-beater vs zone-heavy defence,T.J. Hockenson,TE,MIN,CAR,zone YPRR,1.33,15,23,0.21,6.0,138,zone rate,0.84,4,0.915,9 of 10,0.9,,84,0.1,1.72,"T.J. Hockenson vs zone coverage
 
-1.33 YPRR (15th of 21 TEs) | 21% TPRR (6th) on 138 routes
+1.33 YPRR (15th of 23 TEs) | 21% TPRR (6th) on 138 routes
 
 CAR plays zone on 84% of dropbacks (4th most) and 9 of 10 opponents saw more zone vs CAR than in their other games",206,2026-12-06 16:25,True,True,True,True,,ready,True
-13,man-beater vs man-heavy defence,Tyler Higbee,TE,LAR,KC,man YPRR,0.65,10,13,0.154,8.0,52,man rate,0.265,6,0.302,8 of 12,0.67,,22,-0.232,0.42,"Tyler Higbee vs man coverage
+13,man-beater vs man-heavy defence,Tyler Higbee,TE,LAR,KC,man YPRR,0.65,12,15,0.154,10.0,52,man rate,0.265,6,0.302,8 of 12,0.67,,25,-0.206,0.37,"Tyler Higbee vs man coverage
 
-0.65 YPRR (10th of 13 TEs) | 15% TPRR (8th) on 52 routes
+0.65 YPRR (12th of 15 TEs) | 15% TPRR (10th) on 52 routes
 
-KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",198,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,False
+KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",199,2026-12-03 20:15,False,True,False,False,game already kicked off,ready,False

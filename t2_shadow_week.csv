@@ -1,10 +1,10 @@
 Offense,WR Likely Shadowed,Defense,Shadow CB,Shadows?,Shadow G,G,Shadow %,Can WR Escape To Slot?,Also Shadows,Has Shadowed
-DET,Amon-Ra St. Brown or Jameson Williams,TEN,Joshua Williams,Yes,5,7,0.714,Yes - 47% of his routes from the slot,,"Treylon Burks, Brian Thomas Jr., George Pickens, Tee Higgins, Denzel Boston"
+DET,Amon-Ra St. Brown or Jameson Williams,TEN,Joshua Williams,Yes,4,7,0.571,Yes - 47% of his routes from the slot,,"Treylon Burks, George Pickens, Tee Higgins, Denzel Boston"
 NYJ,Garrett Wilson or Adonai Mitchell,DEN,Pat Surtain II,Yes,10,23,0.435,No - only 23% slot,Riley Moss,"Tetairoa McMillan, Davante Adams, Brian Thomas Jr., Christian Watson, Garrett Wilson"
-MIN,Justin Jefferson,NE,Christian Gonzalez,Yes,10,24,0.417,No - only 20% slot,Charles Woods,"DJ Moore, Quentin Johnston, Amon-Ra St. Brown, Matthew Golden, Garrett Wilson"
 KC,Xavier Worthy or Rashee Rice,CIN,DJ Turner II,Yes,11,29,0.379,No - only 27% slot,,"Chris Olave, D.K. Metcalf, Chris Bell, Emeka Egbuka, Zay Flowers"
-TEN,Carnell Tate,DET,D.J. Reed,Yes,6,20,0.3,No - CB follows him inside,,"Michael Wilson, Bryce Lance, Jordan Addison, Marquez Valdes-Scantling, Romeo Doubs"
+MIN,Justin Jefferson,NE,Christian Gonzalez,Yes,9,24,0.375,No - only 20% slot,Charles Woods,"DJ Moore, Quentin Johnston, Amon-Ra St. Brown, Matthew Golden, Garrett Wilson"
 GB,Matthew Golden or Christian Watson,BUF,Christian Benford,Sometimes,6,23,0.261,No - only 24% slot,Maxwell Hairston,"Nico Collins, Ja'Marr Chase, D.K. Metcalf, Drake London, Chris Olave"
+TEN,Carnell Tate,DET,D.J. Reed,Sometimes,5,20,0.25,No - CB follows him inside,,"Michael Wilson, Jordan Addison, Marquez Valdes-Scantling, Romeo Doubs, Jerry Jeudy"
 PHI,DeVonta Smith or Darius Cooper,IND,Sauce Gardner,Sometimes,5,21,0.238,No - only 18% slot,,"Drake London, Courtland Sutton, George Pickens, Mike Evans, D.K. Metcalf"
 JAX,Jakobi Meyers or Josh Cameron,PIT,Asante Samuel Jr.,Sometimes,3,17,0.176,No - only 31% slot,,"Bryce Lance, Jerry Jeudy, Mack Hollins"
 DAL,CeeDee Lamb or George Pickens,SEA,Devon Witherspoon,Sometimes,4,23,0.174,No - CB follows him inside,,"Keenan Allen, Demario Douglas, Xavier Smith, Greg Dortch"

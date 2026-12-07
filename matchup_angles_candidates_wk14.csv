@@ -1,7 +1,7 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,6,57,0.282,13.0,71,man rate,0.427,1,0.381,10 of 11,0.91,,50,-0.134,5.08,"Drake London vs man coverage
+14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,7,58,0.282,14.0,71,man rate,0.427,1,0.381,10 of 11,0.91,,53,-0.134,5.02,"Drake London vs man coverage
 
-2.75 YPRR (6th of 57 WRs) | 28% TPRR (13th) on 71 routes
+2.75 YPRR (7th of 58 WRs) | 28% TPRR (14th) on 71 routes
 
 CLE plays man on 43% of dropbacks (most in the NFL) and 10 of 11 opponents saw more man vs CLE than in their other games",208,2026-12-13 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,True
 14,man-beater vs man-heavy defence,George Kittle,TE,SF,LAR,man YPRR,2.98,1,24,0.254,1.0,59,man rate,0.301,3,0.275,10 of 12,0.83,,69,-0.422,4.73,"George Kittle vs man coverage
@@ -14,12 +14,12 @@ LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man
 1.62 YPRR (6th of 24 TEs) | 22% TPRR (7th) on 64 routes
 
 CLE plays man on 43% of dropbacks (most in the NFL) and 10 of 11 opponents saw more man vs CLE than in their other games",205,2026-12-13 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,False
-14,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,4,72,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,19,-1.106,4.14,"CeeDee Lamb vs zone coverage
+14,zone-beater vs zone-heavy defence,CeeDee Lamb,WR,DAL,SEA,zone YPRR,3.12,4,73,0.335,1.0,263,zone rate,0.854,2,0.9,10 of 11,0.91,,20,-1.106,4.13,"CeeDee Lamb vs zone coverage
 
-3.12 YPRR (4th of 72 WRs) | 33% TPRR (1st) on 263 routes
+3.12 YPRR (4th of 73 WRs) | 33% TPRR (1st) on 263 routes
 
 SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zone vs SEA than in their other games",203,,False,False,False,False,different scheduled opponent,pending sim_params_wk14.csv,True
-14,man-beater vs man-heavy defence,T.J. Hockenson,TE,MIN,NE,man YPRR,2.2,2,24,0.185,9.0,54,man rate,0.313,2,0.251,11 of 11,1.0,,40,-0.098,3.99,"T.J. Hockenson vs man coverage
+14,man-beater vs man-heavy defence,T.J. Hockenson,TE,MIN,NE,man YPRR,2.2,2,24,0.185,9.0,54,man rate,0.313,2,0.251,11 of 11,1.0,,37,-0.097,3.99,"T.J. Hockenson vs man coverage
 
 2.20 YPRR (2nd of 24 TEs) | 19% TPRR (9th) on 54 routes
 
@@ -29,12 +29,12 @@ NE plays man on 31% of dropbacks (2nd most) and 11 of 11 opponents saw more man 
 +0.43 EPA per dropback (4th of 20 QBs) on 292 dropbacks | -0.17 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 11 of 12 opponents were pressured less vs TEN than in their other games",241,2026-12-13 13:00,True,True,True,True,,pending sim_params_wk14.csv,True
-14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,72,0.261,10.0,199,zone rate,0.831,4,0.855,8 of 11,0.73,,66,0.042,3.67,"Zay Flowers vs zone coverage
+14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,73,0.261,10.0,199,zone rate,0.831,4,0.855,8 of 11,0.73,,68,0.042,3.66,"Zay Flowers vs zone coverage
 
-3.28 YPRR (2nd of 72 WRs) | 26% TPRR (10th) on 199 routes
+3.28 YPRR (2nd of 73 WRs) | 26% TPRR (10th) on 199 routes
 
 TB plays zone on 83% of dropbacks (4th most) and 8 of 11 opponents saw more zone vs TB than in their other games",201,2026-12-13 13:00,True,True,True,True,,pending sim_params_wk14.csv,True
-14,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SEA,zone YPRR,1.99,5,26,0.225,2.0,204,zone rate,0.854,2,0.86,10 of 11,0.91,,28,-0.519,3.39,"Isaiah Likely vs zone coverage
+14,zone-beater vs zone-heavy defence,Isaiah Likely,TE,NYG,SEA,zone YPRR,1.99,5,26,0.225,2.0,204,zone rate,0.854,2,0.86,10 of 11,0.91,,28,-0.518,3.39,"Isaiah Likely vs zone coverage
 
 1.99 YPRR (5th of 26 TEs) | 23% TPRR (2nd) on 204 routes
 
@@ -44,9 +44,14 @@ SEA plays zone on 85% of dropbacks (2nd most) and 10 of 11 opponents saw more zo
 1.84 YPRR (6th of 26 TEs) | 18% TPRR (14th) on 154 routes
 
 MIN plays zone on 86% of dropbacks (most in the NFL) and 11 of 11 opponents saw more zone vs MIN than in their other games",212,2026-12-10 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,True
-14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,13,72,0.271,9.0,214,zone rate,0.807,8,0.858,10 of 11,0.91,,50,0.26,2.78,"Luther Burden III vs zone coverage
+14,man-beater vs man-heavy defence,Tee Higgins,WR,CIN,KC,man YPRR,3.31,3,58,0.31,4.0,58,man rate,0.265,6,0.29,8 of 12,0.67,,2,-0.352,2.97,"Tee Higgins vs man coverage
 
-2.53 YPRR (13th of 72 WRs) | 27% TPRR (9th) on 214 routes
+3.31 YPRR (3rd of 58 WRs) | 31% TPRR (4th) on 58 routes
+
+KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",196,2026-12-13 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,True
+14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,13,73,0.271,9.0,214,zone rate,0.807,8,0.858,10 of 11,0.91,,52,0.26,2.77,"Luther Burden III vs zone coverage
+
+2.53 YPRR (13th of 73 WRs) | 27% TPRR (9th) on 214 routes
 
 MIA plays zone on 81% of dropbacks (8th most) and 10 of 11 opponents saw more zone vs MIA than in their other games",210,2026-12-13 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,True
 14,QB clean pocket vs low-pressure defence,Trevor Lawrence,QB,JAX,PIT,clean-pocket EPA/DB,0.441,3,20,,,274,pressure rate,0.311,3,0.333,8 of 12,0.67,,49,-0.675,2.74,"Trevor Lawrence from a clean pocket
@@ -54,11 +59,11 @@ MIA plays zone on 81% of dropbacks (8th most) and 10 of 11 opponents saw more zo
 +0.44 EPA per dropback (3rd of 20 QBs) on 274 dropbacks | -0.41 under pressure
 
 PIT pressures on 31% of dropbacks (3rd lowest) and 8 of 12 opponents were pressured less vs PIT than in their other games",238,2026-12-14 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk14.csv,True
-14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,11,57,0.3,8.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,90,-0.362,2.14,"Ja'Marr Chase vs man coverage
+14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,12,58,0.3,9.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,86,-0.362,2.09,"Ja'Marr Chase vs man coverage
 
-2.52 YPRR (11th of 57 WRs) | 30% TPRR (8th) on 80 routes
+2.52 YPRR (12th of 58 WRs) | 30% TPRR (9th) on 80 routes
 
-KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",199,2026-12-13 13:00,True,True,True,True,,pending sim_params_wk14.csv,True
+KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",199,2026-12-13 13:00,True,True,True,True,,pending sim_params_wk14.csv,False
 14,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,SF,zone YPRR,1.69,8,26,0.186,13.0,161,zone rate,0.815,6,0.824,9 of 11,0.82,,27,-0.313,2.01,"Tyler Higbee vs zone coverage
 
 1.69 YPRR (8th of 26 TEs) | 19% TPRR (13th) on 161 routes
@@ -69,7 +74,7 @@ SF plays zone on 82% of dropbacks (6th most) and 9 of 11 opponents saw more zone
 +0.32 EPA per dropback (11th of 20 QBs) on 292 dropbacks | -0.06 under pressure
 
 WAS pressures on 33% of dropbacks (5th lowest) and 10 of 12 opponents were pressured less vs WAS than in their other games",236,2026-12-13 13:00,True,True,True,True,,pending sim_params_wk14.csv,True
-14,man-beater vs man-heavy defence,Mike Gesicki,TE,CIN,KC,man YPRR,1.4,9,24,0.123,20.0,57,man rate,0.265,6,0.29,8 of 12,0.67,,41,-0.291,1.41,"Mike Gesicki vs man coverage
+14,man-beater vs man-heavy defence,Mike Gesicki,TE,CIN,KC,man YPRR,1.4,9,24,0.123,20.0,57,man rate,0.265,6,0.29,8 of 12,0.67,,39,-0.291,1.41,"Mike Gesicki vs man coverage
 
 1.40 YPRR (9th of 24 TEs) | 12% TPRR (20th) on 57 routes
 

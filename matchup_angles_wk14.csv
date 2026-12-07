@@ -9,14 +9,14 @@ LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man
 +0.43 EPA per dropback (4th of 20 QBs) on 292 dropbacks | -0.17 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 11 of 12 opponents were pressured less vs TEN than in their other games",241,2026-12-13 13:00,True,True,True,True,pending sim_params_wk14.csv,True
-14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,72,0.261,10.0,199,zone rate,0.831,4,0.855,8 of 11,0.73,,66,0.042,3.67,"Zay Flowers vs zone coverage
+14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,73,0.261,10.0,199,zone rate,0.831,4,0.855,8 of 11,0.73,,68,0.042,3.66,"Zay Flowers vs zone coverage
 
-3.28 YPRR (2nd of 72 WRs) | 26% TPRR (10th) on 199 routes
+3.28 YPRR (2nd of 73 WRs) | 26% TPRR (10th) on 199 routes
 
 TB plays zone on 83% of dropbacks (4th most) and 8 of 11 opponents saw more zone vs TB than in their other games",201,2026-12-13 13:00,True,True,True,True,pending sim_params_wk14.csv,True
-14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,11,57,0.3,8.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,90,-0.362,2.14,"Ja'Marr Chase vs man coverage
+14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,12,58,0.3,9.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,86,-0.362,2.09,"Ja'Marr Chase vs man coverage
 
-2.52 YPRR (11th of 57 WRs) | 30% TPRR (8th) on 80 routes
+2.52 YPRR (12th of 58 WRs) | 30% TPRR (9th) on 80 routes
 
 KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",199,2026-12-13 13:00,True,True,True,True,pending sim_params_wk14.csv,True
 14,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,WAS,clean-pocket EPA/DB,0.319,11,20,,,292,pressure rate,0.329,5,0.354,10 of 12,0.83,,86,0.991,1.6,"C.J. Stroud from a clean pocket

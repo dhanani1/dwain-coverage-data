@@ -1,5 +1,5 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,7,55,0.282,14.0,71,man rate,0.427,1,0.381,11 of 12,0.92,,52,-0.109,5.04,"Drake London vs man coverage
+14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,7,55,0.282,14.0,71,man rate,0.427,1,0.381,11 of 12,0.92,,53,-0.109,5.04,"Drake London vs man coverage
 
 2.75 YPRR (7th of 55 WRs) | 28% TPRR (14th) on 71 routes
 
@@ -26,7 +26,7 @@ TEN pressures on 28% of dropbacks (lowest in the NFL) and 11 of 12 opponents wer
 NE plays man on 31% of dropbacks (2nd most) and 11 of 12 opponents saw more man vs NE than in their other games
 
 NE missing Marcus Jones (CB, doubt)",237,2026-12-10 20:15,True,True,False,False,Matchup Score below 60,ready,True
-14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,69,0.261,9.0,199,zone rate,0.831,4,0.855,9 of 12,0.75,,67,0.044,3.76,"Zay Flowers vs zone coverage
+14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,69,0.261,9.0,199,zone rate,0.831,4,0.855,9 of 12,0.75,,68,0.044,3.76,"Zay Flowers vs zone coverage
 
 3.28 YPRR (2nd of 69 WRs) | 26% TPRR (9th) on 199 routes
 
@@ -41,7 +41,7 @@ MIN plays zone on 86% of dropbacks (most in the NFL) and 12 of 12 opponents saw 
 1.99 YPRR (5th of 26 TEs) | 23% TPRR (2nd) on 204 routes
 
 SEA plays zone on 84% of dropbacks (3rd most) and 11 of 12 opponents saw more zone vs SEA than in their other games",205,2026-12-13 16:25,True,True,False,False,Matchup Score below 60,ready,True
-14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,12,69,0.271,8.0,214,zone rate,0.807,8,0.853,12 of 12,1.0,,55,0.334,3.0,"Luther Burden III vs zone coverage
+14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,12,69,0.271,8.0,214,zone rate,0.807,8,0.853,12 of 12,1.0,,56,0.334,3.0,"Luther Burden III vs zone coverage
 
 2.53 YPRR (12th of 69 WRs) | 27% TPRR (8th) on 214 routes
 

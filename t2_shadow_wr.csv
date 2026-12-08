@@ -40,7 +40,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 61100,DeVonta Smith,PHI,WR,7,1.0,17.0,0.0,Will Lee III,0.384,0.438,0.178,0.0,IND
 11873,Mack Hollins,NE,WR,8,1.0,15.0,0.0,Asante Samuel Jr.,0.215,0.512,0.268,0.005,MIN
 129604,Roman Wilson,PIT,WR,8,1.0,13.0,0.0,Marcus Jones,0.234,0.293,0.473,0.0,JAX
-123101,Savion Williams,GB,WR,7,1.0,10.0,0.0,Roger McCreary,0.244,0.138,0.594,0.025,BUF
 77965,Tutu Atwell,LAR,WR,9,1.0,10.0,0.0,Kalen King,0.182,0.21,0.608,0.0,SF
 12087,Tim Patrick,NYJ,WR,5,1.0,15.0,0.0,Charles Woods,0.365,0.429,0.159,0.048,DEN
 162481,Denzel Boston,CLE,WR,11,1.0,,,Joshua Williams,0.477,0.423,0.101,0.0,ATL
@@ -145,6 +144,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 122730,Jordan Watkins,SF,WR,9,0.0,4.0,0.0,,0.304,0.421,0.275,0.0,LAR
 44920,Olamide Zaccheaus,ATL,WR,11,0.0,16.0,0.0,,0.121,0.2,0.679,0.0,CLE
 48274,Deebo Samuel,SF,WR,8,0.0,16.0,0.0,,0.244,0.306,0.45,0.0,LAR
+123101,Savion Williams,GB,WR,7,0.0,10.0,0.0,,0.244,0.138,0.594,0.025,BUF
 60917,Charlie Kolar,LAC,TE,10,0.0,17.0,0.0,,0.054,0.094,0.262,0.591,LV
 77986,Dyami Brown,WAS,WR,8,0.0,13.0,0.0,,0.413,0.322,0.266,0.0,HOU
 52266,Colby Parkinson,LAR,TE,10,0.0,15.0,0.0,,0.057,0.099,0.135,0.709,SF

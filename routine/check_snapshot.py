@@ -27,13 +27,22 @@ def select_snapshot(repo, ref, now):
     revision = git("rev-parse", "--verify", f"{ref}^{{commit}}")
     latest = read_json(revision, "build_status.json")
     using_fallback = latest["ok"] is False
-    history = git(
-        "log", "--first-parent", "--format=%H", revision, "--", "build_status.json"
-    ).splitlines()
-    for data_revision in history if using_fallback else history[:1]:
+    search_from = revision
+    while search_from:
+        # Stop at the first usable status instead of scanning years of history
+        # before checking the status at the tip.
+        data_revision = git(
+            "log", "-1", "--first-parent", "--format=%H", search_from, "--", "build_status.json"
+        )
+        if not data_revision:
+            raise ValueError("No successful build found in this revision's history")
         success = read_json(data_revision, "build_status.json")
         if success["ok"] is True:
             break
+        if not using_fallback:
+            raise ValueError("No successful build found in this revision's history")
+        parents = git("show", "-s", "--format=%P", data_revision).split()
+        search_from = parents[0] if parents else None
     else:
         raise ValueError("No successful build found in this revision's history")
 

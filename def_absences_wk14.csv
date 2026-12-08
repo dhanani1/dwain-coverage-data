@@ -1,0 +1,4 @@
+team,name,grp,share,status,p_available,snap_cap,state,provisional
+DET,Malcolm Rodriguez,LB,0.57,out,0.0,0.8,reserve,False
+MIN,Andrew Van Ginkel,EDGE,0.62,out,0.11,1.0,out,True
+NE,Marcus Jones,CB,0.86,doubt,0.78,1.0,listed,True

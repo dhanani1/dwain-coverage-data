@@ -3,6 +3,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 146759,Malik Nabers,NYG,WR,12,4.0,4.0,0.0,"Travis Hunter, Quinyon Mitchell, Derek Stingley Jr., Trent McDuffie",0.367,0.385,0.248,0.0,SEA
 47864,D.K. Metcalf,PIT,WR,12,3.0,15.0,6.0,"DJ Turner II, Christian Gonzalez, Rock Ya-Sin, Christian Benford",0.477,0.321,0.202,0.0,JAX
 99229,George Pickens,DAL,WR,12,3.0,17.0,2.0,"Josh Jobe, Tariq Woolen, Joshua Williams, Jaylen Watson",0.586,0.319,0.095,0.0,BYE
+146760,Brian Thomas Jr.,JAX,WR,12,2.0,14.0,4.0,"Joshua Williams, Christian Gonzalez, Pat Surtain II, Charvarius Ward",0.415,0.291,0.295,0.0,PIT
 8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,SF
 84329,Romeo Doubs,NE,WR,7,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.57,0.316,0.114,0.0,MIN
 61211,Tee Higgins,CIN,WR,10,2.0,15.0,2.0,"Joshua Williams, Jarrian Jones, Christian Gonzalez, Riley Moss",0.425,0.453,0.119,0.003,KC
@@ -48,7 +49,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 156321,Chris Bell,MIA,WR,11,1.0,,,DJ Turner II,0.432,0.356,0.212,0.0,CHI
 143800,Dohnte Meyers,CIN,WR,12,1.0,,,Myles Harden,0.204,0.183,0.613,0.0,KC
 156395,Omar Cooper Jr.,NYJ,WR,6,1.0,,,Marcus Jones,0.241,0.161,0.598,0.0,DEN
-146760,Brian Thomas Jr.,JAX,WR,12,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.415,0.291,0.295,0.0,PIT
 48164,Courtland Sutton,DEN,WR,12,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.383,0.359,0.258,0.0,NYJ
 109811,Andrei Iosivas,CIN,WR,4,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.347,0.314,0.339,0.0,KC
 48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,MIN

@@ -1,20 +1,21 @@
 # Frozen receiving-under rule (MSH): forward report
 
-Written 2026-12-04 16:13 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
+Written 2026-12-09 11:14 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
 
 - Week 10: all games and stats verified (28 of 28 teams); stats last ingested 2026-11-17 08:58 ET
 - Week 11: all games and stats verified (26 of 26 teams); stats last ingested 2026-11-25 14:25 ET
 - Week 12: waiting on 2026_12_BAL_HOU final (32 of 32 teams); stats last ingested 2026-12-01 07:37 ET
-- Week 13: waiting on ARI, ATL, BUF, CAR, CHI, CIN, CLE, DAL, DEN, DET, GB, HOU, JAX, LAC, MIA, MIN, NE, NO, NYG, PHI, PIT, SEA, SF, TB, TEN, WAS, 2026_13_BUF_NE final, 2026_13_CAR_MIN final, 2026_13_CIN_CLE final, 2026_13_DAL_SEA final, 2026_13_DET_ATL final, 2026_13_GB_NO final, 2026_13_HOU_PIT final, 2026_13_JAX_CHI final, 2026_13_LAC_TB final, 2026_13_MIA_DEN final, 2026_13_PHI_ARI final, 2026_13_SF_NYG final, 2026_13_WAS_TEN final (2 of 28 teams); stats last ingested 2026-12-04 08:47 ET
+- Week 13: all games and stats verified (28 of 28 teams); stats last ingested 2026-12-08 09:27 ET
+- Week 14: waiting on ATL, BAL, BUF, CAR, CHI, CIN, CLE, DEN, DET, GB, HOU, IND, JAX, KC, LA, LAC, LV, MIA, MIN, NE, NO, NYG, NYJ, PHI, PIT, SEA, SF, TB, TEN, WAS, 2026_14_ATL_CLE final, 2026_14_BUF_GB final, 2026_14_CHI_MIA final, 2026_14_DEN_NYJ final, 2026_14_HOU_WAS final, 2026_14_IND_PHI final, 2026_14_KC_CIN final, 2026_14_LAC_LV final, 2026_14_LA_SF final, 2026_14_MIN_NE final, 2026_14_NO_CAR final, 2026_14_NYG_SEA final, 2026_14_PIT_JAX final, 2026_14_TB_BAL final, 2026_14_TEN_DET final (0 of 30 teams)
 
 ```
 MSH excluded 1 mixed-game snapshot(s) from grading: [(11, '2026-11-16 09:33')]
 MSH excluded 6 snapshot(s) awaiting approved model and training cutoff evidence
-FORWARD (weeks [np.int64(10), np.int64(11), np.int64(12), np.int64(13)]) | fired player-markets logged 290 | never had a DraftKings line 80 | settled bets 62 over 21 games
-   pending prices by outcome: 246 without verified finals, 26 without a matched official result
-   by week: {10: {'bets': 24, 'roi': -0.157}, 11: {'bets': 26, 'roi': -0.031}, 12: {'bets': 10, 'roi': 0.114}, 13: {'bets': 2, 'roi': -1.0}} | quote age at kickoff, hours: median 2.8, max 27.6 | model cutoffs used: ['2026 wk 9']
-   net ROI -8.8% | hit 48.4% | game-clustered 90% -32.4% to +15.3%, 95% -37.4% to +20.0% | P(ROI >= 10%) 10% | control (all other logged DK receiving unders): n 698, ROI -3.4%
-   health comparison: 738/760 lines with all fields
-   health beyond price only: coef +0.038 (se 0.092, p 0.679), n 738, games 38
-   health beyond price + role (his share of the team's posted lines): coef +0.037 (se 0.091, p 0.682), n 738, games 38
+FORWARD (weeks [np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14)]) | fired player-markets logged 306 | never had a DraftKings line 96 | settled bets 92 over 29 games
+   pending prices by outcome: 26 without verified finals, 36 without a matched official result
+   by week: {10: {'bets': 24, 'roi': -0.157}, 11: {'bets': 26, 'roi': -0.031}, 12: {'bets': 10, 'roi': 0.114}, 13: {'bets': 32, 'roi': -0.408}} | quote age at kickoff, hours: median 4.2, max 92.9 | model cutoffs used: ['2026 wk 9']
+   net ROI -17.9% | hit 43.5% | game-clustered 90% -39.2% to +5.0%, 95% -43.2% to +9.1% | P(ROI >= 10%) 2% | control (all other logged DK receiving unders): n 878, ROI -4.3%
+   health comparison: 948/970 lines with all fields
+   health beyond price only: coef +0.085 (se 0.093, p 0.359), n 948, games 51
+   health beyond price + role (his share of the team's posted lines): coef +0.087 (se 0.093, p 0.347), n 948, games 51
 ```

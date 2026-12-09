@@ -1,5 +1,4 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 CLE,Carson Schwesinger,LB,0.93,out,0.0,0.8,out,False
 DET,Malcolm Rodriguez,LB,0.57,out,0.0,0.8,reserve,False
-MIN,Andrew Van Ginkel,EDGE,0.62,out,0.0,0.82,out,False
-NE,Marcus Jones,CB,0.86,doubt,0.78,0.96,listed,True
+MIN,Andrew Van Ginkel,EDGE,0.62,out,0.0,0.8,out,False

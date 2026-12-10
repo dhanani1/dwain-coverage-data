@@ -1,30 +1,10 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
-14,man-beater vs man-heavy defence,George Kittle,TE,SF,LAR,man YPRR,2.98,1,24,0.254,1.0,59,man rate,0.301,3,0.274,10 of 12,0.83,,66,-0.431,4.72,"George Kittle vs man coverage
-
-2.98 YPRR (1st of 24 TEs) | 25% TPRR (1st) on 59 routes
-
-LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games",201,2026-12-13 16:25,True,True,True,True,ready,True
-14,QB clean pocket vs low-pressure defence,Jared Goff,QB,DET,TEN,clean-pocket EPA/DB,0.429,4,20,,,292,pressure rate,0.284,1,0.326,11 of 12,0.92,,98,2.35,3.95,"Jared Goff from a clean pocket
+14,QB clean pocket vs low-pressure defence,Jared Goff,QB,DET,TEN,clean-pocket EPA/DB,0.429,4,20,,,292,pressure rate,0.284,1,0.309,11 of 12,0.92,,67,,3.95,"Jared Goff from a clean pocket
 
 +0.43 EPA per dropback (4th of 20 QBs) on 292 dropbacks | -0.17 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 11 of 12 opponents were pressured less vs TEN than in their other games",241,2026-12-13 13:00,True,True,True,True,ready,True
-14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,70,0.261,9.0,199,zone rate,0.831,4,0.855,9 of 12,0.75,,68,0.043,3.8,"Zay Flowers vs zone coverage
-
-3.28 YPRR (2nd of 70 WRs) | 26% TPRR (9th) on 199 routes
-
-TB plays zone on 83% of dropbacks (4th most) and 9 of 12 opponents saw more zone vs TB than in their other games",200,2026-12-13 13:00,True,True,True,True,ready,True
-14,QB clean pocket vs low-pressure defence,Sam Darnold,QB,SEA,NYG,clean-pocket EPA/DB,0.451,2,20,,,169,pressure rate,0.321,4,0.362,8 of 12,0.67,,72,0.663,2.61,"Sam Darnold from a clean pocket
-
-+0.45 EPA per dropback (2nd of 20 QBs) on 169 dropbacks | -0.71 under pressure
-
-NYG pressures on 32% of dropbacks (4th lowest) and 8 of 12 opponents were pressured less vs NYG than in their other games",234,2026-12-13 16:25,True,True,True,True,ready,True
-14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,11,57,0.3,8.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,83,-0.397,2.1,"Ja'Marr Chase vs man coverage
-
-2.52 YPRR (11th of 57 WRs) | 30% TPRR (8th) on 80 routes
-
-KC plays man on 26% of dropbacks (6th most) and 8 of 12 opponents saw more man vs KC than in their other games",199,2026-12-13 13:00,True,True,True,True,ready,True
-14,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,WAS,clean-pocket EPA/DB,0.319,10,20,,,292,pressure rate,0.329,5,0.342,10 of 12,0.83,,82,0.991,1.65,"C.J. Stroud from a clean pocket
+14,QB clean pocket vs low-pressure defence,C.J. Stroud,QB,HOU,WAS,clean-pocket EPA/DB,0.319,10,20,,,292,pressure rate,0.329,5,0.354,10 of 12,0.83,,67,,1.65,"C.J. Stroud from a clean pocket
 
 +0.32 EPA per dropback (10th of 20 QBs) on 292 dropbacks | -0.06 under pressure
 

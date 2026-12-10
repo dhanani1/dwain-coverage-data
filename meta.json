@@ -22,15 +22,15 @@
  "forecast": {
   "active": true,
   "reason": "ok",
-  "built_at_utc": "2026-12-08T13:16:48Z",
+  "built_at_utc": "2026-12-10T18:07:37Z",
   "week": 14,
   "norm_only": [
    "disguise",
    "run_blitz"
   ]
  },
- "built_at_utc": "2026-12-09T16:10:46.428288Z",
- "players": 564,
+ "built_at_utc": "2026-12-10T19:21:09.983018Z",
+ "players": 563,
  "defenses": 32,
  "manzone_lookup_cols": 83,
  "def_lookup_cols": 23,
@@ -40,6 +40,6 @@
  "qb_cols": 122,
  "rbs": 108,
  "rb_cols": 135,
- "manzone_rows": 560,
+ "manzone_rows": 559,
  "manzone_cols": 80
 }

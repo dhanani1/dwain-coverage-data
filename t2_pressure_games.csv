@@ -385,3 +385,5 @@ week,offense,defense,dropbacks,pressure_rate,epa_per_db
 13,TB,LAC,30,0.2,0.4042
 13,TEN,WAS,27,0.2593,0.5737
 13,WAS,TEN,37,0.2973,0.0231
+14,MIN,NE,40,0.35,-0.1363
+14,NE,MIN,37,0.3784,-0.3459

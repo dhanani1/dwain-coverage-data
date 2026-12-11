@@ -1,17 +1,16 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 ATL,LaCale London,DL,0.53,out,0.0,0.82,out,False
 ATL,Gervon Dexter Sr.,DL,0.59,doubt,0.68,0.9,listed,False
-BAL,Trey Hendrickson,EDGE,0.67,out,0.11,0.93,out,True
+BAL,Trey Hendrickson,EDGE,0.67,out,0.0,0.82,out,False
 BUF,Greg Rousseau,EDGE,0.63,out,0.0,0.82,out,False
 CLE,Carson Schwesinger,LB,0.93,out,0.0,0.8,reserve,False
 DET,Malcolm Rodriguez,LB,0.57,out,0.0,0.8,reserve,False
-DET,Derrick Moore,EDGE,0.59,doubt,0.5,0.86,listed,True
-GB,Lukas Van Ness,EDGE,0.54,out,0.31,0.92,listed,True
-LAR,Myles Garrett,EDGE,0.58,out,0.11,0.93,out,True
-LAR,Emmanuel Forbes,CB,0.71,doubt,0.51,0.96,listed,True
+DET,Derrick Moore,EDGE,0.59,doubt,0.59,0.86,listed,False
+LAR,Josh Wallace,CB,0.95,doubt,0.69,0.95,listed,False
 MIA,Chris Johnson,CB,0.97,out,0.0,0.8,reserve,False
 MIA,Dante Trader Jr.,S,0.56,doubt,0.56,0.92,listed,False
-PHI,Tariq Woolen,CB,0.87,out,0.01,0.8,out,True
-PHI,Jeremiah Trotter Jr.,LB,0.82,out,0.03,0.93,out,True
+NO,Carl Granderson,EDGE,0.7,doubt,0.79,0.93,listed,False
+PHI,Tariq Woolen,CB,0.87,out,0.0,0.8,out,False
+PHI,Jeremiah Trotter Jr.,LB,0.82,out,0.0,0.86,out,False
 SF,Malik Mustapha,S,0.6,out,0.0,0.8,reserve,False
 WAS,Charles Omenihu,DL,0.63,out,0.0,0.82,out,False

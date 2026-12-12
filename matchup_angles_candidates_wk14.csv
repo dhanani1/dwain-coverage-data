@@ -1,5 +1,5 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,8,57,0.282,13.0,71,man rate,0.427,1,0.381,11 of 12,0.92,,52,-0.121,5.11,"Drake London vs man coverage
+14,man-beater vs man-heavy defence,Drake London,WR,ATL,CLE,man YPRR,2.75,8,57,0.282,13.0,71,man rate,0.427,1,0.381,11 of 12,0.92,,50,-0.121,5.11,"Drake London vs man coverage
 
 2.75 YPRR (8th of 57 WRs) | 28% TPRR (13th) on 71 routes
 
@@ -21,7 +21,7 @@ CLE plays man on 43% of dropbacks (most in the NFL) and 11 of 12 opponents saw m
 +0.43 EPA per dropback (4th of 20 QBs) on 292 dropbacks | -0.17 under pressure
 
 TEN pressures on 28% of dropbacks (lowest in the NFL) and 11 of 12 opponents were pressured less vs TEN than in their other games",241,2026-12-13 13:00,True,True,True,True,,ready,True
-14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,68,0.261,9.0,199,zone rate,0.831,4,0.855,9 of 12,0.75,,86,0.076,3.81,"Zay Flowers vs zone coverage
+14,zone-beater vs zone-heavy defence,Zay Flowers,WR,BAL,TB,zone YPRR,3.28,2,68,0.261,9.0,199,zone rate,0.831,4,0.855,9 of 12,0.75,,84,0.076,3.81,"Zay Flowers vs zone coverage
 
 3.28 YPRR (2nd of 68 WRs) | 26% TPRR (9th) on 199 routes
 
@@ -36,7 +36,7 @@ NE plays man on 31% of dropbacks (2nd most) and 12 of 13 opponents saw more man 
 1.98 YPRR (8th of 27 TEs) | 19% TPRR (12th) on 161 routes
 
 MIN plays zone on 84% of dropbacks (2nd most) and 12 of 13 opponents saw more zone vs MIN than in their other games",205,2026-12-10 20:15,False,True,False,False,game already kicked off,ready,True
-14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,12,68,0.271,8.0,214,zone rate,0.807,8,0.853,12 of 12,1.0,"MIA missing Chris Johnson (CB, out), Dante Trader Jr. (S, doubt)",59,0.297,3.02,"Luther Burden III vs zone coverage
+14,zone-beater vs zone-heavy defence,Luther Burden III,WR,CHI,MIA,zone YPRR,2.53,12,68,0.271,8.0,214,zone rate,0.807,8,0.853,12 of 12,1.0,"MIA missing Chris Johnson (CB, out), Dante Trader Jr. (S, doubt)",57,0.297,3.02,"Luther Burden III vs zone coverage
 
 2.53 YPRR (12th of 68 WRs) | 27% TPRR (8th) on 214 routes
 
@@ -63,7 +63,7 @@ PIT pressures on 31% of dropbacks (3rd lowest) and 8 of 12 opponents were pressu
 +0.45 EPA per dropback (2nd of 20 QBs) on 169 dropbacks | -0.71 under pressure
 
 NYG pressures on 32% of dropbacks (4th lowest) and 8 of 12 opponents were pressured less vs NYG than in their other games",234,2026-12-13 16:25,True,True,True,True,,ready,True
-14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,11,57,0.3,7.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,90,-0.399,2.11,"Ja'Marr Chase vs man coverage
+14,man-beater vs man-heavy defence,Ja'Marr Chase,WR,CIN,KC,man YPRR,2.52,11,57,0.3,7.0,80,man rate,0.265,6,0.29,8 of 12,0.67,,89,-0.399,2.11,"Ja'Marr Chase vs man coverage
 
 2.52 YPRR (11th of 57 WRs) | 30% TPRR (7th) on 80 routes
 

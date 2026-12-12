@@ -23,8 +23,8 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,SF
 55717,Marcus Jones,NE,Sometimes,Slot,Yes,13,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.091,0.182,0.727,MIN
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,12,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.003,0.007,0.99,PIT
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,12,2,11.0,1.0,"Savion Williams, Kendrick Bourne, Christian Kirk",0.25,0.243,0.507,TEN
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,5,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.621,0.372,0.007,SEA
-11854,Rasul Douglas,WAS,Sometimes,Both sides,No,12,1,15.0,2.0,"Elic Ayomanor, Kayshon Boutte, Mike Evans",0.531,0.428,0.041,HOU
 83122,Josh Jobe,SEA,Sometimes,Both sides,No,12,2,16.0,1.0,"George Pickens, Mike Evans, Brian Thomas Jr.",0.481,0.496,0.023,NYG
 141857,Myles Harden,CLE,Sometimes,Slot,Yes,12,2,16.0,1.0,"Dohnte Meyers, Wan'Dale Robinson, Andrei Iosivas",0.012,0.015,0.973,ATL
 130628,Quinyon Mitchell,PHI,Sometimes,Both sides,No,12,1,16.0,2.0,"Malik Nabers, Courtland Sutton, Davante Adams",0.217,0.767,0.016,IND
@@ -35,7 +35,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 144980,Justin Walley,IND,Sometimes,Outside + slot,No,10,1,,,Nico Collins,0.299,0.117,0.583,PHI
 173110,Will Lee III,CAR,Sometimes,Both sides,No,10,1,,,DeVonta Smith,0.469,0.451,0.081,NO
 145096,Kalen King,ARI,Sometimes,Slot,Yes,10,1,,,Tutu Atwell,0.0,0.0,1.0,BYE
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,12,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.25,0.243,0.507,TEN
 157129,Davison Igbinosun,BUF,No,Both sides,,12,1,,,,0.488,0.481,0.031,GB
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,PIT
 163644,Keionte Scott,TB,No,Slot,,12,1,,,,0.0,0.0,1.0,BAL
@@ -43,6 +42,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 49564,Rock Ya-Sin,DET,Sometimes,Both sides,,10,0,15.0,2.0,"D.K. Metcalf, A.J. Brown",0.526,0.421,0.053,TEN
 83341,Greg Newsome II,NYG,Sometimes,Left side,No,9,2,17.0,0.0,"Elic Ayomanor, Davante Adams",0.824,0.146,0.03,SEA
 27069,Isaiah Rodgers,MIN,Sometimes,Both sides,,9,0,17.0,2.0,"Romeo Doubs, Jameson Williams",0.522,0.443,0.035,NE
+11854,Rasul Douglas,WAS,Sometimes,Both sides,,12,0,15.0,2.0,"Kayshon Boutte, Mike Evans",0.531,0.428,0.041,HOU
 61790,Tariq Woolen,PHI,Sometimes,Both sides,No,12,2,16.0,0.0,"George Pickens, Malachi Fields",0.792,0.2,0.007,IND
 45644,Brandon Stephens,NYJ,Sometimes,Right side,,12,0,16.0,2.0,"Xavier Legette, Calvin Austin III",0.0,0.964,0.036,DEN
 124075,Dru Phillips,NYG,Sometimes,Slot,,11,0,17.0,2.0,"Tyler Lockett, Jalen Tolbert",0.0,0.004,0.996,SEA

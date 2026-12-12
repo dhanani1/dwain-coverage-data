@@ -2,11 +2,11 @@ team,name,grp,share,status,p_available,snap_cap,state,provisional
 ATL,LaCale London,DL,0.53,out,0.0,0.82,out,False
 ATL,Gervon Dexter Sr.,DL,0.59,doubt,0.68,0.9,listed,False
 BAL,Trey Hendrickson,EDGE,0.67,out,0.0,0.82,out,False
-BUF,Greg Rousseau,EDGE,0.63,out,0.0,0.82,out,False
+BUF,Greg Rousseau,EDGE,0.63,out,0.0,0.86,out,False
 CLE,Carson Schwesinger,LB,0.93,out,0.0,0.8,reserve,False
 DET,Malcolm Rodriguez,LB,0.57,out,0.0,0.8,reserve,False
 DET,Derrick Moore,EDGE,0.59,doubt,0.59,0.86,listed,False
-LAR,Josh Wallace,CB,0.95,doubt,0.69,0.95,listed,False
+LAR,Josh Wallace,CB,0.95,out,0.01,1.0,out,False
 MIA,Chris Johnson,CB,0.97,out,0.0,0.8,reserve,False
 MIA,Dante Trader Jr.,S,0.56,doubt,0.56,0.92,listed,False
 NO,Carl Granderson,EDGE,0.7,doubt,0.79,0.93,listed,False

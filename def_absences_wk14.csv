@@ -9,8 +9,8 @@ DET,Derrick Moore,EDGE,0.59,doubt,0.59,0.86,listed,False
 LAR,Josh Wallace,CB,0.95,out,0.01,1.0,out,False
 MIA,Chris Johnson,CB,0.97,out,0.0,0.8,reserve,False
 MIA,Dante Trader Jr.,S,0.56,doubt,0.56,0.92,listed,False
-NO,Carl Granderson,EDGE,0.7,doubt,0.79,0.93,listed,False
-PHI,Tariq Woolen,CB,0.87,out,0.0,0.8,out,False
+NO,Carl Granderson,EDGE,0.7,out,0.48,0.85,listed,False
+PHI,Tariq Woolen,CB,0.87,out,0.0,0.82,out,False
 PHI,Jeremiah Trotter Jr.,LB,0.82,out,0.0,0.86,out,False
 SF,Malik Mustapha,S,0.6,out,0.0,0.8,reserve,False
 WAS,Charles Omenihu,DL,0.63,out,0.0,0.82,out,False

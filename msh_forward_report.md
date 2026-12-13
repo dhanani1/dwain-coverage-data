@@ -1,12 +1,12 @@
 # Frozen receiving-under rule (MSH): forward report
 
-Written 2026-12-13 14:17 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
+Written 2026-12-13 18:18 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
 
 - Week 10: all games and stats verified (28 of 28 teams); stats last ingested 2026-11-17 08:58 ET
 - Week 11: all games and stats verified (26 of 26 teams); stats last ingested 2026-11-25 14:25 ET
 - Week 12: waiting on 2026_12_BAL_HOU final (32 of 32 teams); stats last ingested 2026-12-01 07:37 ET
 - Week 13: all games and stats verified (28 of 28 teams); stats last ingested 2026-12-08 09:27 ET
-- Week 14: waiting on ATL, BAL, BUF, CAR, CHI, CIN, CLE, DEN, DET, GB, HOU, IND, JAX, KC, LA, LAC, LV, MIA, NO, NYG, NYJ, PHI, PIT, SEA, SF, TB, TEN, WAS, 2026_14_ATL_CLE final, 2026_14_BUF_GB final, 2026_14_CHI_MIA final, 2026_14_DEN_NYJ final, 2026_14_HOU_WAS final, 2026_14_IND_PHI final, 2026_14_KC_CIN final, 2026_14_LAC_LV final, 2026_14_LA_SF final, 2026_14_NO_CAR final, 2026_14_NYG_SEA final, 2026_14_PIT_JAX final, 2026_14_TB_BAL final, 2026_14_TEN_DET final (2 of 30 teams); stats last ingested 2026-12-11 10:18 ET
+- Week 14: waiting on BUF, GB, JAX, LA, LAC, LV, NYG, PIT, SEA, SF, 2026_14_ATL_CLE final, 2026_14_BUF_GB final, 2026_14_CHI_MIA final, 2026_14_DEN_NYJ final, 2026_14_HOU_WAS final, 2026_14_IND_PHI final, 2026_14_KC_CIN final, 2026_14_LAC_LV final, 2026_14_LA_SF final, 2026_14_NO_CAR final, 2026_14_NYG_SEA final, 2026_14_PIT_JAX final, 2026_14_TB_BAL final, 2026_14_TEN_DET final (20 of 30 teams); stats last ingested 2026-12-13 18:18 ET
 
 ```
 MSH excluded 1 mixed-game snapshot(s) from grading: [(11, '2026-11-16 09:33')]

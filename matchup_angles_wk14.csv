@@ -1,13 +1,1 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
-14,man-beater vs man-heavy defence,George Kittle,TE,SF,LAR,man YPRR,2.98,1,25,0.254,2.0,59,man rate,0.301,3,0.274,10 of 12,0.83,"LAR missing Josh Wallace (CB, out)",63,-0.428,4.36,"George Kittle vs man coverage
-
-2.98 YPRR (1st of 25 TEs) | 25% TPRR (2nd) on 59 routes
-
-LAR plays man on 30% of dropbacks (3rd most) and 10 of 12 opponents saw more man vs LAR than in their other games
-
-LAR missing Josh Wallace (CB, out)",237,2026-12-13 16:25,True,True,True,True,ready,True
-14,QB clean pocket vs low-pressure defence,Sam Darnold,QB,SEA,NYG,clean-pocket EPA/DB,0.451,2,20,,,169,pressure rate,0.321,4,0.363,8 of 12,0.67,,75,0.663,2.62,"Sam Darnold from a clean pocket
-
-+0.45 EPA per dropback (2nd of 20 QBs) on 169 dropbacks | -0.71 under pressure
-
-NYG pressures on 32% of dropbacks (4th lowest) and 8 of 12 opponents were pressured less vs NYG than in their other games",234,2026-12-13 16:25,True,True,True,True,ready,True

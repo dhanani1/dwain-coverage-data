@@ -1,115 +1,117 @@
-player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2025 G,2025 Shadow G,Shadowed,Left %,Right %,Slot %,Wk 14 Opp
-156083,Joshua Williams,TEN,Yes,Both sides,No,8,5,,,"Treylon Burks, Brian Thomas Jr., George Pickens, Tee Higgins, Denzel Boston",0.508,0.485,0.007,DET
-83119,Pat Surtain II,DEN,Yes,Both sides,No,10,3,14.0,8.0,"Garrett Wilson, Tetairoa McMillan, Davante Adams, Brian Thomas Jr., Christian Watson",0.429,0.533,0.038,NYJ
-131679,Christian Gonzalez,NE,Yes,Both sides,No,11,8,14.0,2.0,"Justin Jefferson, DJ Moore, Quentin Johnston, Amon-Ra St. Brown, Matthew Golden",0.503,0.436,0.061,MIN
-101376,DJ Turner II,CIN,Yes,Both sides,No,13,5,17.0,6.0,"Chris Olave, D.K. Metcalf, Chris Bell, Emeka Egbuka, Zay Flowers",0.492,0.462,0.046,KC
-89148,Charles Woods,NE,Sometimes,Both sides,No,11,3,,,"Tyrell Shavers, Tim Patrick, Germie Bernard",0.333,0.563,0.103,MIN
-79181,Christian Benford,BUF,Sometimes,Both sides,No,9,1,14.0,5.0,"Nico Collins, Ja'Marr Chase, D.K. Metcalf, Drake London, Chris Olave",0.49,0.455,0.056,GB
-26940,D.J. Reed,DET,Sometimes,Both sides,Yes,10,1,11.0,4.0,"Michael Wilson, Jordan Addison, Marquez Valdes-Scantling, Romeo Doubs, Jerry Jeudy",0.443,0.517,0.04,TEN
-40588,L'Jarius Sneed,KC,Sometimes,Slot,,6,0,7.0,3.0,"Marvin Harrison Jr., Nico Collins, Davante Adams",0.072,0.014,0.913,CIN
-100903,Sauce Gardner,IND,Sometimes,Right side,,11,0,11.0,5.0,"Drake London, Courtland Sutton, George Pickens, Mike Evans, D.K. Metcalf",0.013,0.933,0.053,PHI
-43034,Charvarius Ward,IND,Sometimes,Left side,No,11,1,7.0,3.0,"Justin Jefferson, Brian Thomas Jr., Nico Collins, Davante Adams",0.89,0.052,0.058,PHI
-83259,Riley Moss,DEN,Sometimes,Both sides,No,12,1,17.0,5.0,"Adonai Mitchell, Marquise Brown, Jakobi Meyers, Tee Higgins, Alec Pierce",0.519,0.459,0.022,NYJ
-65033,Akayleb Evans,CAR,Sometimes,Both sides,No,5,1,,,Darius Cooper,0.437,0.533,0.03,NO
-55619,Amik Robertson,WAS,Sometimes,Outside + slot,,10,0,17.0,5.0,"KaVontae Turpin, Christian Watson, Wan'Dale Robinson, Justin Jefferson, Tez Johnson",0.269,0.49,0.241,HOU
+player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2025 G,2025 Shadow G,Shadowed,Left %,Right %,Slot %,Wk 15 Opp
+156083,Joshua Williams,TEN,Yes,Both sides,No,8,4,,,"Treylon Burks, George Pickens, Tee Higgins, Denzel Boston",0.508,0.485,0.007,IND
+83119,Pat Surtain II,DEN,Yes,Both sides,No,10,3,14.0,8.0,"Garrett Wilson, Tetairoa McMillan, Davante Adams, Brian Thomas Jr., Christian Watson",0.429,0.53,0.041,LV
+131679,Christian Gonzalez,NE,Yes,Both sides,No,11,8,14.0,2.0,"Justin Jefferson, DJ Moore, Quentin Johnston, Amon-Ra St. Brown, Matthew Golden",0.503,0.436,0.061,KC
+101376,DJ Turner II,CIN,Yes,Both sides,No,13,5,17.0,6.0,"Chris Olave, D.K. Metcalf, Chris Bell, Emeka Egbuka, Zay Flowers",0.491,0.464,0.046,CAR
+26940,D.J. Reed,DET,Sometimes,Both sides,Yes,10,2,11.0,4.0,"Michael Wilson, Bryce Lance, Jordan Addison, Marquez Valdes-Scantling, Romeo Doubs",0.443,0.517,0.04,MIN
+89148,Charles Woods,NE,Sometimes,Both sides,No,11,3,,,"Tyrell Shavers, Tim Patrick, Germie Bernard",0.333,0.563,0.103,KC
+79181,Christian Benford,BUF,Sometimes,Both sides,No,10,1,14.0,5.0,"Nico Collins, Ja'Marr Chase, D.K. Metcalf, Drake London, Chris Olave",0.487,0.462,0.051,CHI
+40588,L'Jarius Sneed,KC,Sometimes,Slot,,6,0,7.0,3.0,"Marvin Harrison Jr., Nico Collins, Davante Adams",0.072,0.014,0.913,NE
+100903,Sauce Gardner,IND,Sometimes,Right side,,11,0,11.0,5.0,"Drake London, Courtland Sutton, George Pickens, Mike Evans, D.K. Metcalf",0.013,0.933,0.053,TEN
+43034,Charvarius Ward,IND,Sometimes,Left side,No,11,1,7.0,3.0,"Justin Jefferson, Brian Thomas Jr., Nico Collins, Davante Adams",0.89,0.052,0.058,TEN
+83259,Riley Moss,DEN,Sometimes,Both sides,No,12,1,17.0,5.0,"Adonai Mitchell, Marquise Brown, Jakobi Meyers, Tee Higgins, Alec Pierce",0.519,0.459,0.022,LV
+65033,Akayleb Evans,CAR,Sometimes,Both sides,No,5,1,,,Darius Cooper,0.437,0.533,0.03,CIN
+55619,Amik Robertson,WAS,Sometimes,Outside + slot,,10,0,17.0,5.0,"KaVontae Turpin, Christian Watson, Wan'Dale Robinson, Justin Jefferson, Tez Johnson",0.269,0.49,0.241,ATL
 76625,Asante Samuel Jr.,PIT,Sometimes,Both sides,No,12,3,5.0,0.0,"Bryce Lance, Jerry Jeudy, Mack Hollins",0.582,0.403,0.014,JAX
-146746,Maxwell Hairston,BUF,Sometimes,Both sides,No,12,3,11.0,1.0,"Xavier Worthy, Romeo Doubs, Kayshon Boutte, Jaylen Waddle",0.473,0.509,0.018,GB
-49335,Carlton Davis III,NE,Sometimes,Both sides,No,6,2,17.0,2.0,"Jordan Addison, Rashid Shaheed, Isaiah Bond, D.K. Metcalf",0.603,0.374,0.023,MIN
-101388,Devon Witherspoon,SEA,Sometimes,Outside + slot,Yes,12,2,12.0,2.0,"Keenan Allen, Demario Douglas, Xavier Smith, Greg Dortch",0.266,0.245,0.488,NYG
-55586,A.J. Terrell,ATL,Sometimes,Both sides,,9,0,15.0,4.0,"Konata Mumpfield, Jaxon Smith-Njigba, Tetairoa McMillan, Keon Coleman",0.476,0.515,0.009,CLE
-121906,Upton Stout,SF,Sometimes,Slot,,11,0,16.0,4.0,"Chimere Dike, Greg Dortch, Xavier Smith, Jaylin Noel",0.0,0.004,0.996,LAR
-72191,Trent McDuffie,LAR,Sometimes,Both sides,Yes,9,2,13.0,1.0,"Josh Downs, Malik Nabers, Amon-Ra St. Brown",0.422,0.384,0.194,SF
-131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,SF
-55717,Marcus Jones,NE,Sometimes,Slot,Yes,13,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.091,0.182,0.727,MIN
-100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,13,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.008,0.986,NYJ
+72191,Trent McDuffie,LAR,Sometimes,Both sides,Yes,10,3,13.0,1.0,"Mike Evans, Josh Downs, Malik Nabers, Amon-Ra St. Brown",0.422,0.395,0.184,DAL
+49335,Carlton Davis III,NE,Sometimes,Both sides,No,6,2,17.0,2.0,"Jordan Addison, Rashid Shaheed, Isaiah Bond, D.K. Metcalf",0.603,0.374,0.023,KC
+146746,Maxwell Hairston,BUF,Sometimes,Both sides,No,13,3,11.0,1.0,"Xavier Worthy, Romeo Doubs, Kayshon Boutte, Jaylen Waddle",0.473,0.502,0.025,CHI
+55586,A.J. Terrell,ATL,Sometimes,Both sides,,9,0,15.0,4.0,"Konata Mumpfield, Jaxon Smith-Njigba, Tetairoa McMillan, Keon Coleman",0.478,0.513,0.009,WAS
+101388,Devon Witherspoon,SEA,Sometimes,Outside + slot,Yes,13,2,12.0,2.0,"Keenan Allen, Demario Douglas, Xavier Smith, Greg Dortch",0.253,0.246,0.501,PHI
+121906,Upton Stout,SF,Sometimes,Slot,,12,0,16.0,4.0,"Chimere Dike, Greg Dortch, Xavier Smith, Jaylin Noel",0.0,0.003,0.997,LAC
+131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,DAL
+55717,Marcus Jones,NE,Sometimes,Slot,Yes,13,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.091,0.182,0.727,KC
+100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,13,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.011,0.983,LV
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,12,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.003,0.007,0.99,PIT
-52280,Paulson Adebo,NYG,Sometimes,Both sides,,5,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.621,0.372,0.007,SEA
-83122,Josh Jobe,SEA,Sometimes,Both sides,No,12,2,16.0,1.0,"George Pickens, Mike Evans, Brian Thomas Jr.",0.481,0.496,0.023,NYG
-11854,Rasul Douglas,WAS,Sometimes,Both sides,No,13,1,15.0,2.0,"Elic Ayomanor, Kayshon Boutte, Mike Evans",0.521,0.441,0.038,HOU
+52280,Paulson Adebo,NYG,Sometimes,Both sides,,6,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.622,0.372,0.006,CLE
+11854,Rasul Douglas,WAS,Sometimes,Both sides,No,13,1,15.0,2.0,"Elic Ayomanor, Kayshon Boutte, Mike Evans",0.521,0.441,0.038,ATL
 160766,Travis Hunter,JAX,Sometimes,Both sides,No,12,2,7.0,0.0,"Malik Nabers, Nico Collins",0.478,0.499,0.023,PIT
-141857,Myles Harden,CLE,Sometimes,Slot,Yes,13,2,16.0,1.0,"Dohnte Meyers, Wan'Dale Robinson, Andrei Iosivas",0.011,0.014,0.976,ATL
-130628,Quinyon Mitchell,PHI,Sometimes,Both sides,No,13,1,16.0,2.0,"Malik Nabers, Courtland Sutton, Davante Adams",0.231,0.749,0.02,IND
-146727,Kamari Lassiter,HOU,Sometimes,Right side,Yes,13,1,16.0,2.0,"Darnell Mooney, Brian Thomas Jr., Emeka Egbuka",0.045,0.861,0.093,WAS
-98253,Derek Stingley Jr.,HOU,Sometimes,Left side,No,13,1,17.0,2.0,"Malik Nabers, Courtland Sutton, Mike Evans",0.927,0.068,0.005,WAS
-97230,Marcus Harris,TEN,Sometimes,Slot,Yes,11,1,9.0,1.0,"Isaiah Williams, Christian Kirk",0.032,0.032,0.936,DET
-145096,Kalen King,ARI,Sometimes,Slot,Yes,10,1,,,Tutu Atwell,0.0,0.0,1.0,BYE
-157650,Mansoor Delane,KC,Sometimes,Right side,No,10,1,,,Ja'Marr Chase,0.091,0.883,0.026,CIN
-144980,Justin Walley,IND,No,Slot,,11,1,,,,0.277,0.107,0.616,PHI
-173110,Will Lee III,CAR,No,Both sides,,11,1,,,,0.466,0.461,0.073,NO
-157129,Davison Igbinosun,BUF,No,Both sides,,12,1,,,,0.488,0.481,0.031,GB
-50437,Mike Jackson,CAR,Sometimes,Both sides,No,7,1,17.0,1.0,"Chris Olave, Kevin Austin Jr.",0.502,0.49,0.008,NO
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,13,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.282,0.247,0.471,TEN
+83122,Josh Jobe,SEA,Sometimes,Both sides,No,13,2,16.0,1.0,"George Pickens, Mike Evans, Brian Thomas Jr.",0.492,0.487,0.021,PHI
+141857,Myles Harden,CLE,Sometimes,Slot,Yes,13,2,16.0,1.0,"Dohnte Meyers, Wan'Dale Robinson, Andrei Iosivas",0.011,0.014,0.976,NYG
+130628,Quinyon Mitchell,PHI,Sometimes,Both sides,No,13,1,16.0,2.0,"Malik Nabers, Courtland Sutton, Davante Adams",0.231,0.749,0.02,SEA
+146727,Kamari Lassiter,HOU,Sometimes,Right side,Yes,13,1,16.0,2.0,"Darnell Mooney, Brian Thomas Jr., Emeka Egbuka",0.045,0.861,0.093,JAX
+98253,Derek Stingley Jr.,HOU,Sometimes,Left side,No,13,1,17.0,2.0,"Malik Nabers, Courtland Sutton, Mike Evans",0.927,0.068,0.005,JAX
+97230,Marcus Harris,TEN,Sometimes,Slot,Yes,11,1,9.0,1.0,"Isaiah Williams, Christian Kirk",0.032,0.032,0.936,IND
+145096,Kalen King,ARI,Sometimes,Slot,Yes,10,1,,,Tutu Atwell,0.0,0.0,1.0,NYJ
+157650,Mansoor Delane,KC,Sometimes,Right side,No,10,1,,,Ja'Marr Chase,0.091,0.883,0.026,NE
+144980,Justin Walley,IND,No,Slot,,11,1,,,,0.277,0.107,0.616,TEN
+173110,Will Lee III,CAR,No,Both sides,,11,1,,,,0.466,0.461,0.073,CIN
+50437,Mike Jackson,CAR,Sometimes,Both sides,No,7,1,17.0,1.0,"Chris Olave, Kevin Austin Jr.",0.502,0.494,0.004,CIN
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,13,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.281,0.247,0.472,MIN
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,PIT
-34057,Mike Hughes,ATL,Sometimes,Outside + slot,,13,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.416,0.294,0.29,CLE
-83341,Greg Newsome II,NYG,Sometimes,Left side,No,9,2,17.0,0.0,"Elic Ayomanor, Davante Adams",0.824,0.146,0.03,SEA
-163644,Keionte Scott,TB,No,Slot,,13,1,,,,0.0,0.0,1.0,BAL
-27069,Isaiah Rodgers,MIN,Sometimes,Both sides,,9,0,17.0,2.0,"Romeo Doubs, Jameson Williams",0.522,0.443,0.035,NE
-49564,Rock Ya-Sin,DET,Sometimes,Both sides,,11,0,15.0,2.0,"D.K. Metcalf, A.J. Brown",0.527,0.422,0.051,TEN
-61790,Tariq Woolen,PHI,Sometimes,Both sides,No,12,2,16.0,0.0,"George Pickens, Malachi Fields",0.792,0.2,0.007,IND
-124075,Dru Phillips,NYG,Sometimes,Slot,,11,0,17.0,2.0,"Tyler Lockett, Jalen Tolbert",0.0,0.004,0.996,SEA
-45644,Brandon Stephens,NYJ,Sometimes,Right side,,13,0,16.0,2.0,"Xavier Legette, Calvin Austin III",0.0,0.961,0.039,DEN
-44027,Byron Murphy Jr.,MIN,Sometimes,Outside + slot,No,13,1,17.0,1.0,"Jalen Coker, Amon-Ra St. Brown",0.429,0.282,0.288,NE
-146602,Kool-Aid McKinstry,NO,Sometimes,Both sides,No,13,1,17.0,1.0,"Justin Jefferson, Beaux Collins",0.486,0.486,0.028,CAR
-99734,Jarvis Brownlee Jr.,NYJ,No,Slot,,7,0,9.0,1.0,,0.014,0.021,0.964,DEN
-97676,Josh Wallace,LAR,No,Outside + slot,,12,1,6.0,0.0,,0.327,0.222,0.45,SF
-122628,Trey Amos,WAS,No,Both sides,,8,1,10.0,0.0,,0.504,0.47,0.027,HOU
-101364,Joey Porter Jr.,DAL,No,Both sides,,8,0,14.0,1.0,,0.484,0.5,0.016,BYE
-101384,Deonte Banks,NYG,No,Both sides,,10,1,14.0,0.0,,0.201,0.778,0.02,SEA
+34057,Mike Hughes,ATL,Sometimes,Outside + slot,,13,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.416,0.294,0.29,WAS
+83341,Greg Newsome II,NYG,Sometimes,Left side,No,9,2,17.0,0.0,"Elic Ayomanor, Davante Adams",0.824,0.146,0.03,CLE
+157129,Davison Igbinosun,BUF,No,Both sides,,13,1,,,,0.48,0.477,0.043,CHI
+163644,Keionte Scott,TB,No,Slot,,13,1,,,,0.0,0.0,1.0,NO
+27069,Isaiah Rodgers,MIN,Sometimes,Both sides,,9,0,17.0,2.0,"Romeo Doubs, Jameson Williams",0.522,0.443,0.035,DET
+49564,Rock Ya-Sin,DET,Sometimes,Both sides,,11,0,15.0,2.0,"D.K. Metcalf, A.J. Brown",0.527,0.422,0.051,MIN
+61790,Tariq Woolen,PHI,Sometimes,Both sides,No,12,2,16.0,0.0,"George Pickens, Malachi Fields",0.792,0.2,0.007,SEA
+45644,Brandon Stephens,NYJ,Sometimes,Right side,,13,0,16.0,2.0,"Xavier Legette, Calvin Austin III",0.0,0.961,0.039,ARI
+124075,Dru Phillips,NYG,Sometimes,Slot,,12,0,17.0,2.0,"Tyler Lockett, Jalen Tolbert",0.0,0.007,0.993,CLE
+44027,Byron Murphy Jr.,MIN,Sometimes,Outside + slot,No,13,1,17.0,1.0,"Jalen Coker, Amon-Ra St. Brown",0.429,0.282,0.288,DET
+146602,Kool-Aid McKinstry,NO,Sometimes,Both sides,No,13,1,17.0,1.0,"Justin Jefferson, Beaux Collins",0.486,0.486,0.028,TB
+99734,Jarvis Brownlee Jr.,NYJ,No,Slot,,7,0,9.0,1.0,,0.014,0.021,0.964,ARI
+97676,Josh Wallace,LAR,No,Outside + slot,,12,1,6.0,0.0,,0.327,0.222,0.45,DAL
+122628,Trey Amos,WAS,No,Both sides,,8,1,10.0,0.0,,0.504,0.47,0.027,ATL
+101364,Joey Porter Jr.,DAL,No,Both sides,,8,0,14.0,1.0,,0.484,0.5,0.016,LAR
 34918,Jamel Dean,PIT,No,Both sides,,11,1,14.0,0.0,,0.397,0.567,0.036,JAX
-98834,Cor'Dale Flott,TEN,No,Both sides,,11,0,14.0,1.0,,0.535,0.457,0.008,DET
-110542,Dee Alford,BUF,No,Slot,,10,0,15.0,1.0,,0.024,0.024,0.951,GB
-129537,Tarheeb Still,LAC,No,Slot,,10,0,15.0,1.0,,0.246,0.135,0.619,LV
-146704,Jason Marshall Jr.,MIA,No,Both sides,,13,0,12.0,1.0,,0.328,0.669,0.003,CHI
-99773,Renardo Green,SF,No,Both sides,,12,1,14.0,0.0,,0.474,0.526,0.0,LAR
-128375,Nohl Williams,KC,No,Left side,,13,1,14.0,0.0,,0.831,0.155,0.014,CIN
-11771,Marlon Humphrey,BAL,No,Right side,,12,0,15.0,1.0,,0.089,0.886,0.025,TB
-97539,Quincy Riley,NO,No,Both sides,,12,0,15.0,1.0,,0.46,0.529,0.011,CAR
-102955,Cam Hart,LAC,No,Both sides,,12,0,16.0,1.0,,0.3,0.678,0.022,LV
-144143,Nate Wiggins,BAL,No,Left side,,12,0,17.0,1.0,,0.95,0.008,0.043,TB
-157777,Jacob Parrish,TB,No,Right side,,12,0,17.0,1.0,,0.0,0.975,0.025,BAL
-97519,Dax Hill,CIN,No,Outside + slot,,13,1,17.0,0.0,,0.348,0.391,0.262,KC
-11815,Chidobe Awuzie,BAL,No,Right side,,13,0,14.0,0.0,,0.018,0.973,0.009,TB
-42894,Kristian Fulton,KC,No,Both sides,,12,0,8.0,0.0,,0.316,0.653,0.031,CIN
-49377,Donte Jackson,LAC,No,Both sides,,9,0,17.0,0.0,,0.674,0.287,0.039,LV
-49511,Taron Johnson,LV,No,Slot,,12,0,13.0,0.0,,0.0,0.0,1.0,LAC
-49558,Denzel Ward,CLE,No,Left side,,13,0,15.0,0.0,,0.926,0.051,0.023,ATL
-55592,Marco Wilson,CAR,No,Both sides,,3,0,,,,0.522,0.478,0.0,NO
-55593,CJ Henderson,ATL,No,Both sides,,12,0,,,,0.451,0.528,0.021,CLE
-55686,Deommodore Lenoir,SF,No,Both sides,,12,0,17.0,0.0,,0.456,0.451,0.094,LAR
+101384,Deonte Banks,NYG,No,Both sides,,11,1,14.0,0.0,,0.212,0.766,0.022,CLE
+98834,Cor'Dale Flott,TEN,No,Both sides,,11,0,14.0,1.0,,0.535,0.457,0.008,IND
+146704,Jason Marshall Jr.,MIA,No,Both sides,,13,0,12.0,1.0,,0.328,0.669,0.003,GB
+110542,Dee Alford,BUF,No,Slot,,11,0,15.0,1.0,,0.037,0.023,0.941,CHI
+129537,Tarheeb Still,LAC,No,Slot,,11,0,15.0,1.0,,0.262,0.128,0.611,SF
+128375,Nohl Williams,KC,No,Left side,,13,1,14.0,0.0,,0.831,0.155,0.014,NE
+99773,Renardo Green,SF,No,Both sides,,13,1,14.0,0.0,,0.5,0.5,0.0,LAC
+11771,Marlon Humphrey,BAL,No,Right side,,12,0,15.0,1.0,,0.089,0.886,0.025,PIT
+97539,Quincy Riley,NO,No,Both sides,,12,0,15.0,1.0,,0.46,0.529,0.011,TB
+102955,Cam Hart,LAC,No,Both sides,,13,0,16.0,1.0,,0.288,0.693,0.019,SF
+144143,Nate Wiggins,BAL,No,Left side,,12,0,17.0,1.0,,0.95,0.008,0.043,PIT
+157777,Jacob Parrish,TB,No,Right side,,12,0,17.0,1.0,,0.0,0.975,0.025,NO
+97519,Dax Hill,CIN,No,Outside + slot,,13,1,17.0,0.0,,0.351,0.389,0.261,CAR
+11815,Chidobe Awuzie,BAL,No,Right side,,13,0,14.0,0.0,,0.018,0.973,0.009,PIT
+42894,Kristian Fulton,KC,No,Both sides,,12,0,8.0,0.0,,0.316,0.653,0.031,NE
+49377,Donte Jackson,LAC,No,Both sides,,10,0,17.0,0.0,,0.678,0.29,0.033,SF
+49511,Taron Johnson,LV,No,Slot,,13,0,13.0,0.0,,0.0,0.0,1.0,DEN
+49558,Denzel Ward,CLE,No,Left side,,13,0,15.0,0.0,,0.926,0.051,0.023,NYG
+53750,Carrington Valentine,GB,No,Right side,,10,0,16.0,0.0,,0.096,0.86,0.044,MIA
+55592,Marco Wilson,CAR,No,Both sides,,3,0,,,,0.522,0.478,0.0,CIN
+55593,CJ Henderson,ATL,No,Both sides,,12,0,,,,0.451,0.528,0.021,WAS
+55686,Deommodore Lenoir,SF,No,Both sides,,13,0,17.0,0.0,,0.448,0.464,0.088,LAC
 55797,Montaric Brown,JAX,No,Both sides,,10,0,14.0,0.0,,0.486,0.498,0.016,PIT
-55912,Eric Stokes,LV,No,Left side,,12,0,16.0,0.0,,0.979,0.0,0.021,LAC
-55918,Ameer Speed,DAL,No,Both sides,,10,0,,,,0.51,0.462,0.029,BYE
-56158,DaRon Bland,DAL,No,Both sides,,10,0,12.0,0.0,,0.519,0.462,0.019,BYE
-56167,Keisean Nixon,GB,No,Left side,,12,0,17.0,0.0,,0.998,0.0,0.002,BUF
-56259,Jaylon Johnson,CHI,No,Left side,,13,0,7.0,0.0,,0.961,0.002,0.036,MIA
-60649,James Pierre,MIN,No,Both sides,,13,0,10.0,0.0,,0.355,0.633,0.012,NE
-66769,Zyon McCollum,TB,No,Left side,,13,0,13.0,0.0,,0.974,0.0,0.026,BAL
-79126,Cobie Durant,DAL,No,Outside + slot,,9,0,17.0,0.0,,0.395,0.391,0.214,BYE
-83217,Tyson Campbell,CLE,No,Right side,,12,0,17.0,0.0,,0.0,0.975,0.025,ATL
-83256,JuJu Brents,MIA,No,Both sides,,11,0,,,,0.347,0.649,0.004,CHI
-83469,Alontae Taylor,TEN,No,Outside + slot,,9,0,17.0,0.0,,0.212,0.432,0.357,DET
-84268,Josh Newton,CIN,No,Slot,,8,0,14.0,0.0,,0.004,0.018,0.978,KC
-97180,Mike Sainristil,WAS,No,Slot,,10,0,17.0,0.0,,0.298,0.033,0.669,HOU
-97562,Tyrique Stevenson,CHI,No,Right side,,9,0,13.0,0.0,,0.0,0.949,0.051,MIA
-97872,Martin Emerson Jr.,NO,No,Both sides,,8,0,,,,0.489,0.506,0.006,CAR
-98875,Nehemiah Pritchett,SEA,No,Both sides,,12,0,,,,0.481,0.497,0.021,NYG
-99553,Darien Porter,LV,No,Right side,,9,0,13.0,0.0,,0.0,0.988,0.012,LAC
-104163,Kei'Trel Clark,ARI,No,Both sides,,13,0,10.0,0.0,,0.491,0.509,0.0,BYE
-122537,T.J. Tampa,BAL,No,Both sides,,6,0,,,,0.301,0.689,0.01,TB
-123105,Jahdae Barron,DEN,No,Outside + slot,,11,0,17.0,0.0,,0.373,0.378,0.249,NYJ
-124166,Emmanuel Forbes,LAR,No,Both sides,,10,0,17.0,0.0,,0.401,0.584,0.015,SF
-124194,Kris Abrams-Draine,DEN,No,Both sides,,5,0,8.0,0.0,,0.503,0.497,0.0,NYJ
-124215,Ennis Rakestraw Jr.,DET,No,Both sides,,7,0,,,,0.415,0.528,0.057,TEN
-129889,Max Melton,ARI,No,Both sides,,10,0,9.0,0.0,,0.454,0.534,0.011,BYE
-131871,Clark Phillips III,CHI,No,Slot,,8,0,,,,0.008,0.192,0.8,MIA
-138344,Keyon Martin,BAL,No,Slot,,9,0,,,,0.022,0.007,0.971,TB
-144638,Billy Bowman Jr.,ATL,No,Slot,,5,0,6.0,0.0,,0.008,0.0,0.992,CLE
-145070,Denzel Burke,ARI,No,Both sides,,13,0,15.0,0.0,,0.491,0.434,0.074,BYE
-156277,Azareye'h Thomas,NYJ,No,Left side,,13,0,7.0,0.0,,0.977,0.007,0.016,DEN
-156555,Hezekiah Masses,LV,No,Right side,,12,0,,,,0.0,0.843,0.157,LAC
+55912,Eric Stokes,LV,No,Left side,,13,0,16.0,0.0,,0.98,0.0,0.02,DEN
+55918,Ameer Speed,DAL,No,Both sides,,10,0,,,,0.51,0.462,0.029,LAR
+56158,DaRon Bland,DAL,No,Both sides,,10,0,12.0,0.0,,0.519,0.462,0.019,LAR
+56167,Keisean Nixon,GB,No,Left side,,13,0,17.0,0.0,,0.998,0.0,0.002,MIA
+56259,Jaylon Johnson,CHI,No,Left side,,13,0,7.0,0.0,,0.961,0.002,0.036,BUF
+60649,James Pierre,MIN,No,Both sides,,13,0,10.0,0.0,,0.355,0.633,0.012,DET
+66769,Zyon McCollum,TB,No,Left side,,13,0,13.0,0.0,,0.974,0.0,0.026,NO
+79126,Cobie Durant,DAL,No,Outside + slot,,9,0,17.0,0.0,,0.395,0.391,0.214,LAR
+83217,Tyson Campbell,CLE,No,Right side,,12,0,17.0,0.0,,0.0,0.975,0.025,NYG
+83256,JuJu Brents,MIA,No,Both sides,,11,0,,,,0.347,0.649,0.004,GB
+83469,Alontae Taylor,TEN,No,Outside + slot,,9,0,17.0,0.0,,0.212,0.432,0.357,IND
+84268,Josh Newton,CIN,No,Slot,,8,0,14.0,0.0,,0.004,0.018,0.978,CAR
+97180,Mike Sainristil,WAS,No,Slot,,10,0,17.0,0.0,,0.298,0.033,0.669,ATL
+97562,Tyrique Stevenson,CHI,No,Right side,,9,0,13.0,0.0,,0.0,0.949,0.051,BUF
+97872,Martin Emerson Jr.,NO,No,Both sides,,8,0,,,,0.489,0.506,0.006,TB
+98875,Nehemiah Pritchett,SEA,No,Both sides,,12,0,,,,0.481,0.497,0.021,PHI
+99553,Darien Porter,LV,No,Right side,,9,0,13.0,0.0,,0.0,0.988,0.012,DEN
+104163,Kei'Trel Clark,ARI,No,Both sides,,13,0,10.0,0.0,,0.491,0.509,0.0,NYJ
+122537,T.J. Tampa,BAL,No,Both sides,,6,0,,,,0.301,0.689,0.01,PIT
+123105,Jahdae Barron,DEN,No,Outside + slot,,11,0,17.0,0.0,,0.373,0.378,0.249,LV
+124166,Emmanuel Forbes,LAR,No,Both sides,,11,0,17.0,0.0,,0.41,0.577,0.013,DAL
+124194,Kris Abrams-Draine,DEN,No,Both sides,,5,0,8.0,0.0,,0.503,0.497,0.0,LV
+124215,Ennis Rakestraw Jr.,DET,No,Both sides,,7,0,,,,0.415,0.528,0.057,MIN
+129889,Max Melton,ARI,No,Both sides,,10,0,9.0,0.0,,0.454,0.534,0.011,NYJ
+131871,Clark Phillips III,CHI,No,Slot,,8,0,,,,0.008,0.193,0.798,BUF
+138344,Keyon Martin,BAL,No,Slot,,9,0,,,,0.022,0.007,0.971,PIT
+144638,Billy Bowman Jr.,ATL,No,Slot,,5,0,6.0,0.0,,0.008,0.0,0.992,WAS
+145070,Denzel Burke,ARI,No,Both sides,,13,0,15.0,0.0,,0.491,0.434,0.074,NYJ
+156277,Azareye'h Thomas,NYJ,No,Left side,,13,0,7.0,0.0,,0.977,0.007,0.016,ARI
+156555,Hezekiah Masses,LV,No,Right side,,12,0,,,,0.0,0.843,0.157,DEN
 157079,Daylen Everette,PIT,No,Both sides,,10,0,,,,0.425,0.443,0.132,JAX
-158794,Chris Johnson,MIA,No,Outside + slot,,12,0,,,,0.438,0.006,0.556,CHI
-170031,Avieon Terrell,ATL,No,Outside + slot,,10,0,,,,0.382,0.376,0.242,CLE
-170368,Brandon Cisse,GB,No,Right side,,12,0,,,,0.0,1.0,0.0,BUF
-172259,D'Angelo Ponds,NYJ,No,Slot,,10,0,,,,0.018,0.0,0.982,DEN
-173165,Malik Muhammad,CHI,No,Outside + slot,,11,0,,,,0.015,0.757,0.228,MIA
+158794,Chris Johnson,MIA,No,Outside + slot,,12,0,,,,0.438,0.006,0.556,GB
+170031,Avieon Terrell,ATL,No,Outside + slot,,10,0,,,,0.382,0.376,0.242,WAS
+170368,Brandon Cisse,GB,No,Right side,,13,0,,,,0.0,1.0,0.0,MIA
+172259,D'Angelo Ponds,NYJ,No,Slot,,10,0,,,,0.017,0.0,0.983,ARI
+173165,Malik Muhammad,CHI,No,Outside + slot,,11,0,,,,0.015,0.757,0.228,BUF
+176404,Jermod McCoy,LV,No,Right side,,7,0,,,,0.058,0.913,0.029,DEN

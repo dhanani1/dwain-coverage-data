@@ -16,31 +16,35 @@
   13,
   14
  ],
- "opp_week": 14,
- "games_in_latest_week": 1,
- "opp_week_note": "INTENTIONAL: the opponent week follows the schedule clock, not the charted weeks. Every tab must show Wk14 opponents; a sheet showing any other week is stale and must be overwritten with this build, even if that looks like going backwards. Teams yet to play their Monday game keep that opponent under the Wk14 header: none. Teams on bye show BYE with zero rates.",
- "book_games_in_latest_week": 10,
+ "opp_week": 15,
+ "games_in_latest_week": 14,
+ "opp_week_note": "INTENTIONAL: the opponent week follows the schedule clock, not the charted weeks. Every tab must show Wk15 opponents; a sheet showing any other week is stale and must be overwritten with this build, even if that looks like going backwards. Teams yet to play their Monday game keep that opponent under the Wk15 header: ['JAX', 'PIT']. Teams on bye show BYE with zero rates.",
+ "book_games_in_latest_week": 14,
  "forecast": {
   "active": true,
   "reason": "ok",
-  "built_at_utc": "2026-12-13T13:48:10Z",
-  "week": 14,
+  "built_at_utc": "2026-12-14T13:11:16Z",
+  "week": 15,
   "norm_only": [
    "disguise",
    "run_blitz"
+  ],
+  "pending_prior_week": [
+   "JAX",
+   "PIT"
   ]
  },
- "built_at_utc": "2026-12-13T23:17:40.750932Z",
- "players": 563,
+ "built_at_utc": "2026-12-14T15:20:02.532415Z",
+ "players": 574,
  "defenses": 32,
  "manzone_lookup_cols": 83,
  "def_lookup_cols": 23,
  "fav_cols": 8,
  "align_cols": 4,
- "qbs": 62,
+ "qbs": 63,
  "qb_cols": 122,
- "rbs": 108,
+ "rbs": 113,
  "rb_cols": 135,
- "manzone_rows": 559,
+ "manzone_rows": 570,
  "manzone_cols": 80
 }

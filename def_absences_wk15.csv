@@ -1,4 +1,4 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 CLE,Carson Schwesinger,LB,0.71,out,0.0,0.8,reserve,False
 MIA,Chris Johnson,CB,0.75,out,0.0,0.8,reserve,False
-SF,Deommodore Lenoir,CB,0.89,out,0.09,1.0,out,True
+SF,Deommodore Lenoir,CB,0.89,out,0.09,0.96,out,True

@@ -11,11 +11,11 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 84355,Chris Olave,NO,WR,13,2.0,16.0,1.0,"Mike Jackson, DJ Turner II, Christian Benford",0.379,0.369,0.252,0.0,TB
 97405,Garrett Wilson,NYJ,WR,12,2.0,7.0,1.0,"Pat Surtain II, Christian Gonzalez",0.404,0.365,0.231,0.0,ARI
 104155,Demario Douglas,NE,WR,13,2.0,17.0,1.0,"Jourdan Lewis, Devon Witherspoon, Jalen Ramsey",0.093,0.121,0.786,0.0,KC
-157263,Elic Ayomanor,TEN,WR,13,2.0,16.0,1.0,"Rasul Douglas, Greg Newsome II, Riley Moss",0.435,0.399,0.16,0.006,IND
 63707,Rashid Shaheed,SEA,WR,11,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.342,0.373,0.284,0.0,PHI
 48236,Darnell Mooney,NYG,WR,13,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.223,0.567,0.0,CLE
 97605,Rashee Rice,KC,WR,11,2.0,8.0,0.0,"Dax Hill, Davison Igbinosun",0.267,0.311,0.415,0.007,NE
 151069,Malachi Fields,NYG,WR,13,2.0,,,"Tariq Woolen, Jaylen Watson",0.427,0.348,0.225,0.0,CLE
+148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,TB
 84270,Ja'Marr Chase,CIN,WR,13,1.0,16.0,2.0,"Mansoor Delane, Christian Benford, Pat Surtain II",0.368,0.368,0.264,0.0,CAR
 84470,Amon-Ra St. Brown,DET,WR,13,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.271,0.267,0.458,0.005,MIN
 145055,Emeka Egbuka,TB,WR,11,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.273,0.415,0.307,0.005,NO
@@ -28,6 +28,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 129758,Jaxon Smith-Njigba,SEA,WR,13,1.0,17.0,1.0,"Christian Gonzalez, A.J. Terrell",0.386,0.342,0.272,0.0,PHI
 143068,Jalen Coker,CAR,WR,12,1.0,11.0,1.0,"Byron Murphy Jr., Jarvis Brownlee Jr.",0.291,0.28,0.429,0.0,CIN
 61103,Jerry Jeudy,CLE,WR,13,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.331,0.379,0.291,0.0,NYG
+157263,Elic Ayomanor,TEN,WR,13,1.0,16.0,1.0,"Greg Newsome II, Riley Moss",0.435,0.399,0.16,0.006,IND
 146712,Adonai Mitchell,NYJ,WR,9,1.0,16.0,1.0,"Riley Moss, Mike Hughes",0.395,0.407,0.19,0.008,ARI
 156165,Matthew Golden,GB,WR,13,1.0,14.0,0.0,Christian Gonzalez,0.39,0.371,0.239,0.0,MIA
 144718,Xavier Worthy,KC,WR,13,1.0,14.0,0.0,Maxwell Hairston,0.375,0.34,0.278,0.007,NE
@@ -49,7 +50,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 162481,Denzel Boston,CLE,WR,12,1.0,,,Joshua Williams,0.476,0.426,0.098,0.0,NYG
 158374,Germie Bernard,PIT,WR,13,1.0,,,Charles Woods,0.179,0.296,0.523,0.003,BAL
 156321,Chris Bell,MIA,WR,12,1.0,,,DJ Turner II,0.437,0.355,0.208,0.0,GB
-148151,Bryce Lance,NO,WR,12,1.0,,,Asante Samuel Jr.,0.37,0.38,0.25,0.0,TB
 143800,Dohnte Meyers,CIN,WR,13,1.0,,,Myles Harden,0.21,0.185,0.605,0.0,CAR
 156395,Omar Cooper Jr.,NYJ,WR,7,1.0,,,Marcus Jones,0.234,0.172,0.586,0.007,ARI
 146760,Brian Thomas Jr.,JAX,WR,13,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.416,0.306,0.278,0.0,HOU

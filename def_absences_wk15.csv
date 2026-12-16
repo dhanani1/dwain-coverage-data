@@ -1,11 +1,18 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
-CHI,Cam Lewis,S,0.8,out,0.09,0.96,out,True
-CHI,Austin Booker,EDGE,0.67,out,0.13,0.92,out,True
-CHI,Clark Phillips III,slot CB,0.6,out,0.17,0.96,out,True
+ATL,Brandon Dorlus,EDGE,0.56,doubt,0.69,0.92,listed,True
+CAR,Devin Lloyd,LB,0.83,out,0.27,0.93,listed,True
+CHI,Cam Lewis,S,0.8,out,0.02,0.96,out,True
+CHI,Austin Booker,EDGE,0.67,out,0.04,0.92,out,True
+CHI,Clark Phillips III,slot CB,0.6,out,0.05,0.96,out,True
 CLE,Carson Schwesinger,LB,0.71,out,0.0,0.8,reserve,False
+CLE,Maliek Collins,DL,0.66,out,0.37,0.92,listed,True
+CLE,Jared Verse,EDGE,0.63,doubt,0.66,0.92,listed,True
 MIA,Chris Johnson,CB,0.75,out,0.0,0.8,reserve,False
 PHI,Tariq Woolen,CB,0.61,out,0.08,0.82,out,True
 PHI,Jeremiah Trotter Jr.,LB,0.57,doubt,0.53,0.85,listed,True
 SEA,DeMarcus Lawrence,EDGE,0.51,out,0.03,0.93,out,True
 SEA,Ty Okada,S,0.92,out,0.06,0.96,out,True
-SF,Deommodore Lenoir,CB,0.89,out,0.03,0.96,out,True
+SF,Deommodore Lenoir,CB,0.89,out,0.0,0.82,out,False
+TB,Alex Anzalone,LB,0.99,out,0.3,1.0,listed,True
+TEN,Solomon Thomas,DL,0.53,doubt,0.53,0.99,listed,True
+WAS,K'Lavon Chaisson,EDGE,0.61,out,0.49,1.0,listed,True

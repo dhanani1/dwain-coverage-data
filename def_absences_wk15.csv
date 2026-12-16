@@ -1,4 +1,11 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
+CHI,Cam Lewis,S,0.8,out,0.09,0.96,out,True
+CHI,Austin Booker,EDGE,0.67,out,0.13,0.92,out,True
+CHI,Clark Phillips III,slot CB,0.6,out,0.17,0.96,out,True
 CLE,Carson Schwesinger,LB,0.71,out,0.0,0.8,reserve,False
 MIA,Chris Johnson,CB,0.75,out,0.0,0.8,reserve,False
-SF,Deommodore Lenoir,CB,0.89,out,0.09,0.96,out,True
+PHI,Tariq Woolen,CB,0.61,out,0.08,0.82,out,True
+PHI,Jeremiah Trotter Jr.,LB,0.57,doubt,0.53,0.85,listed,True
+SEA,DeMarcus Lawrence,EDGE,0.51,out,0.03,0.93,out,True
+SEA,Ty Okada,S,0.92,out,0.06,0.96,out,True
+SF,Deommodore Lenoir,CB,0.89,out,0.03,0.96,out,True

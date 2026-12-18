@@ -18,11 +18,12 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 76625,Asante Samuel Jr.,PIT,Sometimes,Both sides,No,13,3,5.0,0.0,"Bryce Lance, Jerry Jeudy, Mack Hollins",0.585,0.401,0.014,BAL
 55586,A.J. Terrell,ATL,Sometimes,Both sides,,9,0,15.0,4.0,"Konata Mumpfield, Jaxon Smith-Njigba, Tetairoa McMillan, Keon Coleman",0.478,0.513,0.009,WAS
 101388,Devon Witherspoon,SEA,Sometimes,Outside + slot,Yes,13,2,12.0,2.0,"Keenan Allen, Demario Douglas, Xavier Smith, Greg Dortch",0.253,0.246,0.501,PHI
-121906,Upton Stout,SF,Sometimes,Slot,,12,0,16.0,4.0,"Chimere Dike, Greg Dortch, Xavier Smith, Jaylin Noel",0.0,0.003,0.997,LAC
+121906,Upton Stout,SF,Sometimes,Slot,,13,0,16.0,4.0,"Chimere Dike, Greg Dortch, Xavier Smith, Jaylin Noel",0.006,0.012,0.982,LAC
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,DAL
 55717,Marcus Jones,NE,Sometimes,Slot,Yes,13,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.091,0.182,0.727,KC
 100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,13,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.006,0.011,0.983,LV
 11846,Jourdan Lewis,JAX,Sometimes,Slot,Yes,13,2,11.0,1.0,"Mike Gesicki, Demario Douglas, Hunter Renfrow",0.003,0.006,0.99,HOU
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,13,2,11.0,1.0,"Savion Williams, Kendrick Bourne, Christian Kirk",0.281,0.247,0.472,MIN
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,6,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.622,0.372,0.006,CLE
 11854,Rasul Douglas,WAS,Sometimes,Both sides,No,13,1,15.0,2.0,"Elic Ayomanor, Kayshon Boutte, Mike Evans",0.521,0.441,0.038,ATL
 83122,Josh Jobe,SEA,Sometimes,Both sides,No,13,2,16.0,1.0,"George Pickens, Mike Evans, Brian Thomas Jr.",0.492,0.487,0.021,PHI
@@ -37,7 +38,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 144980,Justin Walley,IND,No,Slot,,11,1,,,,0.277,0.107,0.616,TEN
 173110,Will Lee III,CAR,No,Both sides,,11,1,,,,0.466,0.461,0.073,CIN
 50437,Mike Jackson,CAR,Sometimes,Both sides,No,7,1,17.0,1.0,"Chris Olave, Kevin Austin Jr.",0.502,0.494,0.004,CIN
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,13,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.281,0.247,0.472,MIN
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,HOU
 34057,Mike Hughes,ATL,Sometimes,Outside + slot,,13,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.416,0.294,0.29,WAS
 83341,Greg Newsome II,NYG,Sometimes,Left side,No,9,2,17.0,0.0,"Elic Ayomanor, Davante Adams",0.824,0.146,0.03,CLE
@@ -59,18 +59,18 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 146704,Jason Marshall Jr.,MIA,No,Both sides,,13,0,12.0,1.0,,0.328,0.669,0.003,GB
 34918,Jamel Dean,PIT,No,Both sides,,12,1,14.0,0.0,,0.389,0.573,0.038,BAL
 110542,Dee Alford,BUF,No,Slot,,11,0,15.0,1.0,,0.037,0.023,0.941,CHI
-129537,Tarheeb Still,LAC,No,Slot,,11,0,15.0,1.0,,0.262,0.128,0.611,SF
 128375,Nohl Williams,KC,No,Left side,,13,1,14.0,0.0,,0.831,0.155,0.014,NE
-99773,Renardo Green,SF,No,Both sides,,13,1,14.0,0.0,,0.5,0.5,0.0,LAC
 11771,Marlon Humphrey,BAL,No,Right side,,12,0,15.0,1.0,,0.089,0.886,0.025,PIT
 97539,Quincy Riley,NO,No,Both sides,,12,0,15.0,1.0,,0.46,0.529,0.011,TB
-102955,Cam Hart,LAC,No,Both sides,,13,0,16.0,1.0,,0.288,0.693,0.019,SF
+129537,Tarheeb Still,LAC,No,Outside + slot,,12,0,15.0,1.0,,0.29,0.125,0.585,SF
+99773,Renardo Green,SF,No,Both sides,,14,1,14.0,0.0,,0.491,0.507,0.002,LAC
 144143,Nate Wiggins,BAL,No,Left side,,12,0,17.0,1.0,,0.95,0.008,0.043,PIT
 157777,Jacob Parrish,TB,No,Right side,,12,0,17.0,1.0,,0.0,0.975,0.025,NO
 97519,Dax Hill,CIN,No,Outside + slot,,13,1,17.0,0.0,,0.351,0.389,0.261,CAR
+102955,Cam Hart,LAC,No,Both sides,,14,0,16.0,1.0,,0.27,0.71,0.02,SF
 11815,Chidobe Awuzie,BAL,No,Right side,,13,0,14.0,0.0,,0.018,0.973,0.009,PIT
 42894,Kristian Fulton,KC,No,Both sides,,12,0,8.0,0.0,,0.316,0.653,0.031,NE
-49377,Donte Jackson,LAC,No,Both sides,,10,0,17.0,0.0,,0.678,0.29,0.033,SF
+49377,Donte Jackson,LAC,No,Both sides,,11,0,17.0,0.0,,0.693,0.277,0.03,SF
 49511,Taron Johnson,LV,No,Slot,,13,0,13.0,0.0,,0.0,0.0,1.0,DEN
 49558,Denzel Ward,CLE,No,Left side,,13,0,15.0,0.0,,0.926,0.051,0.023,NYG
 53750,Carrington Valentine,GB,No,Right side,,10,0,16.0,0.0,,0.096,0.86,0.044,MIA

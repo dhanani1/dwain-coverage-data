@@ -415,3 +415,5 @@ week,offense,defense,dropbacks,pressure_rate,epa_per_db
 14,TB,BLT,53,0.3019,0.1455
 14,TEN,DET,47,0.4043,0.136
 14,WAS,HST,25,0.32,-0.1328
+15,LAC,SF,50,0.32,-0.1698
+15,SF,LAC,37,0.3784,0.2736

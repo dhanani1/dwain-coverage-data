@@ -1,7 +1,7 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 ARI,Wydett Williams Jr.,S,0.7,out,0.48,0.9,listed,False
 ATL,DeMarcco Hellams,S,0.62,doubt,0.67,0.95,listed,False
-BAL,Trey Hendrickson,EDGE,0.51,out,0.0,0.8,out,False
+BAL,Trey Hendrickson,EDGE,0.51,out,0.0,0.8,reserve,False
 BAL,Nate Wiggins,CB,0.86,out,0.0,0.86,out,False
 BAL,Mike Green,EDGE,0.76,doubt,0.77,0.93,listed,False
 CAR,Devin Lloyd,LB,0.83,out,0.0,0.82,out,False

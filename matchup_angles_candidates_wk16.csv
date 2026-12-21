@@ -1,0 +1,66 @@
+week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
+16,man-beater vs man-heavy defence,Ja'Kobi Lane,WR,BAL,CLE,man YPRR,2.55,14,70,0.25,26.0,60,man rate,0.418,1,0.385,12 of 14,0.86,,32,-0.151,4.6,"Ja'Kobi Lane vs man coverage
+
+2.55 YPRR (14th of 70 WRs) | 25% TPRR (26th) on 60 routes
+
+CLE plays man on 42% of dropbacks (most in the NFL) and 12 of 14 opponents saw more man vs CLE than in their other games",209,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk16.csv,True
+16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.37,13,71,0.244,12.0,336,zone rate,0.85,1,0.875,13 of 14,0.93,,76,0.192,3.35,"Chris Olave vs zone coverage
+
+2.37 YPRR (13th of 71 WRs) | 24% TPRR (12th) on 336 routes
+
+ARI plays zone on 85% of dropbacks (most in the NFL) and 13 of 14 opponents saw more zone vs ARI than in their other games",212,2026-12-27 13:00,True,True,True,True,,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,9,70,0.31,6.0,84,man rate,0.301,3,0.289,13 of 14,0.93,,89,0.042,3.28,"Jaxon Smith-Njigba vs man coverage
+
+2.76 YPRR (9th of 70 WRs) | 31% TPRR (6th) on 84 routes
+
+LAR plays man on 30% of dropbacks (3rd most) and 13 of 14 opponents saw more man vs LAR than in their other games",206,2026-12-25 20:15,True,True,True,True,,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.258,8,0.255,8 of 13,0.62,,53,-0.328,3.28,"George Kittle vs man coverage
+
+2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
+
+KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,False,False,Matchup Score below 60,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,Travis Kelce,TE,KC,NE,man YPRR,1.88,4,28,0.173,15.0,81,man rate,0.309,2,0.275,12 of 13,0.92,,4,-0.206,3.25,"Travis Kelce vs man coverage
+
+1.88 YPRR (4th of 28 TEs) | 17% TPRR (15th) on 81 routes
+
+NE plays man on 31% of dropbacks (2nd most) and 12 of 13 opponents saw more man vs NE than in their other games",199,2026-12-27 16:25,True,False,False,False,different scheduled opponent,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,Garrett Wilson,WR,NYJ,NE,man YPRR,2.58,13,70,0.291,11.0,86,man rate,0.309,2,0.273,12 of 13,0.92,,65,0.043,3.2,"Garrett Wilson vs man coverage
+
+2.58 YPRR (13th of 70 WRs) | 29% TPRR (11th) on 86 routes
+
+NE plays man on 31% of dropbacks (2nd most) and 12 of 13 opponents saw more man vs NE than in their other games",202,2026-12-27 13:00,True,True,True,True,,pending sim_params_wk16.csv,False
+16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,5,70,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,89,-0.049,2.69,"Malik Nabers vs man coverage
+
+3.02 YPRR (5th of 70 WRs) | 30% TPRR (9th) on 104 routes
+
+DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",201,2026-12-28 20:15,True,True,True,True,,pending sim_params_wk16.csv,True
+16,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,SEA,zone YPRR,1.71,13,29,0.202,10.0,183,zone rate,0.833,2,0.867,13 of 14,0.93,,1,-0.815,2.36,"Tyler Higbee vs zone coverage
+
+1.71 YPRR (13th of 29 TEs) | 20% TPRR (10th) on 183 routes
+
+SEA plays zone on 83% of dropbacks (2nd most) and 13 of 14 opponents saw more zone vs SEA than in their other games",206,2026-12-25 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk16.csv,True
+16,QB clean pocket vs low-pressure defence,Bryce Young,QB,CAR,PIT,clean-pocket EPA/DB,0.334,10,21,,,315,pressure rate,0.303,2,0.367,10 of 14,0.71,,37,-1.298,2.25,"Bryce Young from a clean pocket
+
++0.33 EPA per dropback (10th of 21 QBs) on 315 dropbacks | -0.13 under pressure
+
+PIT pressures on 30% of dropbacks (2nd lowest) and 10 of 14 opponents were pressured less vs PIT than in their other games",236,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,Demario Douglas,WR,NE,KC,man YPRR,2.91,8,70,0.276,17.0,76,man rate,0.258,8,0.285,8 of 13,0.62,,5,-0.458,2.2,"Demario Douglas vs man coverage
+
+2.91 YPRR (8th of 70 WRs) | 28% TPRR (17th) on 76 routes
+
+KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",201,2026-12-27 13:00,True,False,False,False,different scheduled opponent,pending sim_params_wk16.csv,False
+16,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,HOU,zone YPRR,1.82,11,29,0.236,5.0,140,zone rate,0.807,6,0.803,9 of 14,0.64,,1,-0.174,1.67,"Dallas Goedert vs zone coverage
+
+1.82 YPRR (11th of 29 TEs) | 24% TPRR (5th) on 140 routes
+
+HOU plays zone on 81% of dropbacks (6th most) and 9 of 14 opponents saw more zone vs HOU than in their other games",206,2026-12-24 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk16.csv,True
+16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,13,28,0.214,9.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,95,0.428,1.46,"Isaiah Likely vs man coverage
+
+1.38 YPRR (13th of 28 TEs) | 21% TPRR (9th) on 103 routes
+
+DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",203,2026-12-28 20:15,True,True,True,True,,pending sim_params_wk16.csv,False
+16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,14,28,0.214,8.0,84,man rate,0.26,7,0.265,11 of 14,0.79,,99,0.796,1.4,"Gunnar Helm vs man coverage
+
+1.35 YPRR (14th of 28 TEs) | 21% TPRR (8th) on 84 routes
+
+LV plays man on 26% of dropbacks (7th most) and 11 of 14 opponents saw more man vs LV than in their other games",198,2026-12-27 16:05,True,True,True,True,,pending sim_params_wk16.csv,True

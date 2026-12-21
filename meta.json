@@ -35,8 +35,8 @@
    "NE"
   ]
  },
- "built_at_utc": "2026-12-21T15:25:01.438587Z",
- "players": 584,
+ "built_at_utc": "2026-12-21T19:17:47.587276Z",
+ "players": 583,
  "defenses": 32,
  "manzone_lookup_cols": 83,
  "def_lookup_cols": 23,
@@ -46,6 +46,6 @@
  "qb_cols": 122,
  "rbs": 113,
  "rb_cols": 135,
- "manzone_rows": 580,
+ "manzone_rows": 579,
  "manzone_cols": 80
 }

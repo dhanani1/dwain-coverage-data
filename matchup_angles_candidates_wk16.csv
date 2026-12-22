@@ -4,17 +4,17 @@ week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,t
 2.55 YPRR (13th of 70 WRs) | 25% TPRR (24th) on 60 routes
 
 CLE plays man on 42% of dropbacks (most in the NFL) and 13 of 14 opponents saw more man vs CLE than in their other games",209,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
+16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.239,8 of 13,0.62,,62,-0.2,3.32,"George Kittle vs man coverage
+
+2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
+
+KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,,ready,True
 16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.38,12,69,0.245,12.0,335,zone rate,0.843,1,0.868,13 of 14,0.93,,74,0.19,3.32,"Chris Olave vs zone coverage
 
 2.38 YPRR (12th of 69 WRs) | 24% TPRR (12th) on 335 routes
 
 ARI plays zone on 84% of dropbacks (most in the NFL) and 13 of 14 opponents saw more zone vs ARI than in their other games",212,2026-12-27 13:00,True,True,True,True,,ready,True
-16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.259,8,0.239,8 of 13,0.62,,62,-0.2,3.29,"George Kittle vs man coverage
-
-2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
-
-KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,,ready,True
-16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,8,70,0.31,6.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,88,0.04,3.19,"Jaxon Smith-Njigba vs man coverage
+16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,8,70,0.31,6.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,88,0.04,3.18,"Jaxon Smith-Njigba vs man coverage
 
 2.76 YPRR (8th of 70 WRs) | 31% TPRR (6th) on 84 routes
 
@@ -24,7 +24,7 @@ LAR plays man on 30% of dropbacks (3rd most) and 12 of 14 opponents saw more man
 2.55 YPRR (13th of 70 WRs) | 30% TPRR (8th) on 87 routes
 
 NE plays man on 31% of dropbacks (2nd most) and 12 of 13 opponents saw more man vs NE than in their other games",201,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
-16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,5.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,61,-0.115,2.87,"Travis Kelce vs zone coverage
+16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,5.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,61,-0.116,2.87,"Travis Kelce vs zone coverage
 
 2.29 YPRR (2nd of 28 TEs) | 23% TPRR (5th) on 201 routes
 

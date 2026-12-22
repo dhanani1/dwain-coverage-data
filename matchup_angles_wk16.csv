@@ -1,35 +1,35 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
-16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.239,8 of 13,0.62,,62,-0.2,3.32,"George Kittle vs man coverage
+16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.239,8 of 13,0.62,,62,-0.205,3.32,"George Kittle vs man coverage
 
 2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
 
 KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,ready,True
-16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.38,12,69,0.245,12.0,335,zone rate,0.843,1,0.868,13 of 14,0.93,,74,0.19,3.32,"Chris Olave vs zone coverage
+16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.38,12,69,0.245,12.0,335,zone rate,0.843,1,0.868,13 of 14,0.93,,73,0.197,3.32,"Chris Olave vs zone coverage
 
 2.38 YPRR (12th of 69 WRs) | 24% TPRR (12th) on 335 routes
 
 ARI plays zone on 84% of dropbacks (most in the NFL) and 13 of 14 opponents saw more zone vs ARI than in their other games",212,2026-12-27 13:00,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,8,70,0.31,6.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,88,0.04,3.18,"Jaxon Smith-Njigba vs man coverage
+16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,8,70,0.31,6.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,87,0.045,3.18,"Jaxon Smith-Njigba vs man coverage
 
 2.76 YPRR (8th of 70 WRs) | 31% TPRR (6th) on 84 routes
 
 LAR plays man on 30% of dropbacks (3rd most) and 12 of 14 opponents saw more man vs LAR than in their other games",206,2026-12-25 20:15,True,True,True,True,ready,True
-16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,5.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,61,-0.116,2.87,"Travis Kelce vs zone coverage
+16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,5.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,60,-0.121,2.87,"Travis Kelce vs zone coverage
 
 2.29 YPRR (2nd of 28 TEs) | 23% TPRR (5th) on 201 routes
 
 SF plays zone on 81% of dropbacks (6th most) and 10 of 14 opponents saw more zone vs SF than in their other games",202,2026-12-27 16:25,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,5,70,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,87,-0.048,2.74,"Malik Nabers vs man coverage
+16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,5,70,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,87,-0.04,2.74,"Malik Nabers vs man coverage
 
 3.02 YPRR (5th of 70 WRs) | 30% TPRR (9th) on 104 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",201,2026-12-28 20:15,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,13,28,0.214,9.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,92,0.423,1.46,"Isaiah Likely vs man coverage
+16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,13,28,0.214,9.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,92,0.418,1.46,"Isaiah Likely vs man coverage
 
 1.38 YPRR (13th of 28 TEs) | 21% TPRR (9th) on 103 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",203,2026-12-28 20:15,True,True,True,True,ready,False
-16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,14,28,0.214,8.0,84,man rate,0.262,7,0.269,10 of 14,0.71,,99,0.785,1.28,"Gunnar Helm vs man coverage
+16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,14,28,0.214,8.0,84,man rate,0.262,7,0.269,10 of 14,0.71,,99,0.777,1.28,"Gunnar Helm vs man coverage
 
 1.35 YPRR (14th of 28 TEs) | 21% TPRR (8th) on 84 routes
 

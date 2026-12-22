@@ -1,0 +1,9 @@
+team,name,grp,share,status,p_available,snap_cap,state,provisional
+CHI,Devin Bush,LB,0.62,out,0.0,0.8,reserve,False
+CHI,Cam Lewis,S,0.57,out,0.3,0.96,listed,True
+HOU,Henry To'oTo'o,LB,0.93,out,0.23,0.93,out,True
+HOU,Tommy Togiai,EDGE,0.76,out,0.41,0.92,listed,True
+HOU,Jadeveon Clowney,EDGE,0.58,doubt,0.7,0.92,listed,True
+HOU,Derek Stingley Jr.,CB,0.99,doubt,0.74,0.96,listed,True
+PHI,Nolan Smith,EDGE,0.54,out,0.12,0.93,out,True
+SEA,Ty Okada,S,0.67,out,0.33,0.96,listed,True

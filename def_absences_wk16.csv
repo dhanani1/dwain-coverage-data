@@ -1,9 +1,20 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
 CHI,Devin Bush,LB,0.62,out,0.0,0.8,reserve,False
-CHI,Cam Lewis,S,0.57,out,0.3,0.96,listed,True
-HOU,Henry To'oTo'o,LB,0.93,out,0.23,0.93,out,True
-HOU,Tommy Togiai,EDGE,0.76,out,0.41,0.92,listed,True
-HOU,Jadeveon Clowney,EDGE,0.58,doubt,0.7,0.92,listed,True
-HOU,Derek Stingley Jr.,CB,0.99,doubt,0.74,0.96,listed,True
-PHI,Nolan Smith,EDGE,0.54,out,0.12,0.93,out,True
-SEA,Ty Okada,S,0.67,out,0.33,0.96,listed,True
+CHI,Dillon Thieneman,S,0.86,out,0.24,0.96,out,True
+CHI,Cam Lewis,S,0.57,out,0.34,1.0,listed,True
+DEN,Alex Singleton,LB,0.79,out,0.38,1.0,listed,True
+GB,Brandon Cisse,CB,0.58,out,0.3,1.0,listed,True
+HOU,Henry To'oTo'o,LB,0.93,out,0.07,0.93,out,True
+HOU,Tommy Togiai,EDGE,0.76,out,0.14,0.92,out,True
+IND,Justin Walley,CB,0.75,out,0.12,1.0,out,True
+LAR,Myles Garrett,EDGE,0.61,doubt,0.65,1.0,listed,True
+MIN,James Pierre,CB,0.87,out,0.06,1.0,out,True
+PHI,Byron Young,DL,0.53,out,0.07,0.92,out,True
+PHI,Jalen Carter,DL,0.62,out,0.15,0.92,out,True
+PHI,Nolan Smith,EDGE,0.54,doubt,0.58,0.93,listed,True
+PHI,Moro Ojomo,DL,0.74,doubt,0.63,1.0,listed,True
+PHI,Jihaad Campbell,LB,0.95,doubt,0.66,1.0,listed,True
+SEA,Josh Jobe,CB,0.86,out,0.3,1.0,listed,True
+SEA,Ernest Jones,LB,0.95,doubt,0.63,1.0,listed,True
+SEA,Ty Okada,S,0.67,doubt,0.72,0.85,listed,True
+WAS,Frankie Luvu,LB,0.97,out,0.38,1.0,listed,True

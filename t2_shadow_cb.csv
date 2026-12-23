@@ -24,6 +24,7 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 131960,Jaylen Watson,LAR,Sometimes,Both sides,No,7,1,15.0,2.0,"Malachi Fields, Nico Collins, George Pickens",0.446,0.539,0.016,SEA
 55717,Marcus Jones,NE,Sometimes,Slot,Yes,14,2,17.0,2.0,"Omar Cooper Jr., Roman Wilson, Chimere Dike, Calvin Austin III",0.086,0.172,0.741,NYJ
 100931,Ja'Quan McMillian,DEN,Sometimes,Slot,,14,0,17.0,4.0,"Christian Kirk, KaVontae Turpin, Andrei Iosivas, Tyler Lockett",0.008,0.011,0.981,BUF
+83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,14,2,11.0,1.0,"Savion Williams, Kendrick Bourne, Christian Kirk",0.309,0.25,0.441,NYG
 52280,Paulson Adebo,NYG,Sometimes,Both sides,,7,0,12.0,2.0,"A.J. Brown, Terry McLaurin",0.601,0.389,0.01,DET
 11854,Rasul Douglas,WAS,Sometimes,Both sides,No,14,1,15.0,2.0,"Elic Ayomanor, Kayshon Boutte, Mike Evans",0.529,0.432,0.039,MIN
 83122,Josh Jobe,SEA,Sometimes,Both sides,No,14,2,16.0,1.0,"George Pickens, Mike Evans, Brian Thomas Jr.",0.49,0.49,0.02,LAR
@@ -38,7 +39,6 @@ player_id,CB,Team,Shadows?,Lines Up,Follows WR Into Slot?,2026 G,2026 Shadow G,2
 173110,Will Lee III,CAR,No,Both sides,,12,1,,,,0.471,0.463,0.066,PIT
 97486,Jarrian Jones,JAX,Sometimes,Both sides,No,10,1,14.0,1.0,"Tee Higgins, Christian Kirk",0.448,0.398,0.154,DAL
 50437,Mike Jackson,CAR,Sometimes,Both sides,No,8,1,17.0,1.0,"Chris Olave, Kevin Austin Jr.",0.498,0.498,0.004,PIT
-83176,Roger McCreary,DET,Sometimes,Outside + slot,Yes,14,1,11.0,1.0,"Kendrick Bourne, Christian Kirk",0.309,0.25,0.441,NYG
 83341,Greg Newsome II,NYG,Sometimes,Left side,No,9,2,17.0,0.0,"Elic Ayomanor, Davante Adams",0.824,0.146,0.03,DET
 34057,Mike Hughes,ATL,Sometimes,Outside + slot,,14,0,12.0,2.0,"Rashid Shaheed, Adonai Mitchell",0.389,0.274,0.337,TB
 27069,Isaiah Rodgers,MIN,Sometimes,Both sides,,10,0,17.0,2.0,"Romeo Doubs, Jameson Williams",0.504,0.46,0.036,WAS

@@ -1,63 +1,63 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-16,man-beater vs man-heavy defence,Ja'Kobi Lane,WR,BAL,CLE,man YPRR,2.55,13,70,0.25,24.0,60,man rate,0.418,1,0.385,13 of 14,0.93,,31,-0.147,4.79,"Ja'Kobi Lane vs man coverage
+16,zone-beater vs zone-heavy defence,Drake London,WR,ATL,TB,zone YPRR,3.06,4,70,0.279,5.0,265,zone rate,0.823,4,0.852,11 of 14,0.79,,67,0.197,3.48,"Drake London vs zone coverage
 
-2.55 YPRR (13th of 70 WRs) | 25% TPRR (24th) on 60 routes
+3.06 YPRR (4th of 70 WRs) | 28% TPRR (5th) on 265 routes
 
-CLE plays man on 42% of dropbacks (most in the NFL) and 13 of 14 opponents saw more man vs CLE than in their other games",209,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
-16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.239,8 of 13,0.62,,62,-0.205,3.32,"George Kittle vs man coverage
+TB plays zone on 82% of dropbacks (4th most) and 11 of 14 opponents saw more zone vs TB than in their other games",202,2026-12-27 13:00,True,True,True,True,,ready,True
+16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.244,9 of 14,0.64,,43,-0.214,3.37,"George Kittle vs man coverage
 
 2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
 
-KC plays man on 26% of dropbacks (8th most) and 8 of 13 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,,ready,True
-16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.38,12,69,0.245,12.0,335,zone rate,0.843,1,0.868,13 of 14,0.93,,73,0.197,3.32,"Chris Olave vs zone coverage
+KC plays man on 26% of dropbacks (8th most) and 9 of 14 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,False,False,Matchup Score below 60,ready,True
+16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,10,69,0.31,7.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,90,0.043,3.16,"Jaxon Smith-Njigba vs man coverage
 
-2.38 YPRR (12th of 69 WRs) | 24% TPRR (12th) on 335 routes
+2.76 YPRR (10th of 69 WRs) | 31% TPRR (7th) on 84 routes
 
-ARI plays zone on 84% of dropbacks (most in the NFL) and 13 of 14 opponents saw more zone vs ARI than in their other games",212,2026-12-27 13:00,True,True,True,True,,ready,True
-16,man-beater vs man-heavy defence,Jaxon Smith-Njigba,WR,SEA,LAR,man YPRR,2.76,8,70,0.31,6.0,84,man rate,0.301,3,0.289,12 of 14,0.86,,87,0.045,3.18,"Jaxon Smith-Njigba vs man coverage
+LAR plays man on 30% of dropbacks (3rd most) and 12 of 14 opponents saw more man vs LAR than in their other games",207,2026-12-25 20:15,True,True,True,True,,ready,True
+16,man-beater vs man-heavy defence,Carnell Tate,WR,TEN,LV,man YPRR,3.47,3,69,0.318,5.0,85,man rate,0.262,7,0.269,10 of 14,0.71,,98,0.635,3.04,"Carnell Tate vs man coverage
 
-2.76 YPRR (8th of 70 WRs) | 31% TPRR (6th) on 84 routes
+3.47 YPRR (3rd of 69 WRs) | 32% TPRR (5th) on 85 routes
 
-LAR plays man on 30% of dropbacks (3rd most) and 12 of 14 opponents saw more man vs LAR than in their other games",206,2026-12-25 20:15,True,True,True,True,,ready,True
-16,man-beater vs man-heavy defence,Garrett Wilson,WR,NYJ,NE,man YPRR,2.55,13,70,0.299,8.0,87,man rate,0.306,2,0.283,12 of 13,0.92,,59,-0.012,3.17,"Garrett Wilson vs man coverage
+LV plays man on 26% of dropbacks (7th most) and 10 of 14 opponents saw more man vs LV than in their other games",198,2026-12-27 16:05,True,True,True,True,,ready,True
+16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,29,0.229,6.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,57,-0.12,2.88,"Travis Kelce vs zone coverage
 
-2.55 YPRR (13th of 70 WRs) | 30% TPRR (8th) on 87 routes
+2.29 YPRR (2nd of 29 TEs) | 23% TPRR (6th) on 201 routes
 
-NE plays man on 31% of dropbacks (2nd most) and 12 of 13 opponents saw more man vs NE than in their other games",201,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
-16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,5.0,201,zone rate,0.806,6,0.839,10 of 14,0.71,,60,-0.121,2.87,"Travis Kelce vs zone coverage
+SF plays zone on 81% of dropbacks (6th most) and 10 of 14 opponents saw more zone vs SF than in their other games",202,2026-12-27 16:25,True,True,False,False,Matchup Score below 60,ready,True
+16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,6,69,0.298,10.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,90,-0.044,2.71,"Malik Nabers vs man coverage
 
-2.29 YPRR (2nd of 28 TEs) | 23% TPRR (5th) on 201 routes
+3.02 YPRR (6th of 69 WRs) | 30% TPRR (10th) on 104 routes
 
-SF plays zone on 81% of dropbacks (6th most) and 10 of 14 opponents saw more zone vs SF than in their other games",202,2026-12-27 16:25,True,True,True,True,,ready,True
-16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,5,70,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,87,-0.04,2.74,"Malik Nabers vs man coverage
+DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",202,2026-12-28 20:15,True,True,True,True,,ready,True
+16,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,SEA,zone YPRR,1.71,13,29,0.202,10.0,183,zone rate,0.833,2,0.867,13 of 14,0.93,"SEA missing Josh Jobe (CB, out), Ty Okada (S, doubt)",1,-0.826,2.38,"Tyler Higbee vs zone coverage
 
-3.02 YPRR (5th of 70 WRs) | 30% TPRR (9th) on 104 routes
-
-DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",201,2026-12-28 20:15,True,True,True,True,,ready,True
-16,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,SEA,zone YPRR,1.71,12,28,0.202,9.0,183,zone rate,0.833,2,0.867,13 of 14,0.93,"SEA missing Ty Okada (S, out)",1,-0.826,2.39,"Tyler Higbee vs zone coverage
-
-1.71 YPRR (12th of 28 TEs) | 20% TPRR (9th) on 183 routes
+1.71 YPRR (13th of 29 TEs) | 20% TPRR (10th) on 183 routes
 
 SEA plays zone on 83% of dropbacks (2nd most) and 13 of 14 opponents saw more zone vs SEA than in their other games
 
-SEA missing Ty Okada (S, out)",236,2026-12-25 20:15,True,True,False,False,Matchup Score below 60,ready,True
-16,man-beater vs man-heavy defence,Demario Douglas,WR,NE,NYJ,man YPRR,2.63,12,70,0.25,24.0,84,man rate,0.279,5,0.307,9 of 14,0.64,,39,0.001,2.3,"Demario Douglas vs man coverage
-
-2.63 YPRR (12th of 70 WRs) | 25% TPRR (24th) on 84 routes
-
-NYJ plays man on 28% of dropbacks (5th most) and 9 of 14 opponents saw more man vs NYJ than in their other games",204,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
-16,QB clean pocket vs low-pressure defence,Bryce Young,QB,CAR,PIT,clean-pocket EPA/DB,0.334,9,21,,,315,pressure rate,0.303,2,0.367,10 of 14,0.71,,29,-1.303,2.3,"Bryce Young from a clean pocket
+SEA missing Josh Jobe (CB, out), Ty Okada (S, doubt)",260,2026-12-25 20:15,True,True,False,False,Matchup Score below 60,ready,True
+16,QB clean pocket vs low-pressure defence,Bryce Young,QB,CAR,PIT,clean-pocket EPA/DB,0.334,9,21,,,315,pressure rate,0.303,2,0.367,10 of 14,0.71,,35,-1.303,2.3,"Bryce Young from a clean pocket
 
 +0.33 EPA per dropback (9th of 21 QBs) on 315 dropbacks | -0.13 under pressure
 
 PIT pressures on 30% of dropbacks (2nd lowest) and 10 of 14 opponents were pressured less vs PIT than in their other games",235,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
-16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,13,28,0.214,9.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,92,0.418,1.46,"Isaiah Likely vs man coverage
+16,man-beater vs man-heavy defence,Demario Douglas,WR,NE,NYJ,man YPRR,2.63,14,69,0.25,25.0,84,man rate,0.279,5,0.308,9 of 14,0.64,,43,-0.003,2.28,"Demario Douglas vs man coverage
+
+2.63 YPRR (14th of 69 WRs) | 25% TPRR (25th) on 84 routes
+
+NYJ plays man on 28% of dropbacks (5th most) and 9 of 14 opponents saw more man vs NYJ than in their other games",204,2026-12-27 13:00,True,True,False,False,Matchup Score below 60,ready,True
+16,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,HOU,zone YPRR,1.82,11,29,0.236,5.0,140,zone rate,0.805,7,0.797,9 of 14,0.64,,1,-0.082,1.66,"Dallas Goedert vs zone coverage
+
+1.82 YPRR (11th of 29 TEs) | 24% TPRR (5th) on 140 routes
+
+HOU plays zone on 80% of dropbacks (7th most) and 9 of 14 opponents saw more zone vs HOU than in their other games",206,2026-12-24 20:15,True,True,False,False,Matchup Score below 60,ready,True
+16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,13,28,0.214,9.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,95,0.418,1.46,"Isaiah Likely vs man coverage
 
 1.38 YPRR (13th of 28 TEs) | 21% TPRR (9th) on 103 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",203,2026-12-28 20:15,True,True,True,True,,ready,False
-16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,14,28,0.214,8.0,84,man rate,0.262,7,0.269,10 of 14,0.71,,99,0.777,1.28,"Gunnar Helm vs man coverage
+16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,14,28,0.214,8.0,84,man rate,0.262,7,0.269,10 of 14,0.71,,98,0.777,1.28,"Gunnar Helm vs man coverage
 
 1.35 YPRR (14th of 28 TEs) | 21% TPRR (8th) on 84 routes
 
-LV plays man on 26% of dropbacks (7th most) and 10 of 14 opponents saw more man vs LV than in their other games",198,2026-12-27 16:05,True,True,True,True,,ready,True
+LV plays man on 26% of dropbacks (7th most) and 10 of 14 opponents saw more man vs LV than in their other games",198,2026-12-27 16:05,True,True,True,True,,ready,False

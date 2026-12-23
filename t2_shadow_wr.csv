@@ -44,6 +44,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 61100,DeVonta Smith,PHI,WR,9,1.0,17.0,0.0,Will Lee III,0.373,0.405,0.222,0.0,HOU
 97156,Isaiah Williams,NYJ,WR,13,1.0,11.0,0.0,Marcus Harris,0.188,0.268,0.536,0.008,NE
 12270,Kendrick Bourne,ARI,WR,8,1.0,16.0,0.0,Roger McCreary,0.153,0.136,0.712,0.0,NO
+123101,Savion Williams,GB,WR,9,1.0,10.0,0.0,Roger McCreary,0.237,0.156,0.583,0.024,CHI
 129604,Roman Wilson,PIT,WR,10,1.0,13.0,0.0,Marcus Jones,0.241,0.283,0.476,0.0,CAR
 77965,Tutu Atwell,LAR,WR,11,1.0,10.0,0.0,Kalen King,0.175,0.26,0.565,0.0,SEA
 12087,Tim Patrick,NYJ,WR,5,1.0,15.0,0.0,Charles Woods,0.365,0.429,0.159,0.048,NE
@@ -138,7 +139,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 124044,Darnell Washington,PIT,TE,14,0.0,16.0,0.0,,0.028,0.028,0.322,0.621,CAR
 144886,Tai Felton,MIN,WR,11,0.0,5.0,0.0,,0.39,0.343,0.268,0.0,WAS
 84006,Brevyn Spann-Ford,DAL,TE,14,0.0,16.0,0.0,,0.033,0.033,0.363,0.571,JAX
-123101,Savion Williams,GB,WR,9,0.0,10.0,0.0,,0.237,0.156,0.583,0.024,CHI
 61081,Jake Ferguson,DAL,TE,9,0.0,17.0,0.0,,0.024,0.057,0.51,0.41,JAX
 48027,Jauan Jennings,MIN,WR,8,0.0,15.0,0.0,,0.226,0.207,0.567,0.0,WAS
 48274,Deebo Samuel,SF,WR,10,0.0,16.0,0.0,,0.226,0.307,0.467,0.0,KC

@@ -1,6 +1,6 @@
 # Frozen receiving-under rule (MSH): forward report
 
-Written 2026-12-24 14:18 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
+Written 2026-12-24 18:18 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
 
 - Week 10: all games and stats verified (28 of 28 teams); stats last ingested 2026-11-17 08:58 ET
 - Week 11: all games and stats verified (26 of 26 teams); stats last ingested 2026-11-25 14:25 ET
@@ -13,7 +13,7 @@ Written 2026-12-24 14:18 ET. Rule frozen 2026-11-13. Prices are the last pre-kic
 ```
 MSH excluded 1 mixed-game snapshot(s) from grading: [(11, '2026-11-16 09:33')]
 MSH excluded 6 snapshot(s) awaiting approved model and training cutoff evidence
-FORWARD (weeks [np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16)]) | fired player-markets logged 504 | never had a DraftKings line 180 | settled bets 144 over 46 games
+FORWARD (weeks [np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16)]) | fired player-markets logged 506 | never had a DraftKings line 170 | settled bets 144 over 46 games
    pending prices by outcome: 48 without verified finals, 50 without a matched official result
    by week: {10: {'bets': 24, 'roi': -0.157}, 11: {'bets': 26, 'roi': -0.031}, 12: {'bets': 10, 'roi': 0.114}, 13: {'bets': 32, 'roi': -0.408}, 14: {'bets': 30, 'roi': 0.316}, 15: {'bets': 22, 'roi': -0.16}} | quote age at kickoff, hours: median 4.2, max 92.9 | model cutoffs used: ['2026 wk 9']
    net ROI -7.3% | hit 49.3% | game-clustered 90% -23.3% to +11.8%, 95% -26.1% to +15.5% | P(ROI >= 10%) 7% | control (all other logged DK receiving unders): n 1377, ROI -9.3%

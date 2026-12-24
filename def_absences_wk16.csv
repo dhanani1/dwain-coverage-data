@@ -1,11 +1,12 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
+ARI,Wydett Williams Jr.,S,0.72,out,0.13,1.0,listed,True
+ARI,Budda Baker,LB,0.98,doubt,0.66,1.0,listed,True
+ARI,Josh Sweat,EDGE,0.58,doubt,0.73,0.99,listed,True
 ATL,DeMarcco Hellams,S,0.57,doubt,0.53,1.0,listed,True
 BAL,Nate Wiggins,CB,0.62,out,0.06,0.82,out,True
 BAL,Marlon Humphrey,CB,0.51,out,0.15,1.0,out,True
 BAL,Mike Green,EDGE,0.63,out,0.46,1.0,listed,True
 BAL,Kyle Hamilton,S,0.98,out,0.47,1.0,listed,True
-BUF,Ed Oliver,DL,0.72,out,0.44,0.99,listed,True
-BUF,Terrel Bernard,LB,0.79,out,0.44,1.0,listed,True
 CAR,Devin Lloyd,LB,0.6,doubt,0.57,0.85,listed,True
 CHI,Devin Bush,LB,0.62,out,0.0,0.8,reserve,False
 CLE,Tyson Campbell,CB,0.89,out,0.08,1.0,out,True
@@ -14,8 +15,9 @@ CLE,Quincy Williams,LB,0.88,out,0.29,1.0,listed,True
 CLE,Myles Harden,slot CB,0.65,doubt,0.59,1.0,listed,True
 CLE,Maliek Collins,DL,0.68,doubt,0.6,0.99,listed,True
 CLE,Mason Graham,DL,0.66,doubt,0.75,0.99,listed,True
-DEN,Alex Singleton,LB,0.79,out,0.07,0.93,out,True
-DEN,Malcolm Roach,DL,0.57,doubt,0.53,0.99,listed,True
+DAL,Cobie Durant,CB,0.75,out,0.05,1.0,out,True
+DEN,Alex Singleton,LB,0.79,out,0.07,0.76,out,True
+DEN,Malcolm Roach,DL,0.57,doubt,0.53,0.86,listed,True
 GB,Brandon Cisse,CB,0.58,out,0.05,0.8,out,True
 HOU,Tommy Togiai,EDGE,0.76,out,0.0,0.82,out,False
 HOU,Henry To'oTo'o,LB,0.93,out,0.0,0.82,out,False
@@ -27,6 +29,7 @@ LV,Jeremy Chinn,S,0.9,out,0.32,1.0,listed,True
 LV,Quay Walker,LB,1.0,doubt,0.6,1.0,listed,True
 MIA,JuJu Brents,CB,0.51,out,0.05,0.8,out,True
 MIN,James Pierre,CB,0.87,out,0.33,1.0,listed,True
+NO,Jonas Sanker,slot CB,0.71,doubt,0.75,1.0,listed,True
 PHI,Byron Young,DL,0.53,out,0.0,0.82,out,False
 PHI,Jalen Carter,DL,0.62,doubt,0.51,0.86,listed,False
 PHI,Moro Ojomo,DL,0.74,doubt,0.63,1.0,listed,True
@@ -34,4 +37,5 @@ PHI,Nolan Smith,EDGE,0.54,doubt,0.67,1.0,listed,True
 PIT,Nick Herbig,EDGE,0.63,out,0.35,1.0,listed,True
 SEA,Josh Jobe,CB,0.86,out,0.05,0.8,out,True
 SEA,Ernest Jones,LB,0.95,doubt,0.63,1.0,listed,True
+SF,Deommodore Lenoir,CB,0.67,out,0.08,0.8,out,True
 TB,Alex Anzalone,LB,0.99,doubt,0.56,1.0,listed,True

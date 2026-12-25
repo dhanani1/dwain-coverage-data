@@ -9,8 +9,6 @@ BAL,Kyle Hamilton,S,0.98,out,0.18,1.0,out,True
 BAL,Mike Green,EDGE,0.63,out,0.46,1.0,listed,True
 BAL,Marlon Humphrey,CB,0.51,doubt,0.57,1.0,listed,True
 CAR,Devin Lloyd,LB,0.6,doubt,0.58,0.85,listed,True
-CHI,Devin Bush,LB,0.62,out,0.0,0.8,reserve,False
-CHI,Dillon Thieneman,S,0.86,doubt,0.79,0.98,listed,False
 CLE,Tyson Campbell,CB,0.89,out,0.02,1.0,out,True
 CLE,Myles Harden,slot CB,0.65,doubt,0.6,1.0,listed,True
 CLE,Emmanuel McNeil-Warren,S,0.55,doubt,0.67,1.0,listed,True
@@ -20,7 +18,6 @@ DAL,Caleb Downs,slot CB,0.9,out,0.48,1.0,listed,True
 DAL,Quinnen Williams,DL,0.62,doubt,0.63,1.0,listed,True
 DEN,Alex Singleton,LB,0.79,out,0.0,0.82,out,False
 DEN,Malcolm Roach,DL,0.57,doubt,0.54,0.87,listed,False
-GB,Brandon Cisse,CB,0.58,out,0.0,0.82,out,False
 IND,Justin Walley,CB,0.75,out,0.0,0.86,out,False
 JAX,Travis Hunter,CB,0.96,out,0.19,1.0,listed,True
 LV,Maxx Crosby,EDGE,0.86,out,0.03,0.99,out,True

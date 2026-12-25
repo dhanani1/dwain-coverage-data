@@ -5,6 +5,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 47864,D.K. Metcalf,PIT,WR,14,3.0,15.0,6.0,"DJ Turner II, Christian Gonzalez, Rock Ya-Sin, Christian Benford",0.476,0.32,0.204,0.0,CAR
 61211,Tee Higgins,CIN,WR,12,3.0,15.0,2.0,"Nohl Williams, Joshua Williams, Jarrian Jones, Christian Gonzalez",0.418,0.46,0.117,0.005,IND
 61398,Justin Jefferson,MIN,WR,13,3.0,17.0,2.0,"Christian Gonzalez, Charvarius Ward, Kool-Aid McKinstry, Amik Robertson",0.452,0.363,0.185,0.0,WAS
+146760,Brian Thomas Jr.,JAX,WR,14,2.0,14.0,4.0,"Joshua Williams, Christian Gonzalez, Pat Surtain II, Charvarius Ward",0.409,0.316,0.275,0.0,DAL
 8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,SEA
 8642,Mike Evans,SF,WR,11,2.0,8.0,3.0,"Trent McDuffie, Josh Jobe, Rasul Douglas, Sauce Gardner",0.432,0.354,0.214,0.0,KC
 84329,Romeo Doubs,NE,WR,9,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.612,0.292,0.096,0.0,NYJ
@@ -17,7 +18,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 151069,Malachi Fields,NYG,WR,14,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.35,0.221,0.0,DET
 148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ARI
 156395,Omar Cooper Jr.,NYJ,WR,8,2.0,,,"Kalen King, Marcus Jones",0.225,0.169,0.6,0.006,NE
-146760,Brian Thomas Jr.,JAX,WR,14,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.409,0.316,0.275,0.0,DAL
 84270,Ja'Marr Chase,CIN,WR,14,1.0,16.0,2.0,"Mansoor Delane, Christian Benford, Pat Surtain II",0.376,0.362,0.262,0.0,IND
 145055,Emeka Egbuka,TB,WR,12,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.268,0.414,0.313,0.005,ATL
 122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,PHI

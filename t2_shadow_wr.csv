@@ -5,20 +5,19 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 47864,D.K. Metcalf,PIT,WR,14,3.0,15.0,6.0,"DJ Turner II, Christian Gonzalez, Rock Ya-Sin, Christian Benford",0.476,0.32,0.204,0.0,CAR
 61211,Tee Higgins,CIN,WR,12,3.0,15.0,2.0,"Nohl Williams, Joshua Williams, Jarrian Jones, Christian Gonzalez",0.418,0.46,0.117,0.005,IND
 61398,Justin Jefferson,MIN,WR,13,3.0,17.0,2.0,"Christian Gonzalez, Charvarius Ward, Kool-Aid McKinstry, Amik Robertson",0.452,0.363,0.185,0.0,WAS
+146760,Brian Thomas Jr.,JAX,WR,14,2.0,14.0,4.0,"Joshua Williams, Christian Gonzalez, Pat Surtain II, Charvarius Ward",0.409,0.316,0.275,0.0,DAL
 8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,SEA
 8642,Mike Evans,SF,WR,11,2.0,8.0,3.0,"Trent McDuffie, Josh Jobe, Rasul Douglas, Sauce Gardner",0.432,0.354,0.214,0.0,KC
 84329,Romeo Doubs,NE,WR,9,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.612,0.292,0.096,0.0,NYJ
 84355,Chris Olave,NO,WR,14,2.0,16.0,1.0,"Mike Jackson, DJ Turner II, Christian Benford",0.377,0.373,0.25,0.0,ARI
-129758,Jaxon Smith-Njigba,SEA,WR,15,2.0,17.0,1.0,"Trent McDuffie, Christian Gonzalez, A.J. Terrell",0.389,0.332,0.28,0.0,LAR
+129758,Jaxon Smith-Njigba,SEA,WR,15,2.0,17.0,1.0,"Trent McDuffie, Christian Gonzalez, A.J. Terrell",0.39,0.333,0.278,0.0,LAR
 97405,Garrett Wilson,NYJ,WR,13,2.0,7.0,1.0,"Pat Surtain II, Christian Gonzalez",0.416,0.361,0.223,0.0,NE
-157263,Elic Ayomanor,TEN,WR,14,2.0,16.0,1.0,"Rasul Douglas, Greg Newsome II, Riley Moss",0.427,0.407,0.161,0.006,LV
 104155,Demario Douglas,NE,WR,14,2.0,17.0,1.0,"Jourdan Lewis, Devon Witherspoon, Jalen Ramsey",0.095,0.116,0.789,0.0,NYJ
 63707,Rashid Shaheed,SEA,WR,13,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.345,0.372,0.284,0.0,LAR
 48236,Darnell Mooney,NYG,WR,13,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.223,0.567,0.0,DET
 97605,Rashee Rice,KC,WR,12,2.0,8.0,0.0,"Dax Hill, Davison Igbinosun",0.273,0.32,0.401,0.007,SF
 151069,Malachi Fields,NYG,WR,14,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.35,0.221,0.0,DET
 156395,Omar Cooper Jr.,NYJ,WR,8,2.0,,,"Kalen King, Marcus Jones",0.225,0.169,0.6,0.006,NE
-146760,Brian Thomas Jr.,JAX,WR,14,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.409,0.316,0.275,0.0,DAL
 84270,Ja'Marr Chase,CIN,WR,14,1.0,16.0,2.0,"Mansoor Delane, Christian Benford, Pat Surtain II",0.376,0.362,0.262,0.0,IND
 145055,Emeka Egbuka,TB,WR,12,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.268,0.414,0.313,0.005,ATL
 122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,PHI
@@ -32,6 +31,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 143068,Jalen Coker,CAR,WR,13,1.0,11.0,1.0,"Byron Murphy Jr., Jarvis Brownlee Jr.",0.289,0.284,0.427,0.0,PIT
 61103,Jerry Jeudy,CLE,WR,14,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.321,0.389,0.29,0.0,BAL
 145598,Konata Mumpfield,LAR,WR,15,1.0,16.0,1.0,"Nehemiah Pritchett, A.J. Terrell",0.342,0.345,0.314,0.0,SEA
+157263,Elic Ayomanor,TEN,WR,14,1.0,16.0,1.0,"Greg Newsome II, Riley Moss",0.427,0.407,0.161,0.006,LV
 146712,Adonai Mitchell,NYJ,WR,10,1.0,16.0,1.0,"Riley Moss, Mike Hughes",0.383,0.422,0.188,0.007,NE
 61107,Tyrell Shavers,BUF,WR,6,1.0,16.0,1.0,"Charles Woods, Jack Jones",0.373,0.254,0.284,0.09,DEN
 156165,Matthew Golden,GB,WR,15,1.0,14.0,0.0,Christian Gonzalez,0.394,0.377,0.229,0.0,CHI
@@ -46,7 +46,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 122676,Tre Harris,LAC,WR,11,1.0,17.0,0.0,Keionte Scott,0.279,0.297,0.424,0.0,MIA
 11873,Mack Hollins,NE,WR,10,1.0,15.0,0.0,Asante Samuel Jr.,0.231,0.523,0.238,0.007,NYJ
 97156,Isaiah Williams,NYJ,WR,13,1.0,11.0,0.0,Marcus Harris,0.188,0.268,0.536,0.008,NE
-123101,Savion Williams,GB,WR,10,1.0,10.0,0.0,Roger McCreary,0.231,0.16,0.588,0.021,CHI
 12270,Kendrick Bourne,ARI,WR,8,1.0,16.0,0.0,Roger McCreary,0.153,0.136,0.712,0.0,NO
 77965,Tutu Atwell,LAR,WR,12,1.0,10.0,0.0,Kalen King,0.168,0.27,0.561,0.0,SEA
 129604,Roman Wilson,PIT,WR,10,1.0,13.0,0.0,Marcus Jones,0.241,0.283,0.476,0.0,CAR
@@ -77,7 +76,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 129799,Parker Washington,JAX,WR,11,0.0,16.0,1.0,Kenny Moore II,0.283,0.222,0.492,0.003,DAL
 145056,Marvin Harrison Jr.,HOU,WR,12,0.0,12.0,1.0,L'Jarius Sneed,0.45,0.386,0.161,0.003,PHI
 97108,Malik Washington,MIA,WR,11,0.0,17.0,1.0,Jalen Davis,0.272,0.213,0.515,0.0,LAC
-146567,Troy Franklin,DEN,WR,15,0.0,17.0,1.0,Kenny Moore II,0.327,0.256,0.403,0.014,BUF
+146567,Troy Franklin,DEN,WR,15,0.0,17.0,1.0,Kenny Moore II,0.324,0.257,0.405,0.014,BUF
 48262,Calvin Ridley,TEN,WR,13,0.0,7.0,1.0,Pat Surtain II,0.372,0.478,0.15,0.0,LV
 123709,Tez Johnson,TB,WR,14,0.0,16.0,1.0,Amik Robertson,0.364,0.241,0.395,0.0,ATL
 29049,Michael Pittman Jr.,PIT,WR,7,0.0,17.0,1.0,Pat Surtain II,0.32,0.407,0.273,0.0,CAR
@@ -106,7 +105,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 11839,Chris Godwin,TB,WR,13,0.0,9.0,0.0,,0.255,0.21,0.536,0.0,ATL
 11901,George Kittle,SF,TE,14,0.0,11.0,0.0,,0.062,0.04,0.273,0.625,KC
 84085,Pat Freiermuth,PIT,TE,14,0.0,17.0,0.0,,0.054,0.048,0.678,0.22,CAR
-129433,AJ Barner,SEA,TE,15,0.0,17.0,0.0,,0.035,0.046,0.293,0.626,LAR
+129433,AJ Barner,SEA,TE,15,0.0,17.0,0.0,,0.035,0.046,0.294,0.625,LAR
 11824,Cooper Kupp,SEA,WR,15,0.0,16.0,0.0,,0.272,0.234,0.495,0.0,LAR
 9579,Stefon Diggs,WAS,WR,13,0.0,17.0,0.0,,0.177,0.183,0.64,0.0,MIN
 84296,Rashod Bateman,BAL,WR,13,0.0,13.0,0.0,,0.313,0.385,0.299,0.003,CLE
@@ -121,9 +120,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 40912,T.J. Hockenson,MIN,TE,13,0.0,15.0,0.0,,0.055,0.058,0.426,0.46,WAS
 11778,Evan Engram,DEN,TE,15,0.0,16.0,0.0,,0.068,0.058,0.375,0.498,BUF
 84068,Greg Dulcich,MIA,TE,14,0.0,10.0,0.0,,0.037,0.049,0.269,0.645,LAC
-91791,Dalton Kincaid,BUF,TE,14,0.0,12.0,0.0,,0.084,0.081,0.531,0.304,DEN
+91791,Dalton Kincaid,BUF,TE,14,0.0,12.0,0.0,,0.084,0.081,0.528,0.307,DEN
 47436,Mark Andrews,BAL,TE,14,0.0,17.0,0.0,,0.121,0.109,0.486,0.283,CLE
-158540,Colston Loveland,CHI,TE,12,0.0,16.0,0.0,,0.131,0.116,0.297,0.456,GB
+158540,Colston Loveland,CHI,TE,12,0.0,16.0,0.0,,0.132,0.116,0.298,0.455,GB
 146715,Brock Bowers,LV,TE,10,0.0,12.0,0.0,,0.171,0.232,0.438,0.159,TEN
 144726,Gunnar Helm,TEN,TE,14,0.0,16.0,0.0,,0.045,0.045,0.607,0.302,LV
 101694,Brenton Strange,JAX,TE,13,0.0,12.0,0.0,,0.088,0.105,0.336,0.471,DAL
@@ -136,6 +135,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 157122,Mason Taylor,NYJ,TE,12,0.0,13.0,0.0,,0.032,0.028,0.405,0.534,NE
 35883,Dawson Knox,BUF,TE,15,0.0,17.0,0.0,,0.061,0.102,0.264,0.573,DEN
 47272,Dallas Goedert,PHI,TE,10,0.0,15.0,0.0,,0.046,0.067,0.353,0.534,HOU
+123101,Savion Williams,GB,WR,10,0.0,10.0,0.0,,0.231,0.16,0.588,0.021,CHI
 144046,Oronde Gadsden II,LAC,TE,14,0.0,15.0,0.0,,0.098,0.182,0.342,0.378,MIA
 128374,Kyle Williams,NE,WR,13,0.0,17.0,0.0,,0.611,0.308,0.081,0.0,NYJ
 124044,Darnell Washington,PIT,TE,14,0.0,16.0,0.0,,0.028,0.028,0.322,0.621,CAR
@@ -143,7 +143,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 84006,Brevyn Spann-Ford,DAL,TE,14,0.0,16.0,0.0,,0.033,0.033,0.363,0.571,JAX
 61081,Jake Ferguson,DAL,TE,9,0.0,17.0,0.0,,0.024,0.057,0.51,0.41,JAX
 48027,Jauan Jennings,MIN,WR,8,0.0,15.0,0.0,,0.226,0.207,0.567,0.0,WAS
-52266,Colby Parkinson,LAR,TE,13,0.0,15.0,0.0,,0.054,0.088,0.171,0.688,SEA
+52266,Colby Parkinson,LAR,TE,13,0.0,15.0,0.0,,0.054,0.089,0.172,0.685,SEA
 48274,Deebo Samuel,SF,WR,10,0.0,16.0,0.0,,0.226,0.307,0.467,0.0,KC
 60878,Noah Gray,KC,TE,14,0.0,16.0,0.0,,0.076,0.096,0.328,0.5,SF
 97400,John Metchie III,CAR,WR,13,0.0,15.0,0.0,,0.2,0.272,0.528,0.0,PIT
@@ -162,7 +162,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 145773,Devontez Walker,BAL,WR,12,0.0,9.0,0.0,,0.362,0.309,0.322,0.007,CLE
 84302,Elijah Moore,PHI,WR,13,0.0,9.0,0.0,,0.338,0.391,0.272,0.0,HOU
 146771,Jack Bech,LV,WR,9,0.0,15.0,0.0,,0.174,0.242,0.584,0.0,TEN
-109795,Adam Trautman,DEN,TE,15,0.0,17.0,0.0,,0.062,0.076,0.139,0.722,BUF
+109795,Adam Trautman,DEN,TE,15,0.0,17.0,0.0,,0.062,0.076,0.146,0.715,BUF
 77986,Dyami Brown,WAS,WR,8,0.0,13.0,0.0,,0.413,0.322,0.266,0.0,MIN
 98027,Elijah Higgins,ARI,TE,14,0.0,17.0,0.0,,0.14,0.119,0.245,0.497,NO
 84096,Chris Blair,ATL,WR,14,0.0,2.0,0.0,,0.293,0.368,0.338,0.0,TB
@@ -194,9 +194,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 129789,KeAndre Lambert-Smith,LAC,WR,7,0.0,10.0,0.0,,0.305,0.347,0.347,0.0,MIA
 122937,Marvin Mims Jr.,DEN,WR,13,0.0,15.0,0.0,,0.33,0.202,0.468,0.0,BUF
 129787,Theo Johnson,NYG,TE,8,0.0,15.0,0.0,,0.161,0.086,0.527,0.226,DET
-87625,Nate Adkins,DEN,TE,15,0.0,9.0,0.0,,0.066,0.088,0.099,0.747,BUF
+87625,Nate Adkins,DEN,TE,15,0.0,9.0,0.0,,0.056,0.089,0.1,0.756,BUF
 12206,Johnny Mundt,PHI,TE,14,0.0,15.0,0.0,,0.057,0.068,0.318,0.557,HOU
-11929,Eric Saubert,SEA,TE,15,0.0,11.0,0.0,,0.08,0.103,0.184,0.632,LAR
+11929,Eric Saubert,SEA,TE,15,0.0,11.0,0.0,,0.081,0.105,0.186,0.628,LAR
 84029,Jeremy Ruckert,NYJ,TE,13,0.0,17.0,0.0,,0.012,0.0,0.309,0.679,NE
 7816,Zach Ertz,PHI,TE,9,0.0,13.0,0.0,,0.038,0.05,0.6,0.312,HOU
 97774,Jonathan Mingo,DAL,WR,10,0.0,6.0,0.0,,0.412,0.412,0.175,0.0,JAX
@@ -211,9 +211,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 131905,Jalen McMillan,TB,WR,5,0.0,4.0,0.0,,0.282,0.113,0.606,0.0,ATL
 175944,Jahdae Walker,CHI,WR,13,0.0,6.0,0.0,,0.309,0.294,0.368,0.029,GB
 42275,John Bates,WAS,TE,14,0.0,15.0,0.0,,0.015,0.06,0.09,0.836,MIN
-109374,Jackson Hawes,BUF,TE,15,0.0,17.0,0.0,,0.076,0.03,0.061,0.833,DEN
 122474,Jahmyr Gibbs,DET,WR,13,0.0,14.0,0.0,,0.197,0.227,0.576,0.0,NYG
 123826,Keaton Mitchell,LAC,WR,11,0.0,7.0,0.0,,0.136,0.167,0.697,0.0,MIA
+109374,Jackson Hawes,BUF,TE,15,0.0,17.0,0.0,,0.077,0.031,0.062,0.831,DEN
 138351,Drew Ogletree,IND,TE,13,0.0,15.0,0.0,,0.062,0.062,0.172,0.703,CIN
 160766,Travis Hunter,JAX,WR,13,0.0,7.0,0.0,,0.226,0.145,0.629,0.0,DAL
 98005,Theo Wease Jr.,LAC,WR,4,0.0,3.0,0.0,,0.283,0.217,0.5,0.0,MIA

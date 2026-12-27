@@ -1,21 +1,9 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
-16,zone-beater vs zone-heavy defence,Chris Olave,WR,NO,ARI,zone YPRR,2.37,11,71,0.244,12.0,336,zone rate,0.843,1,0.869,13 of 14,0.93,"ARI missing Wydett Williams Jr. (S, out)",77,0.194,3.37,"Chris Olave vs zone coverage
-
-2.37 YPRR (11th of 71 WRs) | 24% TPRR (12th) on 336 routes
-
-ARI plays zone on 84% of dropbacks (most in the NFL) and 13 of 14 opponents saw more zone vs ARI than in their other games
-
-ARI missing Wydett Williams Jr. (S, out)",254,2026-12-27 13:00,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.244,9 of 14,0.64,,84,-0.195,3.3,"George Kittle vs man coverage
+16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.244,9 of 14,0.64,,85,-0.195,3.3,"George Kittle vs man coverage
 
 2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
 
 KC plays man on 26% of dropbacks (8th most) and 9 of 14 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Garrett Wilson,WR,NYJ,NE,man YPRR,2.55,13,71,0.299,8.0,87,man rate,0.306,2,0.283,13 of 14,0.93,,60,-0.009,3.17,"Garrett Wilson vs man coverage
-
-2.55 YPRR (13th of 71 WRs) | 30% TPRR (8th) on 87 routes
-
-NE plays man on 31% of dropbacks (2nd most) and 13 of 14 opponents saw more man vs NE than in their other games",201,2026-12-27 13:00,True,True,True,True,ready,True
 16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,6.0,201,zone rate,0.806,6,0.839,11 of 14,0.79,"SF missing Deommodore Lenoir (CB, out), Upton Stout (slot CB, doubt)",63,-0.105,2.96,"Travis Kelce vs zone coverage
 
 2.29 YPRR (2nd of 28 TEs) | 23% TPRR (6th) on 201 routes
@@ -23,9 +11,9 @@ NE plays man on 31% of dropbacks (2nd most) and 13 of 14 opponents saw more man 
 SF plays zone on 81% of dropbacks (6th most) and 11 of 14 opponents saw more zone vs SF than in their other games
 
 SF missing Deommodore Lenoir (CB, out), Upton Stout (slot CB, doubt)",272,2026-12-27 16:25,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,6,71,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,89,-0.037,2.73,"Malik Nabers vs man coverage
+16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,6,72,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,89,-0.037,2.75,"Malik Nabers vs man coverage
 
-3.02 YPRR (6th of 71 WRs) | 30% TPRR (9th) on 104 routes
+3.02 YPRR (6th of 72 WRs) | 30% TPRR (9th) on 104 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",201,2026-12-28 20:15,True,True,True,True,ready,True
 16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,14,28,0.214,12.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,94,0.439,1.43,"Isaiah Likely vs man coverage

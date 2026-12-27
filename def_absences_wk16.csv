@@ -1,14 +1,7 @@
 team,name,grp,share,status,p_available,snap_cap,state,provisional
-ARI,Wydett Williams Jr.,S,0.72,out,0.0,0.8,out,False
-ATL,CJ Henderson,CB,0.76,out,0.0,0.82,out,False
-BAL,Nate Wiggins,CB,0.62,out,0.0,0.82,out,False
-BAL,Mike Green,EDGE,0.63,out,0.0,0.82,out,False
-CAR,Devin Lloyd,LB,0.6,doubt,0.62,0.85,listed,True
-CLE,Tyson Campbell,CB,0.89,out,0.0,0.86,out,False
 JAX,Antonio Johnson,S,1.0,doubt,0.54,1.0,listed,True
 LV,Jeremy Chinn,S,0.9,out,0.0,0.82,out,False
 LV,Maxx Crosby,EDGE,0.86,out,0.48,0.85,listed,False
-NO,Vernon Broughton,DL,0.58,doubt,0.67,0.9,listed,False
 NYG,Paulson Adebo,CB,0.98,out,0.0,0.82,out,False
 NYG,Deonte Banks,CB,0.84,out,0.0,0.86,out,False
 SF,Deommodore Lenoir,CB,0.67,out,0.0,0.8,out,False

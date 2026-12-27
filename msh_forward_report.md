@@ -1,6 +1,6 @@
 # Frozen receiving-under rule (MSH): forward report
 
-Written 2026-12-27 14:17 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
+Written 2026-12-27 18:18 ET. Rule frozen 2026-11-13. Prices are the last pre-kickoff DraftKings snapshot. Uncertainty is clustered by game.
 
 - Week 10: all games and stats verified (28 of 28 teams); stats last ingested 2026-11-17 08:58 ET
 - Week 11: all games and stats verified (26 of 26 teams); stats last ingested 2026-11-25 14:25 ET
@@ -8,7 +8,7 @@ Written 2026-12-27 14:17 ET. Rule frozen 2026-11-13. Prices are the last pre-kic
 - Week 13: all games and stats verified (28 of 28 teams); stats last ingested 2026-12-08 09:27 ET
 - Week 14: waiting on 2026_14_HOU_WAS final (30 of 30 teams); stats last ingested 2026-12-15 09:06 ET
 - Week 15: all games and stats verified (32 of 32 teams); stats last ingested 2026-12-22 11:24 ET
-- Week 16: waiting on ARI, ATL, BAL, CAR, CLE, DAL, DET, JAX, KC, LAC, LV, MIA, NE, NO, NYG, NYJ, PIT, SF, TB, TEN, 2026_16_ARI_NO final, 2026_16_CAR_PIT final, 2026_16_CLE_BAL final, 2026_16_JAX_DAL final, 2026_16_LAC_MIA final, 2026_16_NE_NYJ final, 2026_16_NYG_DET final, 2026_16_SF_KC final, 2026_16_TB_ATL final, 2026_16_TEN_LV final (12 of 32 teams); stats last ingested 2026-12-27 10:17 ET
+- Week 16: waiting on DAL, DET, JAX, KC, LV, NYG, SF, TEN, 2026_16_ARI_NO final, 2026_16_CAR_PIT final, 2026_16_CLE_BAL final, 2026_16_JAX_DAL final, 2026_16_LAC_MIA final, 2026_16_NE_NYJ final, 2026_16_NYG_DET final, 2026_16_SF_KC final, 2026_16_TB_ATL final, 2026_16_TEN_LV final (24 of 32 teams); stats last ingested 2026-12-27 18:18 ET
 
 ```
 MSH excluded 1 mixed-game snapshot(s) from grading: [(11, '2026-11-16 09:33')]

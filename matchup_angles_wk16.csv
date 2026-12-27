@@ -1,30 +1,11 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,defender_availability,best_for_defence
-16,man-beater vs man-heavy defence,George Kittle,TE,SF,KC,man YPRR,2.72,1,28,0.25,3.0,72,man rate,0.261,8,0.244,9 of 14,0.64,,85,-0.195,3.3,"George Kittle vs man coverage
-
-2.72 YPRR (1st of 28 TEs) | 25% TPRR (3rd) on 72 routes
-
-KC plays man on 26% of dropbacks (8th most) and 9 of 14 opponents saw more man vs KC than in their other games",198,2026-12-27 16:25,True,True,True,True,ready,True
-16,zone-beater vs zone-heavy defence,Travis Kelce,TE,KC,SF,zone YPRR,2.29,2,28,0.229,6.0,201,zone rate,0.806,6,0.839,11 of 14,0.79,"SF missing Deommodore Lenoir (CB, out), Upton Stout (slot CB, doubt)",63,-0.105,2.96,"Travis Kelce vs zone coverage
-
-2.29 YPRR (2nd of 28 TEs) | 23% TPRR (6th) on 201 routes
-
-SF plays zone on 81% of dropbacks (6th most) and 11 of 14 opponents saw more zone vs SF than in their other games
-
-SF missing Deommodore Lenoir (CB, out), Upton Stout (slot CB, doubt)",272,2026-12-27 16:25,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,6,72,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,89,-0.037,2.75,"Malik Nabers vs man coverage
+16,man-beater vs man-heavy defence,Malik Nabers,WR,NYG,DET,man YPRR,3.02,6,72,0.298,9.0,104,man rate,0.271,6,0.306,10 of 14,0.71,,90,-0.038,2.75,"Malik Nabers vs man coverage
 
 3.02 YPRR (6th of 72 WRs) | 30% TPRR (9th) on 104 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",201,2026-12-28 20:15,True,True,True,True,ready,True
-16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,14,28,0.214,12.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,94,0.439,1.43,"Isaiah Likely vs man coverage
+16,man-beater vs man-heavy defence,Isaiah Likely,TE,NYG,DET,man YPRR,1.38,14,28,0.214,12.0,103,man rate,0.271,6,0.306,10 of 14,0.71,,94,0.446,1.43,"Isaiah Likely vs man coverage
 
 1.38 YPRR (14th of 28 TEs) | 21% TPRR (12th) on 103 routes
 
 DET plays man on 27% of dropbacks (6th most) and 10 of 14 opponents saw more man vs DET than in their other games",204,2026-12-28 20:15,True,True,True,True,ready,False
-16,man-beater vs man-heavy defence,Gunnar Helm,TE,TEN,LV,man YPRR,1.35,15,28,0.214,11.0,84,man rate,0.262,7,0.269,10 of 14,0.71,"LV missing Jeremy Chinn (S, out)",99,0.805,1.26,"Gunnar Helm vs man coverage
-
-1.35 YPRR (15th of 28 TEs) | 21% TPRR (11th) on 84 routes
-
-LV plays man on 26% of dropbacks (7th most) and 10 of 14 opponents saw more man vs LV than in their other games
-
-LV missing Jeremy Chinn (S, out)",233,2026-12-27 16:05,True,True,True,True,ready,True

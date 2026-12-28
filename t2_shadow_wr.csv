@@ -1,256 +1,256 @@
-player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,Shadowed By,Left %,Right %,Slot %,Inline %,Wk 16 Opp
-61441,Nico Collins,HOU,WR,13,6.0,15.0,5.0,"Quinyon Mitchell, Trey Amos, Justin Walley, Deonte Banks",0.472,0.369,0.159,0.0,PHI
-99229,George Pickens,DAL,WR,13,4.0,17.0,2.0,"Emmanuel Forbes, Josh Jobe, Tariq Woolen, Joshua Williams",0.594,0.314,0.092,0.0,JAX
-61211,Tee Higgins,CIN,WR,13,4.0,15.0,2.0,"Charvarius Ward, Nohl Williams, Joshua Williams, Jarrian Jones",0.417,0.459,0.115,0.009,IND
+player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,Shadowed By,Left %,Right %,Slot %,Inline %,Wk 17 Opp
+61441,Nico Collins,HOU,WR,13,6.0,15.0,5.0,"Quinyon Mitchell, Trey Amos, Justin Walley, Deonte Banks",0.472,0.369,0.159,0.0,GB
+99229,George Pickens,DAL,WR,14,5.0,17.0,2.0,"Montaric Brown, Emmanuel Forbes, Josh Jobe, Tariq Woolen",0.599,0.311,0.09,0.0,NYG
+61211,Tee Higgins,CIN,WR,13,4.0,15.0,2.0,"Charvarius Ward, Nohl Williams, Joshua Williams, Jarrian Jones",0.417,0.459,0.115,0.009,BAL
 146759,Malik Nabers,NYG,WR,14,4.0,4.0,0.0,"Travis Hunter, Quinyon Mitchell, Derek Stingley Jr., Trent McDuffie",0.362,0.38,0.258,0.0,DET
-47864,D.K. Metcalf,PIT,WR,15,3.0,15.0,6.0,"DJ Turner II, Christian Gonzalez, Rock Ya-Sin, Christian Benford",0.484,0.311,0.205,0.0,CAR
-61398,Justin Jefferson,MIN,WR,14,3.0,17.0,2.0,"Christian Gonzalez, Charvarius Ward, Kool-Aid McKinstry, Amik Robertson",0.457,0.358,0.185,0.0,WAS
-97405,Garrett Wilson,NYJ,WR,14,3.0,7.0,1.0,"Christian Gonzalez, Pat Surtain II",0.415,0.361,0.223,0.0,NE
-146760,Brian Thomas Jr.,JAX,WR,14,2.0,14.0,4.0,"Joshua Williams, Christian Gonzalez, Pat Surtain II, Charvarius Ward",0.409,0.316,0.275,0.0,DAL
-8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,SEA
-8642,Mike Evans,SF,WR,11,2.0,8.0,3.0,"Trent McDuffie, Josh Jobe, Rasul Douglas, Sauce Gardner",0.432,0.354,0.214,0.0,KC
-84329,Romeo Doubs,NE,WR,10,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.607,0.304,0.089,0.0,NYJ
-84270,Ja'Marr Chase,CIN,WR,15,2.0,16.0,2.0,"Cam Taylor-Britt, Mansoor Delane, Christian Benford, Pat Surtain II",0.373,0.361,0.266,0.0,IND
-84355,Chris Olave,NO,WR,15,2.0,16.0,1.0,"Mike Jackson, DJ Turner II, Christian Benford",0.365,0.393,0.242,0.0,ARI
-129758,Jaxon Smith-Njigba,SEA,WR,15,2.0,17.0,1.0,"Trent McDuffie, Christian Gonzalez, A.J. Terrell",0.39,0.333,0.278,0.0,LAR
-104155,Demario Douglas,NE,WR,15,2.0,17.0,1.0,"Jourdan Lewis, Devon Witherspoon, Jalen Ramsey",0.092,0.112,0.796,0.0,NYJ
-146712,Adonai Mitchell,NYJ,WR,11,2.0,16.0,1.0,"Carlton Davis III, Riley Moss, Mike Hughes",0.377,0.423,0.194,0.006,NE
-63707,Rashid Shaheed,SEA,WR,13,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.345,0.372,0.284,0.0,LAR
+47864,D.K. Metcalf,PIT,WR,15,3.0,15.0,6.0,"DJ Turner II, Christian Gonzalez, Rock Ya-Sin, Christian Benford",0.484,0.311,0.205,0.0,TEN
+61398,Justin Jefferson,MIN,WR,14,3.0,17.0,2.0,"Christian Gonzalez, Charvarius Ward, Kool-Aid McKinstry, Amik Robertson",0.457,0.358,0.185,0.0,NYJ
+97405,Garrett Wilson,NYJ,WR,14,3.0,7.0,1.0,"Christian Gonzalez, Pat Surtain II",0.415,0.361,0.223,0.0,MIN
+8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,TB
+8642,Mike Evans,SF,WR,11,2.0,8.0,3.0,"Trent McDuffie, Josh Jobe, Rasul Douglas, Sauce Gardner",0.432,0.354,0.214,0.0,PHI
+84329,Romeo Doubs,NE,WR,10,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.607,0.304,0.089,0.0,DEN
+84270,Ja'Marr Chase,CIN,WR,15,2.0,16.0,2.0,"Cam Taylor-Britt, Mansoor Delane, Christian Benford, Pat Surtain II",0.373,0.361,0.266,0.0,BAL
+84355,Chris Olave,NO,WR,15,2.0,16.0,1.0,"Mike Jackson, DJ Turner II, Christian Benford",0.365,0.391,0.244,0.0,ATL
+129758,Jaxon Smith-Njigba,SEA,WR,15,2.0,17.0,1.0,"Trent McDuffie, Christian Gonzalez, A.J. Terrell",0.39,0.333,0.278,0.0,CAR
+157263,Elic Ayomanor,TEN,WR,15,2.0,16.0,1.0,"Rasul Douglas, Greg Newsome II, Riley Moss",0.414,0.412,0.167,0.008,PIT
+104155,Demario Douglas,NE,WR,15,2.0,17.0,1.0,"Jourdan Lewis, Devon Witherspoon, Jalen Ramsey",0.092,0.112,0.796,0.0,DEN
+146712,Adonai Mitchell,NYJ,WR,11,2.0,16.0,1.0,"Carlton Davis III, Riley Moss, Mike Hughes",0.377,0.423,0.194,0.006,MIN
+63707,Rashid Shaheed,SEA,WR,13,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.345,0.372,0.284,0.0,CAR
 48236,Darnell Mooney,NYG,WR,13,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.223,0.567,0.0,DET
-97605,Rashee Rice,KC,WR,13,2.0,8.0,0.0,"Dax Hill, Davison Igbinosun",0.275,0.315,0.403,0.007,SF
+97605,Rashee Rice,KC,WR,13,2.0,8.0,0.0,"Dax Hill, Davison Igbinosun",0.275,0.324,0.395,0.006,LAC
 151069,Malachi Fields,NYG,WR,14,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.35,0.221,0.0,DET
-148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ARI
-156395,Omar Cooper Jr.,NYJ,WR,9,2.0,,,"Kalen King, Marcus Jones",0.227,0.162,0.605,0.005,NE
-145055,Emeka Egbuka,TB,WR,13,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.265,0.413,0.318,0.004,ATL
-122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,PHI
+148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ATL
+156395,Omar Cooper Jr.,NYJ,WR,9,2.0,,,"Kalen King, Marcus Jones",0.227,0.162,0.605,0.005,MIN
+145055,Emeka Egbuka,TB,WR,13,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.265,0.411,0.32,0.004,LAR
+122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,GB
 84470,Amon-Ra St. Brown,DET,WR,14,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.274,0.267,0.454,0.005,NYG
-123085,Quentin Johnston,LAC,WR,14,1.0,14.0,2.0,"Christian Gonzalez, Adoree' Jackson, Pat Surtain II",0.412,0.319,0.269,0.0,MIA
-122832,Josh Downs,KC,WR,16,1.0,16.0,2.0,"Trent McDuffie, Brandin Echols, Jason Marshall Jr.",0.139,0.166,0.694,0.0,SF
-123000,Jordan Addison,MIN,WR,11,1.0,14.0,2.0,"Carlton Davis III, D.J. Reed, Terrion Arnold",0.323,0.414,0.262,0.0,WAS
-101735,Wan'Dale Robinson,TEN,WR,9,1.0,16.0,2.0,"Myles Harden, Amik Robertson, Reddy Steward",0.115,0.127,0.758,0.0,LV
-124087,Kayshon Boutte,HOU,WR,11,1.0,14.0,2.0,"Maxwell Hairston, Rasul Douglas, Jack Jones",0.265,0.466,0.265,0.004,PHI
-158735,Tetairoa McMillan,CAR,WR,15,1.0,17.0,1.0,"Pat Surtain II, A.J. Terrell",0.415,0.315,0.27,0.0,PIT
-143068,Jalen Coker,CAR,WR,14,1.0,11.0,1.0,"Byron Murphy Jr., Jarvis Brownlee Jr.",0.285,0.272,0.442,0.0,PIT
-61103,Jerry Jeudy,CLE,WR,15,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.319,0.398,0.283,0.0,BAL
-157263,Elic Ayomanor,TEN,WR,15,1.0,16.0,1.0,"Greg Newsome II, Riley Moss",0.425,0.405,0.164,0.005,LV
-145598,Konata Mumpfield,LAR,WR,15,1.0,16.0,1.0,"Nehemiah Pritchett, A.J. Terrell",0.342,0.345,0.314,0.0,SEA
-61107,Tyrell Shavers,BUF,WR,6,1.0,16.0,1.0,"Charles Woods, Jack Jones",0.373,0.254,0.284,0.09,DEN
-156165,Matthew Golden,GB,WR,15,1.0,14.0,0.0,Christian Gonzalez,0.394,0.377,0.229,0.0,CHI
-144718,Xavier Worthy,KC,WR,15,1.0,14.0,0.0,Maxwell Hairston,0.373,0.338,0.28,0.009,SF
-84423,Michael Wilson,ARI,WR,9,1.0,17.0,0.0,D.J. Reed,0.292,0.515,0.187,0.006,NO
-7857,Keenan Allen,SF,WR,15,1.0,17.0,0.0,Devon Witherspoon,0.305,0.387,0.308,0.0,KC
-48267,DJ Moore,BUF,WR,13,1.0,17.0,0.0,Christian Gonzalez,0.454,0.301,0.236,0.009,DEN
-136866,Darius Cooper,PHI,WR,13,1.0,13.0,0.0,Akayleb Evans,0.38,0.322,0.288,0.009,HOU
-61100,DeVonta Smith,PHI,WR,10,1.0,17.0,0.0,Will Lee III,0.375,0.392,0.233,0.0,HOU
-47153,Mike Gesicki,CIN,TE,15,1.0,13.0,0.0,Jourdan Lewis,0.055,0.055,0.886,0.003,IND
-11873,Mack Hollins,NE,WR,11,1.0,15.0,0.0,Asante Samuel Jr.,0.246,0.519,0.229,0.007,NYJ
-99218,Treylon Burks,WAS,WR,12,1.0,8.0,0.0,Joshua Williams,0.381,0.384,0.235,0.0,MIN
-122676,Tre Harris,LAC,WR,11,1.0,17.0,0.0,Keionte Scott,0.279,0.297,0.424,0.0,MIA
-97156,Isaiah Williams,NYJ,WR,14,1.0,11.0,0.0,Marcus Harris,0.19,0.273,0.53,0.008,NE
-123101,Savion Williams,GB,WR,10,1.0,10.0,0.0,Roger McCreary,0.231,0.16,0.588,0.021,CHI
-12270,Kendrick Bourne,ARI,WR,8,1.0,16.0,0.0,Roger McCreary,0.153,0.136,0.712,0.0,NO
-129604,Roman Wilson,PIT,WR,11,1.0,13.0,0.0,Marcus Jones,0.229,0.298,0.473,0.0,CAR
-77965,Tutu Atwell,LAR,WR,12,1.0,10.0,0.0,Kalen King,0.168,0.27,0.561,0.0,SEA
-12087,Tim Patrick,NYJ,WR,5,1.0,15.0,0.0,Charles Woods,0.365,0.429,0.159,0.048,NE
-162481,Denzel Boston,CLE,WR,14,1.0,,,Joshua Williams,0.493,0.4,0.108,0.0,BAL
-158374,Germie Bernard,PIT,WR,15,1.0,,,Charles Woods,0.187,0.309,0.502,0.002,CAR
-156321,Chris Bell,MIA,WR,14,1.0,,,DJ Turner II,0.435,0.339,0.226,0.0,LAC
-143800,Dohnte Meyers,CIN,WR,15,1.0,,,Myles Harden,0.21,0.199,0.592,0.0,IND
-123874,CJ Daniels,LAR,WR,8,1.0,,,Devon Witherspoon,0.489,0.367,0.144,0.0,SEA
-48164,Courtland Sutton,DEN,WR,15,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.36,0.379,0.262,0.0,BUF
-109811,Andrei Iosivas,CIN,WR,7,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.325,0.306,0.369,0.0,IND
-48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,NYJ
-66581,Christian Watson,GB,WR,15,0.0,10.0,2.0,"Pat Surtain II, Amik Robertson",0.331,0.363,0.287,0.019,CHI
+122832,Josh Downs,KC,WR,16,1.0,16.0,2.0,"Trent McDuffie, Brandin Echols, Jason Marshall Jr.",0.148,0.163,0.689,0.0,LAC
+123085,Quentin Johnston,LAC,WR,14,1.0,14.0,2.0,"Christian Gonzalez, Adoree' Jackson, Pat Surtain II",0.412,0.319,0.269,0.0,KC
+123000,Jordan Addison,MIN,WR,11,1.0,14.0,2.0,"Carlton Davis III, D.J. Reed, Terrion Arnold",0.323,0.414,0.262,0.0,NYJ
+101735,Wan'Dale Robinson,TEN,WR,9,1.0,16.0,2.0,"Myles Harden, Amik Robertson, Reddy Steward",0.115,0.127,0.758,0.0,PIT
+124087,Kayshon Boutte,HOU,WR,11,1.0,14.0,2.0,"Maxwell Hairston, Rasul Douglas, Jack Jones",0.265,0.466,0.265,0.004,GB
+158735,Tetairoa McMillan,CAR,WR,15,1.0,17.0,1.0,"Pat Surtain II, A.J. Terrell",0.415,0.315,0.27,0.0,SEA
+143068,Jalen Coker,CAR,WR,14,1.0,11.0,1.0,"Byron Murphy Jr., Jarvis Brownlee Jr.",0.285,0.272,0.442,0.0,SEA
+61103,Jerry Jeudy,CLE,WR,15,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.319,0.398,0.283,0.0,IND
+145598,Konata Mumpfield,LAR,WR,15,1.0,16.0,1.0,"Nehemiah Pritchett, A.J. Terrell",0.342,0.345,0.314,0.0,TB
+61107,Tyrell Shavers,BUF,WR,6,1.0,16.0,1.0,"Charles Woods, Jack Jones",0.373,0.254,0.284,0.09,MIA
+156165,Matthew Golden,GB,WR,15,1.0,14.0,0.0,Christian Gonzalez,0.394,0.377,0.229,0.0,HOU
+144718,Xavier Worthy,KC,WR,15,1.0,14.0,0.0,Maxwell Hairston,0.364,0.342,0.285,0.009,LAC
+7857,Keenan Allen,SF,WR,15,1.0,17.0,0.0,Devon Witherspoon,0.31,0.374,0.316,0.0,PHI
+84423,Michael Wilson,ARI,WR,9,1.0,17.0,0.0,D.J. Reed,0.292,0.515,0.187,0.006,LV
+48267,DJ Moore,BUF,WR,13,1.0,17.0,0.0,Christian Gonzalez,0.454,0.301,0.236,0.009,MIA
+136866,Darius Cooper,PHI,WR,13,1.0,13.0,0.0,Akayleb Evans,0.38,0.322,0.288,0.009,SF
+61100,DeVonta Smith,PHI,WR,10,1.0,17.0,0.0,Will Lee III,0.375,0.392,0.233,0.0,SF
+47153,Mike Gesicki,CIN,TE,15,1.0,13.0,0.0,Jourdan Lewis,0.055,0.055,0.886,0.003,BAL
+11873,Mack Hollins,NE,WR,11,1.0,15.0,0.0,Asante Samuel Jr.,0.246,0.519,0.229,0.007,DEN
+99218,Treylon Burks,WAS,WR,12,1.0,8.0,0.0,Joshua Williams,0.381,0.384,0.235,0.0,JAX
+122676,Tre Harris,LAC,WR,11,1.0,17.0,0.0,Keionte Scott,0.279,0.297,0.424,0.0,KC
+97156,Isaiah Williams,NYJ,WR,14,1.0,11.0,0.0,Marcus Harris,0.19,0.273,0.53,0.008,MIN
+123101,Savion Williams,GB,WR,10,1.0,10.0,0.0,Roger McCreary,0.231,0.16,0.588,0.021,HOU
+12270,Kendrick Bourne,ARI,WR,8,1.0,16.0,0.0,Roger McCreary,0.153,0.136,0.712,0.0,LV
+129604,Roman Wilson,PIT,WR,11,1.0,13.0,0.0,Marcus Jones,0.224,0.298,0.478,0.0,TEN
+77965,Tutu Atwell,LAR,WR,12,1.0,10.0,0.0,Kalen King,0.168,0.27,0.561,0.0,TB
+12087,Tim Patrick,NYJ,WR,5,1.0,15.0,0.0,Charles Woods,0.365,0.429,0.159,0.048,MIN
+162481,Denzel Boston,CLE,WR,14,1.0,,,Joshua Williams,0.493,0.4,0.108,0.0,IND
+158374,Germie Bernard,PIT,WR,15,1.0,,,Charles Woods,0.189,0.309,0.5,0.002,TEN
+156321,Chris Bell,MIA,WR,14,1.0,,,DJ Turner II,0.435,0.339,0.226,0.0,BUF
+143800,Dohnte Meyers,CIN,WR,15,1.0,,,Myles Harden,0.21,0.199,0.592,0.0,BAL
+123874,CJ Daniels,LAR,WR,8,1.0,,,Devon Witherspoon,0.489,0.367,0.144,0.0,TB
+146760,Brian Thomas Jr.,JAX,WR,15,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.407,0.317,0.276,0.0,WAS
+48164,Courtland Sutton,DEN,WR,15,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.36,0.379,0.262,0.0,NE
+109811,Andrei Iosivas,CIN,WR,7,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.325,0.306,0.369,0.0,BAL
+48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,DEN
+66581,Christian Watson,GB,WR,15,0.0,10.0,2.0,"Pat Surtain II, Amik Robertson",0.331,0.363,0.287,0.019,HOU
 101701,Jameson Williams,DET,WR,14,0.0,17.0,2.0,"Cor'Dale Flott, Isaiah Rodgers",0.379,0.394,0.227,0.0,NYG
-97268,Zay Flowers,BAL,WR,14,0.0,17.0,2.0,DJ Turner II,0.224,0.186,0.589,0.0,CLE
-86519,Drake London,ATL,WR,14,0.0,12.0,2.0,"Sauce Gardner, Christian Benford",0.334,0.288,0.378,0.0,TB
-84140,Khalil Shakir,BUF,WR,15,0.0,16.0,2.0,"Dee Alford, Marlon Humphrey",0.165,0.214,0.56,0.061,DEN
-129918,Chimere Dike,TEN,WR,11,0.0,17.0,2.0,"Upton Stout, Marcus Jones",0.308,0.32,0.36,0.012,LV
-102585,Xavier Smith,LAR,WR,9,0.0,14.0,2.0,"Devon Witherspoon, Upton Stout",0.226,0.145,0.629,0.0,SEA
-47658,KaVontae Turpin,DAL,WR,9,0.0,15.0,2.0,"Amik Robertson, Ja'Quan McMillian",0.033,0.115,0.852,0.0,JAX
-47468,Jakobi Meyers,JAX,WR,14,0.0,16.0,1.0,Riley Moss,0.283,0.398,0.319,0.0,DAL
-157170,Luther Burden III,CHI,WR,15,0.0,15.0,1.0,Cooper DeJean,0.28,0.185,0.535,0.0,GB
-84088,Jaylen Waddle,DEN,WR,15,0.0,16.0,1.0,Maxwell Hairston,0.289,0.356,0.356,0.0,BUF
-144949,Keon Coleman,BUF,WR,14,0.0,13.0,1.0,A.J. Terrell,0.341,0.402,0.234,0.024,DEN
-11028,Kalif Raymond,CHI,WR,15,0.0,14.0,1.0,Fabian Moreau,0.242,0.302,0.454,0.003,GB
-84292,Jalen Nailor,LV,WR,14,0.0,17.0,1.0,Javon Bullard,0.442,0.344,0.214,0.0,TEN
-129799,Parker Washington,JAX,WR,11,0.0,16.0,1.0,Kenny Moore II,0.283,0.222,0.492,0.003,DAL
-145056,Marvin Harrison Jr.,HOU,WR,12,0.0,12.0,1.0,L'Jarius Sneed,0.45,0.386,0.161,0.003,PHI
-97108,Malik Washington,MIA,WR,11,0.0,17.0,1.0,Jalen Davis,0.272,0.213,0.515,0.0,LAC
-48262,Calvin Ridley,TEN,WR,14,0.0,7.0,1.0,Pat Surtain II,0.381,0.468,0.151,0.0,LV
-146567,Troy Franklin,DEN,WR,15,0.0,17.0,1.0,Kenny Moore II,0.324,0.257,0.405,0.014,BUF
-123709,Tez Johnson,TB,WR,15,0.0,16.0,1.0,Amik Robertson,0.36,0.239,0.401,0.0,ATL
-29049,Michael Pittman Jr.,PIT,WR,8,0.0,17.0,1.0,Pat Surtain II,0.338,0.395,0.268,0.0,CAR
-125155,Jaylin Noel,HOU,WR,7,0.0,17.0,1.0,Upton Stout,0.184,0.102,0.714,0.0,PHI
-97078,Anthony Gould,IND,WR,7,0.0,4.0,1.0,Tarheeb Still,0.122,0.108,0.77,0.0,CIN
-48229,Terry McLaurin,WAS,WR,5,0.0,10.0,1.0,Paulson Adebo,0.432,0.341,0.227,0.0,MIN
-128232,Tory Horton,SEA,WR,14,0.0,8.0,1.0,Kindle Vildor,0.295,0.403,0.302,0.0,LAR
-61568,Marquise Brown,PHI,WR,4,0.0,16.0,1.0,Riley Moss,0.402,0.305,0.293,0.0,HOU
-61637,Jalen Tolbert,MIA,WR,11,0.0,13.0,1.0,Dru Phillips,0.338,0.288,0.375,0.0,LAC
-163586,Isaiah Bond,CLE,WR,10,0.0,16.0,1.0,Carlton Davis III,0.215,0.165,0.608,0.013,BAL
-97623,Jordan Whittington,LAR,WR,8,0.0,16.0,1.0,Jacob Parrish,0.079,0.222,0.683,0.016,SEA
-100637,Devaughn Vele,NO,WR,15,0.0,13.0,0.0,,0.264,0.251,0.485,0.0,ARI
-75916,Trey McBride,ARI,TE,15,0.0,17.0,0.0,,0.061,0.046,0.659,0.234,NO
-73774,Rome Odunze,CHI,WR,15,0.0,12.0,0.0,,0.376,0.392,0.23,0.002,GB
-61570,CeeDee Lamb,DAL,WR,14,0.0,14.0,0.0,,0.259,0.4,0.34,0.0,JAX
-163104,Harold Fannin Jr.,CLE,TE,15,0.0,16.0,0.0,,0.075,0.071,0.388,0.465,BAL
-61071,Cade Otton,TB,TE,15,0.0,16.0,0.0,,0.063,0.103,0.42,0.413,ATL
-159617,Ryan Flournoy,DAL,WR,14,0.0,15.0,0.0,,0.181,0.307,0.512,0.0,JAX
+97268,Zay Flowers,BAL,WR,14,0.0,17.0,2.0,DJ Turner II,0.224,0.186,0.589,0.0,CIN
+86519,Drake London,ATL,WR,14,0.0,12.0,2.0,"Sauce Gardner, Christian Benford",0.334,0.288,0.378,0.0,NO
+84140,Khalil Shakir,BUF,WR,15,0.0,16.0,2.0,"Dee Alford, Marlon Humphrey",0.165,0.214,0.56,0.061,MIA
+129918,Chimere Dike,TEN,WR,11,0.0,17.0,2.0,"Upton Stout, Marcus Jones",0.308,0.32,0.36,0.012,PIT
+102585,Xavier Smith,LAR,WR,9,0.0,14.0,2.0,"Devon Witherspoon, Upton Stout",0.226,0.145,0.629,0.0,TB
+47658,KaVontae Turpin,DAL,WR,10,0.0,15.0,2.0,"Amik Robertson, Ja'Quan McMillian",0.042,0.125,0.833,0.0,NYG
+47468,Jakobi Meyers,JAX,WR,15,0.0,16.0,1.0,Riley Moss,0.29,0.397,0.313,0.0,WAS
+157170,Luther Burden III,CHI,WR,15,0.0,15.0,1.0,Cooper DeJean,0.28,0.185,0.535,0.0,DET
+84088,Jaylen Waddle,DEN,WR,15,0.0,16.0,1.0,Maxwell Hairston,0.289,0.356,0.356,0.0,NE
+144949,Keon Coleman,BUF,WR,14,0.0,13.0,1.0,A.J. Terrell,0.341,0.402,0.234,0.024,MIA
+11028,Kalif Raymond,CHI,WR,15,0.0,14.0,1.0,Fabian Moreau,0.242,0.302,0.454,0.003,DET
+84292,Jalen Nailor,LV,WR,14,0.0,17.0,1.0,Javon Bullard,0.434,0.356,0.21,0.0,ARI
+129799,Parker Washington,JAX,WR,12,0.0,16.0,1.0,Kenny Moore II,0.277,0.215,0.504,0.003,WAS
+145056,Marvin Harrison Jr.,HOU,WR,12,0.0,12.0,1.0,L'Jarius Sneed,0.45,0.386,0.161,0.003,GB
+97108,Malik Washington,MIA,WR,11,0.0,17.0,1.0,Jalen Davis,0.272,0.213,0.515,0.0,BUF
+48262,Calvin Ridley,TEN,WR,14,0.0,7.0,1.0,Pat Surtain II,0.403,0.457,0.14,0.0,PIT
+146567,Troy Franklin,DEN,WR,15,0.0,17.0,1.0,Kenny Moore II,0.324,0.257,0.405,0.014,NE
+123709,Tez Johnson,TB,WR,15,0.0,16.0,1.0,Amik Robertson,0.36,0.239,0.401,0.0,LAR
+29049,Michael Pittman Jr.,PIT,WR,8,0.0,17.0,1.0,Pat Surtain II,0.338,0.395,0.268,0.0,TEN
+125155,Jaylin Noel,HOU,WR,7,0.0,17.0,1.0,Upton Stout,0.184,0.102,0.714,0.0,GB
+97078,Anthony Gould,IND,WR,7,0.0,4.0,1.0,Tarheeb Still,0.122,0.108,0.77,0.0,CLE
+48229,Terry McLaurin,WAS,WR,5,0.0,10.0,1.0,Paulson Adebo,0.432,0.341,0.227,0.0,JAX
+128232,Tory Horton,SEA,WR,14,0.0,8.0,1.0,Kindle Vildor,0.295,0.403,0.302,0.0,CAR
+61568,Marquise Brown,PHI,WR,4,0.0,16.0,1.0,Riley Moss,0.402,0.305,0.293,0.0,SF
+61637,Jalen Tolbert,MIA,WR,11,0.0,13.0,1.0,Dru Phillips,0.338,0.288,0.375,0.0,BUF
+163586,Isaiah Bond,CLE,WR,10,0.0,16.0,1.0,Carlton Davis III,0.215,0.165,0.608,0.013,IND
+97623,Jordan Whittington,LAR,WR,8,0.0,16.0,1.0,Jacob Parrish,0.079,0.222,0.683,0.016,TB
+100637,Devaughn Vele,NO,WR,15,0.0,13.0,0.0,,0.264,0.253,0.483,0.0,ATL
+75916,Trey McBride,ARI,TE,15,0.0,17.0,0.0,,0.061,0.046,0.659,0.234,LV
+61570,CeeDee Lamb,DAL,WR,15,0.0,14.0,0.0,,0.257,0.411,0.332,0.0,NYG
+73774,Rome Odunze,CHI,WR,15,0.0,12.0,0.0,,0.376,0.392,0.23,0.002,DET
+163104,Harold Fannin Jr.,CLE,TE,15,0.0,16.0,0.0,,0.075,0.071,0.387,0.467,IND
+159617,Ryan Flournoy,DAL,WR,15,0.0,15.0,0.0,,0.182,0.302,0.516,0.0,NYG
+101106,Tre Tucker,LV,WR,15,0.0,17.0,0.0,,0.361,0.394,0.245,0.0,ARI
+61071,Cade Otton,TB,TE,15,0.0,16.0,0.0,,0.065,0.106,0.416,0.413,LAR
 83955,Isaiah Likely,NYG,TE,14,0.0,14.0,0.0,,0.064,0.085,0.728,0.124,DET
-101106,Tre Tucker,LV,WR,15,0.0,17.0,0.0,,0.352,0.4,0.247,0.0,TEN
-10657,Laquon Treadwell,IND,WR,15,0.0,4.0,0.0,,0.413,0.411,0.176,0.0,CIN
-7844,Travis Kelce,KC,TE,15,0.0,17.0,0.0,,0.094,0.114,0.345,0.447,SF
-11839,Chris Godwin,TB,WR,14,0.0,9.0,0.0,,0.261,0.206,0.534,0.0,ATL
+7844,Travis Kelce,KC,TE,15,0.0,17.0,0.0,,0.092,0.115,0.347,0.446,LAC
+10657,Laquon Treadwell,IND,WR,15,0.0,4.0,0.0,,0.413,0.411,0.176,0.0,CLE
+11901,George Kittle,SF,TE,15,0.0,11.0,0.0,,0.062,0.037,0.291,0.609,PHI
+11839,Chris Godwin,TB,WR,14,0.0,9.0,0.0,,0.261,0.206,0.534,0.0,LAR
 101690,Sam LaPorta,DET,TE,14,0.0,9.0,0.0,,0.056,0.064,0.366,0.514,NYG
-122906,Michael Mayer,LV,TE,14,0.0,13.0,0.0,,0.041,0.038,0.228,0.693,TEN
-11901,George Kittle,SF,TE,15,0.0,11.0,0.0,,0.062,0.039,0.265,0.634,KC
-9579,Stefon Diggs,WAS,WR,14,0.0,17.0,0.0,,0.184,0.186,0.63,0.0,MIN
-47304,Dalton Schultz,HOU,TE,15,0.0,17.0,0.0,,0.058,0.073,0.451,0.417,PHI
-83964,Kyle Pitts,ATL,TE,15,0.0,17.0,0.0,,0.1,0.106,0.385,0.409,TB
-129798,Tyler Warren,IND,TE,13,0.0,17.0,0.0,,0.074,0.069,0.503,0.354,CIN
-84375,Jahan Dotson,ATL,WR,13,0.0,17.0,0.0,,0.382,0.414,0.203,0.0,TB
-84085,Pat Freiermuth,PIT,TE,14,0.0,17.0,0.0,,0.054,0.048,0.678,0.22,CAR
-129433,AJ Barner,SEA,TE,15,0.0,17.0,0.0,,0.035,0.046,0.294,0.625,LAR
-28305,Juwan Johnson,NO,TE,14,0.0,17.0,0.0,,0.093,0.049,0.53,0.328,ARI
-11824,Cooper Kupp,SEA,WR,15,0.0,16.0,0.0,,0.272,0.234,0.495,0.0,LAR
-40912,T.J. Hockenson,MIN,TE,14,0.0,15.0,0.0,,0.054,0.054,0.426,0.466,WAS
-47436,Mark Andrews,BAL,TE,15,0.0,17.0,0.0,,0.123,0.108,0.49,0.279,CLE
-84296,Rashod Bateman,BAL,WR,13,0.0,13.0,0.0,,0.313,0.385,0.299,0.003,CLE
-84068,Greg Dulcich,MIA,TE,15,0.0,10.0,0.0,,0.034,0.046,0.3,0.62,LAC
-84000,Chigoziem Okonkwo,WAS,TE,13,0.0,17.0,0.0,,0.063,0.097,0.51,0.33,MIN
-104034,Tucker Kraft,GB,TE,13,0.0,8.0,0.0,,0.066,0.04,0.323,0.571,CHI
+122906,Michael Mayer,LV,TE,14,0.0,13.0,0.0,,0.041,0.038,0.228,0.693,ARI
+9579,Stefon Diggs,WAS,WR,14,0.0,17.0,0.0,,0.184,0.186,0.63,0.0,JAX
+47304,Dalton Schultz,HOU,TE,15,0.0,17.0,0.0,,0.058,0.073,0.451,0.417,GB
+83964,Kyle Pitts,ATL,TE,15,0.0,17.0,0.0,,0.1,0.106,0.385,0.409,NO
+129798,Tyler Warren,IND,TE,13,0.0,17.0,0.0,,0.074,0.069,0.503,0.354,CLE
+84375,Jahan Dotson,ATL,WR,13,0.0,17.0,0.0,,0.382,0.414,0.203,0.0,NO
+84085,Pat Freiermuth,PIT,TE,14,0.0,17.0,0.0,,0.054,0.048,0.678,0.22,TEN
+129433,AJ Barner,SEA,TE,15,0.0,17.0,0.0,,0.035,0.046,0.294,0.625,CAR
+28305,Juwan Johnson,NO,TE,14,0.0,17.0,0.0,,0.093,0.049,0.53,0.328,ATL
+11824,Cooper Kupp,SEA,WR,15,0.0,16.0,0.0,,0.272,0.234,0.495,0.0,CAR
+146715,Brock Bowers,LV,TE,11,0.0,12.0,0.0,,0.181,0.221,0.416,0.181,ARI
+40912,T.J. Hockenson,MIN,TE,14,0.0,15.0,0.0,,0.054,0.054,0.426,0.466,NYJ
+47436,Mark Andrews,BAL,TE,15,0.0,17.0,0.0,,0.123,0.108,0.49,0.279,CIN
+84296,Rashod Bateman,BAL,WR,13,0.0,13.0,0.0,,0.313,0.385,0.299,0.003,CIN
+84068,Greg Dulcich,MIA,TE,15,0.0,10.0,0.0,,0.034,0.046,0.3,0.62,BUF
+84000,Chigoziem Okonkwo,WAS,TE,13,0.0,17.0,0.0,,0.063,0.097,0.51,0.33,JAX
+104034,Tucker Kraft,GB,TE,13,0.0,8.0,0.0,,0.066,0.04,0.323,0.571,HOU
+144726,Gunnar Helm,TEN,TE,15,0.0,16.0,0.0,,0.041,0.041,0.598,0.32,PIT
 172430,Isaac TeSlaa,DET,WR,14,0.0,17.0,0.0,,0.366,0.285,0.336,0.012,NYG
-10744,Tyler Higbee,LAR,TE,15,0.0,10.0,0.0,,0.119,0.076,0.274,0.532,SEA
-146715,Brock Bowers,LV,TE,11,0.0,12.0,0.0,,0.177,0.226,0.43,0.168,TEN
-11778,Evan Engram,DEN,TE,15,0.0,16.0,0.0,,0.068,0.058,0.375,0.498,BUF
-124030,Ladd McConkey,LAC,WR,12,0.0,16.0,0.0,,0.278,0.275,0.438,0.009,MIA
-91791,Dalton Kincaid,BUF,TE,14,0.0,12.0,0.0,,0.084,0.081,0.528,0.307,DEN
-158540,Colston Loveland,CHI,TE,12,0.0,16.0,0.0,,0.132,0.116,0.298,0.455,GB
-144726,Gunnar Helm,TEN,TE,15,0.0,16.0,0.0,,0.044,0.044,0.601,0.311,LV
-84025,Tommy Tremble,CAR,TE,15,0.0,17.0,0.0,,0.052,0.075,0.415,0.458,PIT
-101694,Brenton Strange,JAX,TE,13,0.0,12.0,0.0,,0.088,0.105,0.336,0.471,DAL
-10669,Hunter Henry,NE,TE,15,0.0,17.0,0.0,,0.024,0.078,0.498,0.399,NYJ
-144800,Pat Bryant,DEN,WR,11,0.0,15.0,0.0,,0.226,0.26,0.507,0.007,BUF
-9637,Darren Waller,CAR,TE,12,0.0,9.0,0.0,,0.123,0.127,0.563,0.187,PIT
-157122,Mason Taylor,NYJ,TE,13,0.0,13.0,0.0,,0.034,0.03,0.408,0.528,NE
-100632,Puka Nacua,LAR,WR,7,0.0,16.0,0.0,,0.268,0.456,0.272,0.004,SEA
-35883,Dawson Knox,BUF,TE,15,0.0,17.0,0.0,,0.061,0.102,0.264,0.573,DEN
-47272,Dallas Goedert,PHI,TE,10,0.0,15.0,0.0,,0.046,0.067,0.353,0.534,HOU
-124044,Darnell Washington,PIT,TE,15,0.0,16.0,0.0,,0.026,0.026,0.328,0.621,CAR
-144046,Oronde Gadsden II,LAC,TE,15,0.0,15.0,0.0,,0.098,0.179,0.349,0.374,MIA
-128374,Kyle Williams,NE,WR,14,0.0,17.0,0.0,,0.613,0.306,0.081,0.0,NYJ
-97400,John Metchie III,CAR,WR,14,0.0,15.0,0.0,,0.218,0.264,0.519,0.0,PIT
-144886,Tai Felton,MIN,WR,12,0.0,5.0,0.0,,0.393,0.341,0.266,0.0,WAS
-84006,Brevyn Spann-Ford,DAL,TE,14,0.0,16.0,0.0,,0.033,0.033,0.363,0.571,JAX
-61081,Jake Ferguson,DAL,TE,9,0.0,17.0,0.0,,0.024,0.057,0.51,0.41,JAX
-48027,Jauan Jennings,MIN,WR,8,0.0,15.0,0.0,,0.226,0.207,0.567,0.0,WAS
-84424,Simi Fehoko,ARI,WR,11,0.0,4.0,0.0,,0.325,0.471,0.204,0.0,NO
-60878,Noah Gray,KC,TE,15,0.0,16.0,0.0,,0.074,0.103,0.324,0.5,SF
-52266,Colby Parkinson,LAR,TE,13,0.0,15.0,0.0,,0.054,0.089,0.172,0.685,SEA
-42388,Noah Fant,NO,TE,14,0.0,15.0,0.0,,0.064,0.035,0.223,0.678,ARI
-48274,Deebo Samuel,SF,WR,10,0.0,16.0,0.0,,0.226,0.307,0.467,0.0,KC
-60917,Charlie Kolar,LAC,TE,13,0.0,17.0,0.0,,0.046,0.077,0.253,0.624,MIA
-99711,Dontayvion Wicks,PHI,WR,6,0.0,14.0,0.0,,0.378,0.33,0.292,0.0,HOU
-44920,Olamide Zaccheaus,ATL,WR,13,0.0,16.0,0.0,,0.131,0.186,0.683,0.0,TB
-122730,Jordan Watkins,SF,WR,12,0.0,4.0,0.0,,0.295,0.404,0.301,0.0,KC
-61448,Cody White,MIN,WR,15,0.0,9.0,0.0,,0.3,0.256,0.444,0.0,WAS
-84425,Brycen Tremayne,CAR,WR,15,0.0,16.0,0.0,,0.343,0.32,0.331,0.006,PIT
-47259,Drew Sample,CIN,TE,15,0.0,17.0,0.0,,0.006,0.03,0.072,0.892,IND
-147486,Mitchell Evans,CAR,TE,15,0.0,17.0,0.0,,0.06,0.072,0.234,0.635,PIT
-11855,Jonnu Smith,GB,TE,14,0.0,17.0,0.0,,0.044,0.1,0.344,0.512,CHI
-146771,Jack Bech,LV,WR,10,0.0,15.0,0.0,,0.167,0.25,0.583,0.0,TEN
-141521,Efton Chism III,NE,WR,14,0.0,6.0,0.0,,0.227,0.37,0.39,0.013,NYJ
-145773,Devontez Walker,BAL,WR,12,0.0,9.0,0.0,,0.362,0.309,0.322,0.007,CLE
-84302,Elijah Moore,PHI,WR,13,0.0,9.0,0.0,,0.338,0.391,0.272,0.0,HOU
-84096,Chris Blair,ATL,WR,15,0.0,2.0,0.0,,0.289,0.349,0.362,0.0,TB
-98027,Elijah Higgins,ARI,TE,15,0.0,17.0,0.0,,0.144,0.116,0.247,0.493,NO
-109795,Adam Trautman,DEN,TE,15,0.0,17.0,0.0,,0.062,0.076,0.146,0.715,BUF
-77986,Dyami Brown,WAS,WR,8,0.0,13.0,0.0,,0.413,0.322,0.266,0.0,MIN
-11784,David Njoku,LAC,TE,9,0.0,12.0,0.0,,0.117,0.139,0.314,0.431,MIA
-123155,Myles Price,MIN,WR,11,0.0,1.0,0.0,,0.19,0.153,0.657,0.0,WAS
-91479,Ashton Dulin,IND,WR,10,0.0,11.0,0.0,,0.383,0.368,0.241,0.008,CIN
-84041,Daniel Bellinger,TEN,TE,15,0.0,16.0,0.0,,0.038,0.046,0.565,0.351,LV
-61610,Bo Melton,GB,WR,14,0.0,9.0,0.0,,0.315,0.269,0.415,0.0,CHI
-61577,Tylan Wallace,CLE,WR,13,0.0,11.0,0.0,,0.279,0.279,0.434,0.008,BAL
-77881,Blake Whiteheart,CLE,TE,15,0.0,13.0,0.0,,0.031,0.079,0.181,0.709,BAL
+10744,Tyler Higbee,LAR,TE,15,0.0,10.0,0.0,,0.119,0.076,0.274,0.532,TB
+11778,Evan Engram,DEN,TE,15,0.0,16.0,0.0,,0.068,0.058,0.375,0.498,NE
+124030,Ladd McConkey,LAC,WR,12,0.0,16.0,0.0,,0.278,0.275,0.438,0.009,KC
+91791,Dalton Kincaid,BUF,TE,14,0.0,12.0,0.0,,0.084,0.081,0.528,0.307,MIA
+158540,Colston Loveland,CHI,TE,12,0.0,16.0,0.0,,0.132,0.116,0.298,0.455,DET
+101694,Brenton Strange,JAX,TE,14,0.0,12.0,0.0,,0.086,0.105,0.342,0.466,WAS
+84025,Tommy Tremble,CAR,TE,15,0.0,17.0,0.0,,0.052,0.075,0.417,0.456,SEA
+10669,Hunter Henry,NE,TE,15,0.0,17.0,0.0,,0.024,0.079,0.497,0.401,DEN
+144800,Pat Bryant,DEN,WR,11,0.0,15.0,0.0,,0.226,0.26,0.507,0.007,NE
+9637,Darren Waller,CAR,TE,12,0.0,9.0,0.0,,0.123,0.127,0.563,0.187,SEA
+157122,Mason Taylor,NYJ,TE,13,0.0,13.0,0.0,,0.034,0.03,0.408,0.528,MIN
+100632,Puka Nacua,LAR,WR,7,0.0,16.0,0.0,,0.268,0.456,0.272,0.004,TB
+35883,Dawson Knox,BUF,TE,15,0.0,17.0,0.0,,0.061,0.102,0.264,0.573,MIA
+47272,Dallas Goedert,PHI,TE,10,0.0,15.0,0.0,,0.046,0.067,0.353,0.534,SF
+84006,Brevyn Spann-Ford,DAL,TE,15,0.0,16.0,0.0,,0.03,0.034,0.364,0.572,NYG
+124044,Darnell Washington,PIT,TE,15,0.0,16.0,0.0,,0.026,0.026,0.328,0.621,TEN
+144046,Oronde Gadsden II,LAC,TE,15,0.0,15.0,0.0,,0.098,0.179,0.349,0.374,KC
+128374,Kyle Williams,NE,WR,14,0.0,17.0,0.0,,0.613,0.306,0.081,0.0,DEN
+97400,John Metchie III,CAR,WR,14,0.0,15.0,0.0,,0.218,0.264,0.519,0.0,SEA
+60878,Noah Gray,KC,TE,15,0.0,16.0,0.0,,0.07,0.098,0.316,0.516,LAC
+144886,Tai Felton,MIN,WR,12,0.0,5.0,0.0,,0.393,0.341,0.266,0.0,NYJ
+61081,Jake Ferguson,DAL,TE,9,0.0,17.0,0.0,,0.024,0.057,0.51,0.41,NYG
+48027,Jauan Jennings,MIN,WR,8,0.0,15.0,0.0,,0.226,0.207,0.567,0.0,NYJ
+84424,Simi Fehoko,ARI,WR,11,0.0,4.0,0.0,,0.325,0.471,0.204,0.0,LV
+122730,Jordan Watkins,SF,WR,12,0.0,4.0,0.0,,0.288,0.38,0.332,0.0,PHI
+52266,Colby Parkinson,LAR,TE,13,0.0,15.0,0.0,,0.054,0.089,0.172,0.685,TB
+42388,Noah Fant,NO,TE,14,0.0,15.0,0.0,,0.064,0.035,0.223,0.678,ATL
+48274,Deebo Samuel,SF,WR,10,0.0,16.0,0.0,,0.226,0.307,0.467,0.0,PHI
+60917,Charlie Kolar,LAC,TE,13,0.0,17.0,0.0,,0.046,0.077,0.253,0.624,KC
+99711,Dontayvion Wicks,PHI,WR,6,0.0,14.0,0.0,,0.378,0.33,0.292,0.0,SF
+44920,Olamide Zaccheaus,ATL,WR,13,0.0,16.0,0.0,,0.131,0.186,0.683,0.0,NO
+61448,Cody White,MIN,WR,15,0.0,9.0,0.0,,0.3,0.256,0.444,0.0,NYJ
+84425,Brycen Tremayne,CAR,WR,15,0.0,16.0,0.0,,0.343,0.32,0.331,0.006,SEA
+147486,Mitchell Evans,CAR,TE,15,0.0,17.0,0.0,,0.06,0.071,0.232,0.637,SEA
+47259,Drew Sample,CIN,TE,15,0.0,17.0,0.0,,0.006,0.03,0.072,0.892,BAL
+11855,Jonnu Smith,GB,TE,14,0.0,17.0,0.0,,0.044,0.1,0.344,0.512,HOU
+146771,Jack Bech,LV,WR,10,0.0,15.0,0.0,,0.17,0.245,0.585,0.0,ARI
+141521,Efton Chism III,NE,WR,14,0.0,6.0,0.0,,0.227,0.37,0.39,0.013,DEN
+145773,Devontez Walker,BAL,WR,12,0.0,9.0,0.0,,0.362,0.309,0.322,0.007,CIN
+84302,Elijah Moore,PHI,WR,13,0.0,9.0,0.0,,0.338,0.391,0.272,0.0,SF
+84096,Chris Blair,ATL,WR,15,0.0,2.0,0.0,,0.289,0.349,0.362,0.0,NO
+122220,Xavier Restrepo,TEN,WR,7,0.0,2.0,0.0,,0.101,0.141,0.758,0.0,PIT
+98027,Elijah Higgins,ARI,TE,15,0.0,17.0,0.0,,0.144,0.116,0.247,0.493,LV
+109795,Adam Trautman,DEN,TE,15,0.0,17.0,0.0,,0.062,0.076,0.146,0.715,NE
+77986,Dyami Brown,WAS,WR,8,0.0,13.0,0.0,,0.413,0.322,0.266,0.0,JAX
+84041,Daniel Bellinger,TEN,TE,15,0.0,16.0,0.0,,0.036,0.043,0.564,0.357,PIT
+11784,David Njoku,LAC,TE,9,0.0,12.0,0.0,,0.117,0.139,0.314,0.431,KC
+123155,Myles Price,MIN,WR,11,0.0,1.0,0.0,,0.19,0.153,0.657,0.0,NYJ
+91479,Ashton Dulin,IND,WR,10,0.0,11.0,0.0,,0.383,0.368,0.241,0.008,CLE
+7912,Kyle Juszczyk,SF,WR,14,0.0,17.0,0.0,,0.1,0.162,0.4,0.338,PHI
+61610,Bo Melton,GB,WR,14,0.0,9.0,0.0,,0.315,0.269,0.415,0.0,HOU
+61577,Tylan Wallace,CLE,WR,13,0.0,11.0,0.0,,0.279,0.279,0.434,0.008,IND
+77881,Blake Whiteheart,CLE,TE,15,0.0,13.0,0.0,,0.031,0.079,0.181,0.709,IND
+10760,Demarcus Robinson,SF,WR,9,0.0,14.0,0.0,,0.373,0.389,0.238,0.0,PHI
 60994,Brock Wright,DET,TE,14,0.0,11.0,0.0,,0.064,0.032,0.168,0.736,NYG
-7912,Kyle Juszczyk,SF,WR,14,0.0,17.0,0.0,,0.107,0.149,0.397,0.347,KC
-122220,Xavier Restrepo,TEN,WR,7,0.0,2.0,0.0,,0.083,0.157,0.76,0.0,LV
-42257,Charlie Woerner,ATL,TE,14,0.0,17.0,0.0,,0.05,0.075,0.183,0.692,TB
-42353,Luke Farrell,SF,TE,15,0.0,17.0,0.0,,0.086,0.043,0.129,0.741,KC
-122616,Ben Sinnott,WAS,TE,15,0.0,15.0,0.0,,0.122,0.078,0.278,0.522,MIN
-47043,Foster Moreau,HOU,TE,15,0.0,11.0,0.0,,0.026,0.053,0.175,0.746,PHI
-163442,Jalen Royals,KC,WR,10,0.0,4.0,0.0,,0.386,0.307,0.254,0.053,SF
-78196,Derius Davis,LAC,WR,14,0.0,9.0,0.0,,0.257,0.283,0.46,0.0,MIA
-10760,Demarcus Robinson,SF,WR,9,0.0,14.0,0.0,,0.321,0.385,0.294,0.0,KC
-129789,KeAndre Lambert-Smith,LAC,WR,8,0.0,10.0,0.0,,0.321,0.358,0.321,0.0,MIA
-42130,Ian Thomas,LV,TE,14,0.0,13.0,0.0,,0.029,0.038,0.192,0.74,TEN
-99697,Davis Allen,LAR,TE,11,0.0,17.0,0.0,,0.087,0.136,0.136,0.641,SEA
-11763,Christian McCaffrey,SF,WR,14,0.0,17.0,0.0,,0.149,0.129,0.703,0.02,KC
-47447,Van Jefferson,WAS,WR,10,0.0,16.0,0.0,,0.38,0.42,0.2,0.0,MIN
-111284,Jalen Brooks,ARI,WR,6,0.0,6.0,0.0,,0.475,0.323,0.202,0.0,NO
-78092,Tyquan Thornton,KC,WR,4,0.0,14.0,0.0,,0.378,0.327,0.276,0.02,SF
-60995,Cole Kmet,CHI,TE,7,0.0,16.0,0.0,,0.134,0.103,0.103,0.66,GB
-61327,Brandon Smith,PIT,WR,5,0.0,1.0,0.0,,0.358,0.421,0.221,0.0,CAR
-122937,Marvin Mims Jr.,DEN,WR,13,0.0,15.0,0.0,,0.33,0.202,0.468,0.0,BUF
+42353,Luke Farrell,SF,TE,15,0.0,17.0,0.0,,0.091,0.041,0.14,0.727,PHI
+42257,Charlie Woerner,ATL,TE,14,0.0,17.0,0.0,,0.05,0.075,0.183,0.692,NO
+122616,Ben Sinnott,WAS,TE,15,0.0,15.0,0.0,,0.122,0.078,0.278,0.522,JAX
+47043,Foster Moreau,HOU,TE,15,0.0,11.0,0.0,,0.026,0.053,0.175,0.746,GB
+163442,Jalen Royals,KC,WR,10,0.0,4.0,0.0,,0.386,0.307,0.254,0.053,LAC
+78196,Derius Davis,LAC,WR,14,0.0,9.0,0.0,,0.25,0.286,0.464,0.0,KC
+42130,Ian Thomas,LV,TE,14,0.0,13.0,0.0,,0.027,0.036,0.189,0.748,ARI
+129789,KeAndre Lambert-Smith,LAC,WR,8,0.0,10.0,0.0,,0.321,0.358,0.321,0.0,KC
+11763,Christian McCaffrey,SF,WR,15,0.0,17.0,0.0,,0.139,0.13,0.704,0.028,PHI
+99697,Davis Allen,LAR,TE,11,0.0,17.0,0.0,,0.087,0.136,0.136,0.641,TB
+47447,Van Jefferson,WAS,WR,10,0.0,16.0,0.0,,0.38,0.42,0.2,0.0,JAX
+111284,Jalen Brooks,ARI,WR,6,0.0,6.0,0.0,,0.475,0.323,0.202,0.0,LV
+78092,Tyquan Thornton,KC,WR,4,0.0,14.0,0.0,,0.378,0.327,0.276,0.02,LAC
+60995,Cole Kmet,CHI,TE,7,0.0,16.0,0.0,,0.134,0.103,0.103,0.66,DET
+61327,Brandon Smith,PIT,WR,5,0.0,1.0,0.0,,0.358,0.421,0.221,0.0,TEN
+122937,Marvin Mims Jr.,DEN,WR,13,0.0,15.0,0.0,,0.33,0.202,0.468,0.0,NE
 129787,Theo Johnson,NYG,TE,8,0.0,15.0,0.0,,0.161,0.086,0.527,0.226,DET
-87625,Nate Adkins,DEN,TE,15,0.0,9.0,0.0,,0.056,0.089,0.1,0.756,BUF
-8655,Brandin Cooks,SF,WR,6,0.0,15.0,0.0,,0.528,0.258,0.213,0.0,KC
-12206,Johnny Mundt,PHI,TE,14,0.0,15.0,0.0,,0.057,0.068,0.318,0.557,HOU
-11929,Eric Saubert,SEA,TE,15,0.0,11.0,0.0,,0.081,0.105,0.186,0.628,LAR
-84029,Jeremy Ruckert,NYJ,TE,14,0.0,17.0,0.0,,0.012,0.0,0.294,0.694,NE
-7816,Zach Ertz,PHI,TE,9,0.0,13.0,0.0,,0.038,0.05,0.6,0.312,HOU
-97774,Jonathan Mingo,DAL,WR,10,0.0,6.0,0.0,,0.412,0.412,0.175,0.0,JAX
-62979,Joshua Palmer,BUF,WR,6,0.0,12.0,0.0,,0.405,0.342,0.241,0.013,DEN
-10715,Austin Hooper,ATL,TE,13,0.0,16.0,0.0,,0.064,0.064,0.192,0.679,TB
-131786,Benjamin Yurosek,MIN,TE,11,0.0,7.0,0.0,,0.013,0.038,0.103,0.846,WAS
-131905,Jalen McMillan,TB,WR,6,0.0,4.0,0.0,,0.269,0.103,0.628,0.0,ATL
-157196,Ashton Jeanty,LV,WR,15,0.0,13.0,0.0,,0.104,0.143,0.623,0.13,TEN
-42275,John Bates,WAS,TE,15,0.0,15.0,0.0,,0.026,0.053,0.118,0.803,MIN
-99691,Jared Wayne,MIA,WR,7,0.0,1.0,0.0,,0.541,0.351,0.108,0.0,LAC
-84005,Luke Schoonmaker,DAL,TE,12,0.0,17.0,0.0,,0.027,0.041,0.384,0.548,JAX
-97116,Skyy Moore,GB,WR,9,0.0,13.0,0.0,,0.141,0.169,0.634,0.056,CHI
-123826,Keaton Mitchell,LAC,WR,12,0.0,7.0,0.0,,0.132,0.162,0.706,0.0,MIA
-138351,Drew Ogletree,IND,TE,14,0.0,15.0,0.0,,0.059,0.059,0.162,0.721,CIN
-175944,Jahdae Walker,CHI,WR,13,0.0,6.0,0.0,,0.309,0.294,0.368,0.029,GB
-60859,Hunter Long,ARI,TE,10,0.0,8.0,0.0,,0.075,0.03,0.209,0.687,NO
+8655,Brandin Cooks,SF,WR,6,0.0,15.0,0.0,,0.467,0.322,0.211,0.0,PHI
+87625,Nate Adkins,DEN,TE,15,0.0,9.0,0.0,,0.056,0.089,0.1,0.756,NE
+12206,Johnny Mundt,PHI,TE,14,0.0,15.0,0.0,,0.057,0.068,0.318,0.557,SF
+11929,Eric Saubert,SEA,TE,15,0.0,11.0,0.0,,0.081,0.105,0.186,0.628,CAR
+84029,Jeremy Ruckert,NYJ,TE,14,0.0,17.0,0.0,,0.012,0.0,0.291,0.698,MIN
+97774,Jonathan Mingo,DAL,WR,11,0.0,6.0,0.0,,0.415,0.415,0.171,0.0,NYG
+157196,Ashton Jeanty,LV,WR,15,0.0,13.0,0.0,,0.099,0.16,0.617,0.123,ARI
+7816,Zach Ertz,PHI,TE,9,0.0,13.0,0.0,,0.038,0.05,0.6,0.312,SF
+62979,Joshua Palmer,BUF,WR,6,0.0,12.0,0.0,,0.405,0.342,0.241,0.013,MIA
+10715,Austin Hooper,ATL,TE,13,0.0,16.0,0.0,,0.064,0.064,0.192,0.679,NO
+131786,Benjamin Yurosek,MIN,TE,11,0.0,7.0,0.0,,0.013,0.038,0.103,0.846,NYJ
+131905,Jalen McMillan,TB,WR,6,0.0,4.0,0.0,,0.256,0.103,0.641,0.0,LAR
+84005,Luke Schoonmaker,DAL,TE,13,0.0,17.0,0.0,,0.026,0.039,0.39,0.545,NYG
+42275,John Bates,WAS,TE,15,0.0,15.0,0.0,,0.026,0.053,0.118,0.803,JAX
+99691,Jared Wayne,MIA,WR,7,0.0,1.0,0.0,,0.541,0.351,0.108,0.0,BUF
+97116,Skyy Moore,GB,WR,9,0.0,13.0,0.0,,0.141,0.169,0.634,0.056,HOU
+123826,Keaton Mitchell,LAC,WR,12,0.0,7.0,0.0,,0.132,0.162,0.706,0.0,KC
+138351,Drew Ogletree,IND,TE,14,0.0,15.0,0.0,,0.059,0.059,0.162,0.721,CLE
+175944,Jahdae Walker,CHI,WR,13,0.0,6.0,0.0,,0.309,0.294,0.368,0.029,DET
+60859,Hunter Long,ARI,TE,10,0.0,8.0,0.0,,0.075,0.03,0.209,0.687,LV
 122474,Jahmyr Gibbs,DET,WR,13,0.0,14.0,0.0,,0.197,0.227,0.576,0.0,NYG
-109374,Jackson Hawes,BUF,TE,15,0.0,17.0,0.0,,0.077,0.031,0.062,0.831,DEN
-160766,Travis Hunter,JAX,WR,13,0.0,7.0,0.0,,0.226,0.145,0.629,0.0,DAL
-57373,Chuba Hubbard,CAR,WR,14,0.0,12.0,0.0,,0.233,0.267,0.5,0.0,PIT
-98005,Theo Wease Jr.,LAC,WR,4,0.0,3.0,0.0,,0.283,0.217,0.5,0.0,MIA
-174150,Makai Lemon,PHI,WR,15,0.0,,,,0.191,0.187,0.62,0.002,HOU
-170362,KC Concepcion,CLE,WR,15,0.0,,,,0.188,0.188,0.623,0.0,BAL
-187922,Ted Hurst,TB,WR,15,0.0,,,,0.431,0.293,0.277,0.0,ATL
-170273,Carnell Tate,TEN,WR,12,0.0,,,,0.402,0.357,0.241,0.0,LV
-156241,Antonio Williams,WAS,WR,13,0.0,,,,0.305,0.285,0.409,0.0,MIN
-157740,Caleb Douglas,MIA,WR,12,0.0,,,,0.331,0.464,0.205,0.0,LAC
-176638,Ja'Kobi Lane,BAL,WR,11,0.0,,,,0.385,0.345,0.27,0.0,CLE
-160756,Kevin Coleman Jr.,MIA,WR,15,0.0,,,,0.282,0.274,0.44,0.004,LAC
-157690,Jordyn Tyson,NO,WR,8,0.0,,,,0.232,0.223,0.545,0.0,ARI
-174132,Kenyon Sadiq,NYJ,TE,15,0.0,,,,0.08,0.09,0.41,0.42,NE
-144513,Josh Cameron,JAX,WR,14,0.0,,,,0.317,0.291,0.392,0.0,DAL
-156970,Eli Raridon,NE,TE,14,0.0,,,,0.081,0.124,0.339,0.457,NYJ
-174142,Zachariah Branch,ATL,WR,12,0.0,,,,0.263,0.223,0.514,0.0,TB
-78874,Tank Dell,HOU,WR,8,0.0,,,,0.306,0.376,0.318,0.0,PHI
-158022,Reggie Virgil,ARI,WR,11,0.0,,,,0.455,0.248,0.297,0.0,NO
-156582,Cyrus Allen,KC,WR,14,0.0,,,,0.362,0.331,0.3,0.006,SF
-157270,Sam Roush,CHI,TE,14,0.0,,,,0.044,0.101,0.171,0.684,GB
-129676,Nate Boerkircher,JAX,TE,14,0.0,,,,0.066,0.06,0.159,0.715,DAL
-145090,Harrison Wallace III,ARI,WR,6,0.0,,,,0.264,0.257,0.472,0.007,NO
-145107,Deion Burks,IND,WR,14,0.0,,,,0.355,0.319,0.319,0.007,CIN
-129581,Matthew Hibner,BAL,TE,14,0.0,,,,0.086,0.112,0.121,0.681,CLE
-100894,Jacob Cowing,SF,WR,12,0.0,,,,0.383,0.252,0.365,0.0,KC
-147570,Josh Cuevas,BAL,TE,15,0.0,,,,0.157,0.186,0.294,0.363,CLE
-162739,Colbie Young,CIN,WR,11,0.0,,,,0.255,0.235,0.49,0.02,IND
-163697,Zavion Thomas,CHI,WR,13,0.0,,,,0.316,0.378,0.306,0.0,GB
-160110,Andrew Armstrong,KC,WR,11,0.0,,,,0.295,0.411,0.263,0.032,SF
-145896,Will Kacmarek,MIA,TE,15,0.0,,,,0.053,0.021,0.074,0.851,LAC
-147013,Eli Stowers,PHI,TE,8,0.0,,,,0.097,0.054,0.484,0.366,HOU
-131911,Mark Redman,GB,TE,14,0.0,,,,0.067,0.044,0.067,0.822,CHI
-158317,Jack Endries,CIN,TE,10,0.0,,,,0.086,0.049,0.222,0.642,IND
-144013,Gavin Bartholomew,MIN,TE,9,0.0,,,,0.088,0.088,0.325,0.5,WAS
-146288,J. Michael Sturdivant,GB,WR,13,0.0,,,,0.192,0.41,0.397,0.0,CHI
-157080,Oscar Delp,NO,TE,14,0.0,,,,0.091,0.039,0.234,0.636,ARI
-146162,DJ Herman,MIA,WR,15,0.0,,,,0.111,0.143,0.238,0.508,LAC
-124831,Jake Briningstool,KC,TE,15,0.0,,,,0.048,0.081,0.323,0.548,SF
+109374,Jackson Hawes,BUF,TE,15,0.0,17.0,0.0,,0.077,0.031,0.062,0.831,MIA
+160766,Travis Hunter,JAX,WR,13,0.0,7.0,0.0,,0.226,0.145,0.629,0.0,WAS
+57373,Chuba Hubbard,CAR,WR,14,0.0,12.0,0.0,,0.233,0.267,0.5,0.0,SEA
+98005,Theo Wease Jr.,LAC,WR,4,0.0,3.0,0.0,,0.283,0.217,0.5,0.0,KC
+174150,Makai Lemon,PHI,WR,15,0.0,,,,0.191,0.187,0.62,0.002,SF
+170362,KC Concepcion,CLE,WR,15,0.0,,,,0.188,0.188,0.623,0.0,IND
+187922,Ted Hurst,TB,WR,15,0.0,,,,0.431,0.293,0.277,0.0,LAR
+170273,Carnell Tate,TEN,WR,12,0.0,,,,0.402,0.357,0.241,0.0,PIT
+156241,Antonio Williams,WAS,WR,13,0.0,,,,0.305,0.285,0.409,0.0,JAX
+157740,Caleb Douglas,MIA,WR,12,0.0,,,,0.331,0.464,0.205,0.0,BUF
+176638,Ja'Kobi Lane,BAL,WR,11,0.0,,,,0.385,0.345,0.27,0.0,CIN
+160756,Kevin Coleman Jr.,MIA,WR,15,0.0,,,,0.282,0.274,0.44,0.004,BUF
+157690,Jordyn Tyson,NO,WR,8,0.0,,,,0.232,0.223,0.545,0.0,ATL
+174132,Kenyon Sadiq,NYJ,TE,15,0.0,,,,0.08,0.09,0.41,0.42,MIN
+144513,Josh Cameron,JAX,WR,15,0.0,,,,0.315,0.295,0.39,0.0,WAS
+156970,Eli Raridon,NE,TE,14,0.0,,,,0.081,0.124,0.339,0.457,DEN
+174142,Zachariah Branch,ATL,WR,12,0.0,,,,0.263,0.223,0.514,0.0,NO
+156582,Cyrus Allen,KC,WR,14,0.0,,,,0.393,0.318,0.283,0.006,LAC
+78874,Tank Dell,HOU,WR,8,0.0,,,,0.306,0.376,0.318,0.0,GB
+158022,Reggie Virgil,ARI,WR,11,0.0,,,,0.455,0.248,0.297,0.0,LV
+157270,Sam Roush,CHI,TE,14,0.0,,,,0.044,0.101,0.171,0.684,DET
+129676,Nate Boerkircher,JAX,TE,15,0.0,,,,0.064,0.064,0.172,0.701,WAS
+145090,Harrison Wallace III,ARI,WR,6,0.0,,,,0.264,0.257,0.472,0.007,LV
+145107,Deion Burks,IND,WR,14,0.0,,,,0.355,0.319,0.319,0.007,CLE
+100894,Jacob Cowing,SF,WR,12,0.0,,,,0.385,0.256,0.359,0.0,PHI
+129581,Matthew Hibner,BAL,TE,14,0.0,,,,0.085,0.111,0.12,0.684,CIN
+147570,Josh Cuevas,BAL,TE,15,0.0,,,,0.157,0.186,0.294,0.363,CIN
+160110,Andrew Armstrong,KC,WR,11,0.0,,,,0.286,0.418,0.265,0.031,LAC
+162739,Colbie Young,CIN,WR,11,0.0,,,,0.255,0.235,0.49,0.02,BAL
+163697,Zavion Thomas,CHI,WR,13,0.0,,,,0.316,0.378,0.306,0.0,DET
+145896,Will Kacmarek,MIA,TE,15,0.0,,,,0.053,0.021,0.074,0.851,BUF
+147013,Eli Stowers,PHI,TE,8,0.0,,,,0.097,0.054,0.484,0.366,SF
+131911,Mark Redman,GB,TE,14,0.0,,,,0.067,0.044,0.067,0.822,HOU
+158317,Jack Endries,CIN,TE,10,0.0,,,,0.086,0.049,0.222,0.642,BAL
+144013,Gavin Bartholomew,MIN,TE,9,0.0,,,,0.088,0.088,0.325,0.5,NYJ
+146288,J. Michael Sturdivant,GB,WR,13,0.0,,,,0.192,0.41,0.397,0.0,HOU
+157080,Oscar Delp,NO,TE,14,0.0,,,,0.091,0.039,0.234,0.636,ATL
+124831,Jake Briningstool,KC,TE,15,0.0,,,,0.046,0.077,0.308,0.569,LAC
+146162,DJ Herman,MIA,WR,15,0.0,,,,0.111,0.143,0.238,0.508,BUF

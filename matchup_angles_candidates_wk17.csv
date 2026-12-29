@@ -19,7 +19,7 @@ SEA plays zone on 83% of dropbacks (4th most) and 14 of 15 opponents saw more zo
 2.78 YPRR (6th of 73 WRs) | 33% TPRR (5th) on 73 routes
 
 NE plays man on 30% of dropbacks (3rd most) and 14 of 15 opponents saw more man vs NE than in their other games",196,2027-01-03 20:20,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,5,74,0.224,18.0,254,zone rate,0.804,7,0.851,12 of 15,0.8,,70,0.412,3.17,"Khalil Shakir vs zone coverage
+17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,5,74,0.224,18.0,254,zone rate,0.804,7,0.851,12 of 15,0.8,,70,0.413,3.17,"Khalil Shakir vs zone coverage
 
 2.81 YPRR (5th of 74 WRs) | 22% TPRR (18th) on 254 routes
 
@@ -29,7 +29,7 @@ MIA plays zone on 80% of dropbacks (7th most) and 12 of 15 opponents saw more zo
 +0.52 EPA per dropback (2nd of 21 QBs) on 217 dropbacks | -0.60 under pressure
 
 CAR pressures on 33% of dropbacks (4th lowest) and 11 of 14 opponents were pressured less vs CAR than in their other games",235,2027-01-03 13:00,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Dalton Kincaid,TE,BUF,MIA,zone YPRR,2.14,4,28,0.194,13.0,211,zone rate,0.804,7,0.851,12 of 15,0.8,,66,0.164,2.68,"Dalton Kincaid vs zone coverage
+17,zone-beater vs zone-heavy defence,Dalton Kincaid,TE,BUF,MIA,zone YPRR,2.14,4,28,0.194,13.0,211,zone rate,0.804,7,0.851,12 of 15,0.8,,66,0.164,2.67,"Dalton Kincaid vs zone coverage
 
 2.14 YPRR (4th of 28 TEs) | 19% TPRR (13th) on 211 routes
 
@@ -39,7 +39,7 @@ MIA plays zone on 80% of dropbacks (7th most) and 12 of 15 opponents saw more zo
 1.81 YPRR (11th of 28 TEs) | 17% TPRR (22nd) on 163 routes
 
 MIN plays zone on 84% of dropbacks (2nd most) and 13 of 15 opponents saw more zone vs MIN than in their other games",206,2027-01-03 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,True
-17,man-beater vs man-heavy defence,T.J. Hockenson,TE,MIN,NYJ,man YPRR,1.99,3,28,0.205,10.0,83,man rate,0.277,5,0.259,10 of 15,0.67,,27,-0.093,2.44,"T.J. Hockenson vs man coverage
+17,man-beater vs man-heavy defence,T.J. Hockenson,TE,MIN,NYJ,man YPRR,1.99,3,28,0.205,10.0,83,man rate,0.277,5,0.259,10 of 15,0.67,,27,-0.092,2.44,"T.J. Hockenson vs man coverage
 
 1.99 YPRR (3rd of 28 TEs) | 20% TPRR (10th) on 83 routes
 
@@ -54,7 +54,7 @@ SEA plays zone on 83% of dropbacks (4th most) and 14 of 15 opponents saw more zo
 2.56 YPRR (7th of 74 WRs) | 22% TPRR (21st) on 288 routes
 
 HOU plays zone on 79% of dropbacks (8th most) and 9 of 15 opponents saw more zone vs HOU than in their other games",208,2027-01-04 20:15,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,SF,zone YPRR,1.9,9,28,0.23,5.0,152,zone rate,0.809,6,0.84,12 of 15,0.8,,2,-0.011,2.21,"Dallas Goedert vs zone coverage
+17,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,SF,zone YPRR,1.9,9,28,0.23,5.0,152,zone rate,0.809,6,0.84,12 of 15,0.8,,2,-0.01,2.21,"Dallas Goedert vs zone coverage
 
 1.90 YPRR (9th of 28 TEs) | 23% TPRR (5th) on 152 routes
 
@@ -64,16 +64,16 @@ SF plays zone on 81% of dropbacks (6th most) and 12 of 15 opponents saw more zon
 2.48 YPRR (9th of 74 WRs) | 24% TPRR (13th) on 309 routes
 
 HOU plays zone on 79% of dropbacks (8th most) and 9 of 15 opponents saw more zone vs HOU than in their other games",206,2027-01-04 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,False
+17,man-beater vs man-heavy defence,Colston Loveland,TE,CHI,DET,man YPRR,1.84,5,28,0.232,4.0,56,man rate,0.275,6,0.286,9 of 14,0.64,,91,0.626,2.13,"Colston Loveland vs man coverage
+
+1.84 YPRR (5th of 28 TEs) | 23% TPRR (4th) on 56 routes
+
+DET plays man on 28% of dropbacks (6th most) and 9 of 14 opponents saw more man vs DET than in their other games",203,2027-01-03 16:25,True,True,True,True,,pending sim_params_wk17.csv,True
 17,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,TB,zone YPRR,1.7,12,28,0.197,12.0,198,zone rate,0.835,3,0.854,12 of 15,0.8,,17,0.313,2.13,"Tyler Higbee vs zone coverage
 
 1.70 YPRR (12th of 28 TEs) | 20% TPRR (12th) on 198 routes
 
 TB plays zone on 84% of dropbacks (3rd most) and 12 of 15 opponents saw more zone vs TB than in their other games",204,2027-01-03 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,True
-17,man-beater vs man-heavy defence,Colston Loveland,TE,CHI,DET,man YPRR,1.84,5,28,0.232,4.0,56,man rate,0.274,6,0.286,9 of 14,0.64,,92,0.638,2.11,"Colston Loveland vs man coverage
-
-1.84 YPRR (5th of 28 TEs) | 23% TPRR (4th) on 56 routes
-
-DET plays man on 27% of dropbacks (6th most) and 9 of 14 opponents saw more man vs DET than in their other games",203,2027-01-03 16:25,True,True,True,True,,pending sim_params_wk17.csv,True
 17,QB clean pocket vs low-pressure defence,Josh Allen,QB,BUF,MIA,clean-pocket EPA/DB,0.38,6,21,,,341,pressure rate,0.338,8,0.333,10 of 15,0.67,,77,0.66,1.62,"Josh Allen from a clean pocket
 
 +0.38 EPA per dropback (6th of 21 QBs) on 341 dropbacks | -0.03 under pressure

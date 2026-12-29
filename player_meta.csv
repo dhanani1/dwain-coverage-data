@@ -9,6 +9,7 @@ player_id,position,team_name
 6332,QB,GB
 7032,G,GB
 7102,QB,MIN
+7229,OL,DET
 7323,QB,CHI
 7746,G,NE
 7786,OT,PHI
@@ -132,6 +133,7 @@ player_id,position,team_name
 29048,QB,SEA
 29049,WR,PIT
 29314,OL,SF
+29557,WR,DET
 30097,G,TEN
 32933,WR,PHI
 34579,WR,TB

@@ -1,1 +1,1 @@
-{"ok": false, "at_utc": "2026-12-29T15:28:56.787613+00:00", "error": "09:27:40 pulling plays\n09:27:44   -> 180 MB\n09:27:44 pulling offense\n09:27:47   -> 272 MB\n09:27:47 pulling defense\n09:27:49   -> 254 MB\n09:28:51 per-game splice: splicing 16 games from weeks [16]\n09:28:51 loading plays\n09:28:53 loading offense\n09:28:56 schedule clock: opponent week 17\nCHART COVERAGE HELD for Week 17: {'missing_finals': [], 'missing_charts': ['2026_16_NYG_DET'], 'pending_late': []}"}
+{"ok": true, "at_utc": "2026-12-29T16:24:10.376382+00:00", "week": 17}

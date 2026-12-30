@@ -9,12 +9,12 @@ CAR plays zone on 83% of dropbacks (5th most) and 11 of 14 opponents saw more zo
 2.80 YPRR (1st of 30 TEs) | 24% TPRR (4th) on 200 routes
 
 ARI plays zone on 85% of dropbacks (most in the NFL) and 14 of 15 opponents saw more zone vs ARI than in their other games",211,2027-01-03 16:05,True,True,True,True,pending sim_params_wk17.csv,True
-17,man-beater vs man-heavy defence,Pat Bryant,WR,DEN,NE,man YPRR,2.78,8,79,0.329,5.0,73,man rate,0.304,3,0.286,14 of 15,0.93,,83,0.267,3.43,"Pat Bryant vs man coverage
+17,man-beater vs man-heavy defence,Pat Bryant,WR,DEN,NE,man YPRR,2.78,8,79,0.329,5.0,73,man rate,0.304,3,0.286,14 of 15,0.93,,85,0.267,3.43,"Pat Bryant vs man coverage
 
 2.78 YPRR (8th of 79 WRs) | 33% TPRR (5th) on 73 routes
 
 NE plays man on 30% of dropbacks (3rd most) and 14 of 15 opponents saw more man vs NE than in their other games",196,2027-01-03 20:20,True,True,True,True,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,8,84,0.224,21.0,254,zone rate,0.804,7,0.851,12 of 15,0.8,,81,0.414,3.06,"Khalil Shakir vs zone coverage
+17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,8,84,0.224,21.0,254,zone rate,0.804,7,0.851,12 of 15,0.8,,82,0.414,3.06,"Khalil Shakir vs zone coverage
 
 2.81 YPRR (8th of 84 WRs) | 22% TPRR (21st) on 254 routes
 
@@ -34,7 +34,7 @@ MIA plays zone on 80% of dropbacks (7th most) and 12 of 15 opponents saw more zo
 1.84 YPRR (5th of 30 TEs) | 23% TPRR (4th) on 56 routes
 
 DET plays man on 28% of dropbacks (6th most) and 10 of 15 opponents saw more man vs DET than in their other games",204,2027-01-03 16:25,True,True,True,True,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Christian Watson,WR,GB,HOU,zone YPRR,2.56,10,84,0.219,25.0,288,zone rate,0.794,8,0.765,9 of 15,0.6,,86,-0.233,2.18,"Christian Watson vs zone coverage
+17,zone-beater vs zone-heavy defence,Christian Watson,WR,GB,HOU,zone YPRR,2.56,10,84,0.219,25.0,288,zone rate,0.794,8,0.765,9 of 15,0.6,,87,-0.233,2.18,"Christian Watson vs zone coverage
 
 2.56 YPRR (10th of 84 WRs) | 22% TPRR (25th) on 288 routes
 

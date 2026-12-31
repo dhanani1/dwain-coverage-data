@@ -19,8 +19,8 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 48236,Darnell Mooney,NYG,WR,13,2.0,15.0,0.0,"Kamari Lassiter, Josh Wallace",0.211,0.223,0.567,0.0,DAL
 97605,Rashee Rice,KC,WR,13,2.0,8.0,0.0,"Dax Hill, Davison Igbinosun",0.275,0.324,0.395,0.006,LAC
 151069,Malachi Fields,NYG,WR,15,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.349,0.223,0.0,DAL
-148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ATL
 156395,Omar Cooper Jr.,NYJ,WR,9,2.0,,,"Kalen King, Marcus Jones",0.227,0.162,0.605,0.005,MIN
+146760,Brian Thomas Jr.,JAX,WR,15,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.407,0.317,0.276,0.0,WAS
 145055,Emeka Egbuka,TB,WR,13,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.267,0.41,0.319,0.004,LAR
 84470,Amon-Ra St. Brown,DET,WR,15,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.274,0.269,0.453,0.004,CHI
 122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,GB
@@ -46,6 +46,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 99218,Treylon Burks,WAS,WR,12,1.0,8.0,0.0,Joshua Williams,0.381,0.384,0.235,0.0,JAX
 122676,Tre Harris,LAC,WR,11,1.0,17.0,0.0,Keionte Scott,0.279,0.297,0.424,0.0,KC
 97156,Isaiah Williams,NYJ,WR,14,1.0,11.0,0.0,Marcus Harris,0.19,0.273,0.53,0.008,MIN
+123101,Savion Williams,GB,WR,10,1.0,10.0,0.0,Roger McCreary,0.231,0.16,0.588,0.021,HOU
 12270,Kendrick Bourne,ARI,WR,8,1.0,16.0,0.0,Roger McCreary,0.153,0.136,0.712,0.0,LV
 129604,Roman Wilson,PIT,WR,11,1.0,13.0,0.0,Marcus Jones,0.224,0.298,0.478,0.0,TEN
 77965,Tutu Atwell,LAR,WR,12,1.0,10.0,0.0,Kalen King,0.168,0.27,0.561,0.0,TB
@@ -53,9 +54,9 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 162481,Denzel Boston,CLE,WR,14,1.0,,,Joshua Williams,0.493,0.4,0.108,0.0,IND
 158374,Germie Bernard,PIT,WR,15,1.0,,,Charles Woods,0.189,0.309,0.5,0.002,TEN
 156321,Chris Bell,MIA,WR,14,1.0,,,DJ Turner II,0.435,0.339,0.226,0.0,BUF
+148151,Bryce Lance,NO,WR,12,1.0,,,Asante Samuel Jr.,0.37,0.38,0.25,0.0,ATL
 143800,Dohnte Meyers,CIN,WR,15,1.0,,,Myles Harden,0.21,0.199,0.592,0.0,BAL
 123874,CJ Daniels,LAR,WR,8,1.0,,,Devon Witherspoon,0.489,0.367,0.144,0.0,TB
-146760,Brian Thomas Jr.,JAX,WR,15,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.407,0.317,0.276,0.0,WAS
 48164,Courtland Sutton,DEN,WR,15,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.36,0.379,0.262,0.0,NE
 109811,Andrei Iosivas,CIN,WR,7,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.325,0.306,0.369,0.0,BAL
 48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,DEN
@@ -135,7 +136,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 100632,Puka Nacua,LAR,WR,7,0.0,16.0,0.0,,0.268,0.456,0.272,0.004,TB
 35883,Dawson Knox,BUF,TE,15,0.0,17.0,0.0,,0.061,0.102,0.265,0.571,MIA
 47272,Dallas Goedert,PHI,TE,10,0.0,15.0,0.0,,0.046,0.067,0.353,0.534,SF
-123101,Savion Williams,GB,WR,10,0.0,10.0,0.0,,0.231,0.16,0.588,0.021,HOU
 84006,Brevyn Spann-Ford,DAL,TE,15,0.0,16.0,0.0,,0.03,0.034,0.364,0.572,NYG
 124044,Darnell Washington,PIT,TE,15,0.0,16.0,0.0,,0.026,0.026,0.328,0.621,TEN
 144046,Oronde Gadsden II,LAC,TE,15,0.0,15.0,0.0,,0.098,0.179,0.35,0.372,KC

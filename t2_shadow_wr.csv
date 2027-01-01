@@ -7,13 +7,11 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 84270,Ja'Marr Chase,CIN,WR,16,3.0,16.0,2.0,"Nate Wiggins, Cam Taylor-Britt, Mansoor Delane, Christian Benford",0.393,0.345,0.262,0.0,BAL
 61398,Justin Jefferson,MIN,WR,14,3.0,17.0,2.0,"Christian Gonzalez, Charvarius Ward, Kool-Aid McKinstry, Amik Robertson",0.457,0.358,0.185,0.0,NYJ
 97405,Garrett Wilson,NYJ,WR,14,3.0,7.0,1.0,"Christian Gonzalez, Pat Surtain II",0.415,0.361,0.223,0.0,MIN
-146760,Brian Thomas Jr.,JAX,WR,15,2.0,14.0,4.0,"Joshua Williams, Christian Gonzalez, Pat Surtain II, Charvarius Ward",0.407,0.317,0.276,0.0,WAS
 8688,Davante Adams,LAR,WR,6,2.0,14.0,4.0,"Pat Surtain II, Greg Newsome II, Nate Wiggins, Charvarius Ward",0.569,0.276,0.155,0.0,TB
 8642,Mike Evans,SF,WR,11,2.0,8.0,3.0,"Trent McDuffie, Josh Jobe, Rasul Douglas, Sauce Gardner",0.432,0.354,0.214,0.0,PHI
 84329,Romeo Doubs,NE,WR,10,2.0,16.0,3.0,"Maxwell Hairston, Jamel Dean, D.J. Reed, Isaiah Rodgers",0.607,0.304,0.089,0.0,DEN
 84355,Chris Olave,NO,WR,15,2.0,16.0,1.0,"Mike Jackson, DJ Turner II, Christian Benford",0.365,0.391,0.244,0.0,ATL
 129758,Jaxon Smith-Njigba,SEA,WR,15,2.0,17.0,1.0,"Trent McDuffie, Christian Gonzalez, A.J. Terrell",0.39,0.333,0.278,0.0,CAR
-157263,Elic Ayomanor,TEN,WR,15,2.0,16.0,1.0,"Rasul Douglas, Greg Newsome II, Riley Moss",0.414,0.412,0.169,0.005,PIT
 104155,Demario Douglas,NE,WR,15,2.0,17.0,1.0,"Jourdan Lewis, Devon Witherspoon, Jalen Ramsey",0.092,0.112,0.796,0.0,DEN
 146712,Adonai Mitchell,NYJ,WR,11,2.0,16.0,1.0,"Carlton Davis III, Riley Moss, Mike Hughes",0.377,0.423,0.194,0.006,MIN
 63707,Rashid Shaheed,SEA,WR,13,2.0,18.0,1.0,"Renardo Green, Carlton Davis III, Mike Hughes",0.345,0.372,0.284,0.0,CAR
@@ -22,6 +20,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 151069,Malachi Fields,NYG,WR,15,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.349,0.223,0.0,DAL
 148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ATL
 156395,Omar Cooper Jr.,NYJ,WR,9,2.0,,,"Kalen King, Marcus Jones",0.227,0.162,0.605,0.005,MIN
+146760,Brian Thomas Jr.,JAX,WR,15,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.407,0.317,0.276,0.0,WAS
 145055,Emeka Egbuka,TB,WR,13,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.267,0.41,0.319,0.004,LAR
 84470,Amon-Ra St. Brown,DET,WR,15,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.274,0.269,0.453,0.004,CHI
 122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,GB
@@ -33,6 +32,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 158735,Tetairoa McMillan,CAR,WR,15,1.0,17.0,1.0,"Pat Surtain II, A.J. Terrell",0.415,0.315,0.27,0.0,SEA
 143068,Jalen Coker,CAR,WR,14,1.0,11.0,1.0,"Byron Murphy Jr., Jarvis Brownlee Jr.",0.285,0.272,0.442,0.0,SEA
 61103,Jerry Jeudy,CLE,WR,15,1.0,17.0,1.0,"Asante Samuel Jr., D.J. Reed",0.319,0.398,0.283,0.0,IND
+157263,Elic Ayomanor,TEN,WR,15,1.0,16.0,1.0,"Greg Newsome II, Riley Moss",0.414,0.412,0.169,0.005,PIT
 145598,Konata Mumpfield,LAR,WR,15,1.0,16.0,1.0,"Nehemiah Pritchett, A.J. Terrell",0.342,0.345,0.314,0.0,TB
 61107,Tyrell Shavers,BUF,WR,6,1.0,16.0,1.0,"Charles Woods, Jack Jones",0.379,0.258,0.288,0.076,MIA
 156165,Matthew Golden,GB,WR,15,1.0,14.0,0.0,Christian Gonzalez,0.394,0.377,0.229,0.0,HOU
@@ -239,7 +239,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 129676,Nate Boerkircher,JAX,TE,15,0.0,,,,0.064,0.064,0.172,0.701,WAS
 145090,Harrison Wallace III,ARI,WR,6,0.0,,,,0.264,0.257,0.472,0.007,LV
 145107,Deion Burks,IND,WR,14,0.0,,,,0.355,0.319,0.319,0.007,CLE
-129581,Matthew Hibner,BAL,TE,15,0.0,,,,0.09,0.104,0.134,0.672,CIN
+129581,Matthew Hibner,BAL,TE,15,0.0,,,,0.09,0.105,0.135,0.669,CIN
 100894,Jacob Cowing,SF,WR,12,0.0,,,,0.385,0.256,0.359,0.0,PHI
 147570,Josh Cuevas,BAL,TE,16,0.0,,,,0.145,0.182,0.336,0.336,CIN
 162739,Colbie Young,CIN,WR,12,0.0,,,,0.243,0.234,0.505,0.019,BAL

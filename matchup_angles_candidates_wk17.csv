@@ -1,27 +1,27 @@
 week,type,player,pos,team,opp,player_stat,player_value,player_rank,player_pool,tprr,tprr_rank,sample_routes,def_stat,def_value,def_rank,forecast_rate,consistency,consistency_share,def_absences,matchup_score,pure_matchup_sim,strength,tweet,chars,kickoff_et,pre_kickoff,official_fixture,score_agrees,publish,hold_reason,defender_availability,best_for_defence
-17,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,CAR,zone YPRR,4.32,1,82,0.332,1.0,244,zone rate,0.83,5,0.867,11 of 14,0.79,,96,-0.175,5.39,"Jaxon Smith-Njigba vs zone coverage
+17,zone-beater vs zone-heavy defence,Jaxon Smith-Njigba,WR,SEA,CAR,zone YPRR,4.32,1,80,0.332,1.0,244,zone rate,0.83,5,0.867,11 of 14,0.79,,96,-0.175,5.47,"Jaxon Smith-Njigba vs zone coverage
 
-4.32 YPRR (1st of 82 WRs) | 33% TPRR (1st) on 244 routes
+4.32 YPRR (1st of 80 WRs) | 33% TPRR (1st) on 244 routes
 
 CAR plays zone on 83% of dropbacks (5th most) and 11 of 14 opponents saw more zone vs CAR than in their other games",210,2027-01-03 13:00,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Brock Bowers,TE,LV,ARI,zone YPRR,2.8,1,30,0.245,4.0,200,zone rate,0.847,1,0.871,14 of 15,0.93,,93,0.48,5.08,"Brock Bowers vs zone coverage
+17,zone-beater vs zone-heavy defence,Brock Bowers,TE,LV,ARI,zone YPRR,2.8,1,30,0.245,4.0,200,zone rate,0.847,1,0.871,14 of 15,0.93,,92,0.48,5.08,"Brock Bowers vs zone coverage
 
 2.80 YPRR (1st of 30 TEs) | 24% TPRR (4th) on 200 routes
 
 ARI plays zone on 85% of dropbacks (most in the NFL) and 14 of 15 opponents saw more zone vs ARI than in their other games",211,2027-01-03 16:05,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,SEA,zone YPRR,2.61,9,82,0.227,20.0,322,zone rate,0.832,4,0.878,14 of 15,0.93,,43,-1.487,3.43,"Tetairoa McMillan vs zone coverage
+17,zone-beater vs zone-heavy defence,Tetairoa McMillan,WR,CAR,SEA,zone YPRR,2.61,8,80,0.227,19.0,322,zone rate,0.832,4,0.878,14 of 15,0.93,,41,-1.487,3.48,"Tetairoa McMillan vs zone coverage
 
-2.61 YPRR (9th of 82 WRs) | 23% TPRR (20th) on 322 routes
+2.61 YPRR (8th of 80 WRs) | 23% TPRR (19th) on 322 routes
 
 SEA plays zone on 83% of dropbacks (4th most) and 14 of 15 opponents saw more zone vs SEA than in their other games",210,2027-01-03 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,True
-17,man-beater vs man-heavy defence,Pat Bryant,WR,DEN,NE,man YPRR,2.78,9,76,0.329,5.0,73,man rate,0.304,3,0.286,14 of 15,0.93,,83,0.265,3.41,"Pat Bryant vs man coverage
+17,man-beater vs man-heavy defence,Pat Bryant,WR,DEN,NE,man YPRR,2.78,8,74,0.329,5.0,73,man rate,0.304,3,0.286,14 of 15,0.93,,81,0.265,3.45,"Pat Bryant vs man coverage
 
-2.78 YPRR (9th of 76 WRs) | 33% TPRR (5th) on 73 routes
+2.78 YPRR (8th of 74 WRs) | 33% TPRR (5th) on 73 routes
 
 NE plays man on 30% of dropbacks (3rd most) and 14 of 15 opponents saw more man vs NE than in their other games",196,2027-01-03 20:20,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,7,82,0.224,21.0,254,zone rate,0.804,7,0.851,13 of 15,0.87,,82,0.412,3.17,"Khalil Shakir vs zone coverage
+17,zone-beater vs zone-heavy defence,Khalil Shakir,WR,BUF,MIA,zone YPRR,2.81,6,80,0.224,20.0,254,zone rate,0.804,7,0.851,13 of 15,0.87,,80,0.412,3.22,"Khalil Shakir vs zone coverage
 
-2.81 YPRR (7th of 82 WRs) | 22% TPRR (21st) on 254 routes
+2.81 YPRR (6th of 80 WRs) | 22% TPRR (20th) on 254 routes
 
 MIA plays zone on 80% of dropbacks (7th most) and 13 of 15 opponents saw more zone vs MIA than in their other games",206,2027-01-03 13:00,True,True,True,True,,pending sim_params_wk17.csv,True
 17,QB clean pocket vs low-pressure defence,Sam Darnold,QB,SEA,CAR,clean-pocket EPA/DB,0.52,2,22,,,217,pressure rate,0.334,4,0.36,11 of 14,0.79,,95,-0.214,2.99,"Sam Darnold from a clean pocket
@@ -34,7 +34,7 @@ CAR pressures on 33% of dropbacks (4th lowest) and 11 of 14 opponents were press
 2.14 YPRR (4th of 30 TEs) | 19% TPRR (13th) on 211 routes
 
 MIA plays zone on 80% of dropbacks (7th most) and 13 of 15 opponents saw more zone vs MIA than in their other games",207,2027-01-03 13:00,True,True,True,True,,pending sim_params_wk17.csv,False
-17,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,SEA,zone YPRR,1.8,12,30,0.158,24.0,177,zone rate,0.832,4,0.878,14 of 15,0.93,,10,-0.764,2.61,"Darren Waller vs zone coverage
+17,zone-beater vs zone-heavy defence,Darren Waller,TE,CAR,SEA,zone YPRR,1.8,12,30,0.158,24.0,177,zone rate,0.832,4,0.878,14 of 15,0.93,,9,-0.764,2.61,"Darren Waller vs zone coverage
 
 1.80 YPRR (12th of 30 TEs) | 16% TPRR (24th) on 177 routes
 
@@ -54,7 +54,7 @@ NYJ plays man on 28% of dropbacks (5th most) and 10 of 15 opponents saw more man
 1.67 YPRR (15th of 30 TEs) | 19% TPRR (16th) on 194 routes
 
 SEA plays zone on 83% of dropbacks (4th most) and 14 of 15 opponents saw more zone vs SEA than in their other games",207,2027-01-03 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,False
-17,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,SF,zone YPRR,1.9,9,30,0.23,5.0,152,zone rate,0.809,6,0.84,12 of 15,0.8,,4,0.001,2.24,"Dallas Goedert vs zone coverage
+17,zone-beater vs zone-heavy defence,Dallas Goedert,TE,PHI,SF,zone YPRR,1.9,9,30,0.23,5.0,152,zone rate,0.809,6,0.84,12 of 15,0.8,,4,0.002,2.24,"Dallas Goedert vs zone coverage
 
 1.90 YPRR (9th of 30 TEs) | 23% TPRR (5th) on 152 routes
 
@@ -64,19 +64,19 @@ SF plays zone on 81% of dropbacks (6th most) and 12 of 15 opponents saw more zon
 1.84 YPRR (5th of 30 TEs) | 23% TPRR (4th) on 56 routes
 
 DET plays man on 28% of dropbacks (6th most) and 10 of 15 opponents saw more man vs DET than in their other games",204,2027-01-03 16:25,True,True,True,True,,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Christian Watson,WR,GB,HOU,zone YPRR,2.56,10,82,0.219,25.0,288,zone rate,0.794,8,0.765,9 of 15,0.6,,83,-0.237,2.16,"Christian Watson vs zone coverage
+17,zone-beater vs zone-heavy defence,Christian Watson,WR,GB,HOU,zone YPRR,2.56,9,80,0.219,23.0,288,zone rate,0.794,8,0.765,9 of 15,0.6,,82,-0.236,2.21,"Christian Watson vs zone coverage
 
-2.56 YPRR (10th of 82 WRs) | 22% TPRR (25th) on 288 routes
+2.56 YPRR (9th of 80 WRs) | 22% TPRR (23rd) on 288 routes
 
-HOU plays zone on 79% of dropbacks (8th most) and 9 of 15 opponents saw more zone vs HOU than in their other games",209,2027-01-04 20:15,True,True,True,True,,pending sim_params_wk17.csv,True
+HOU plays zone on 79% of dropbacks (8th most) and 9 of 15 opponents saw more zone vs HOU than in their other games",208,2027-01-04 20:15,True,True,True,True,,pending sim_params_wk17.csv,True
 17,zone-beater vs zone-heavy defence,Tyler Higbee,TE,LAR,TB,zone YPRR,1.7,13,30,0.197,12.0,198,zone rate,0.835,3,0.854,12 of 15,0.8,,19,0.33,2.16,"Tyler Higbee vs zone coverage
 
 1.70 YPRR (13th of 30 TEs) | 20% TPRR (12th) on 198 routes
 
 TB plays zone on 84% of dropbacks (3rd most) and 12 of 15 opponents saw more zone vs TB than in their other games",204,2027-01-03 13:00,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,True
-17,zone-beater vs zone-heavy defence,Matthew Golden,WR,GB,HOU,zone YPRR,2.48,12,82,0.236,16.0,309,zone rate,0.794,8,0.765,9 of 15,0.6,,5,-0.227,2.05,"Matthew Golden vs zone coverage
+17,zone-beater vs zone-heavy defence,Matthew Golden,WR,GB,HOU,zone YPRR,2.48,11,80,0.236,15.0,309,zone rate,0.794,8,0.765,9 of 15,0.6,,5,-0.227,2.1,"Matthew Golden vs zone coverage
 
-2.48 YPRR (12th of 82 WRs) | 24% TPRR (16th) on 309 routes
+2.48 YPRR (11th of 80 WRs) | 24% TPRR (15th) on 309 routes
 
 HOU plays zone on 79% of dropbacks (8th most) and 9 of 15 opponents saw more zone vs HOU than in their other games",207,2027-01-04 20:15,True,True,False,False,Matchup Score below 60,pending sim_params_wk17.csv,False
 17,man-beater vs man-heavy defence,Trey McBride,TE,ARI,LV,man YPRR,1.39,13,30,0.229,5.0,144,man rate,0.27,7,0.314,11 of 15,0.73,,40,0.19,1.55,"Trey McBride vs man coverage

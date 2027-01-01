@@ -20,7 +20,6 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 151069,Malachi Fields,NYG,WR,15,2.0,,,"Tariq Woolen, Jaylen Watson",0.428,0.349,0.223,0.0,DAL
 148151,Bryce Lance,NO,WR,12,2.0,,,"Asante Samuel Jr., D.J. Reed",0.37,0.38,0.25,0.0,ATL
 156395,Omar Cooper Jr.,NYJ,WR,9,2.0,,,"Kalen King, Marcus Jones",0.227,0.162,0.605,0.005,MIN
-146760,Brian Thomas Jr.,JAX,WR,15,1.0,14.0,4.0,"Joshua Williams, Pat Surtain II, Charvarius Ward, Josh Jobe",0.407,0.317,0.276,0.0,WAS
 145055,Emeka Egbuka,TB,WR,13,1.0,17.0,2.0,"DJ Turner II, Christian Gonzalez, Kamari Lassiter",0.267,0.41,0.319,0.004,LAR
 84470,Amon-Ra St. Brown,DET,WR,15,1.0,17.0,2.0,"Christian Gonzalez, Byron Murphy Jr., Trent McDuffie",0.274,0.269,0.453,0.004,CHI
 122518,Xavier Hutchinson,HOU,WR,15,1.0,17.0,2.0,"Jourdan Lewis, Cam Hart, Jalyn Armour-Davis",0.169,0.165,0.661,0.005,GB
@@ -56,6 +55,7 @@ player_id,Player,Team,Pos,2026 G,2026 Times Shadowed,2025 G,2025 Times Shadowed,
 156321,Chris Bell,MIA,WR,14,1.0,,,DJ Turner II,0.435,0.339,0.226,0.0,BUF
 143800,Dohnte Meyers,CIN,WR,16,1.0,,,Myles Harden,0.204,0.201,0.595,0.0,BAL
 123874,CJ Daniels,LAR,WR,8,1.0,,,Devon Witherspoon,0.489,0.367,0.144,0.0,TB
+146760,Brian Thomas Jr.,JAX,WR,15,0.0,14.0,4.0,"Pat Surtain II, Charvarius Ward, Josh Jobe, Kamari Lassiter",0.407,0.317,0.276,0.0,WAS
 48164,Courtland Sutton,DEN,WR,15,0.0,17.0,3.0,"Derek Stingley Jr., Sauce Gardner, Quinyon Mitchell",0.36,0.379,0.262,0.0,NE
 109811,Andrei Iosivas,CIN,WR,8,0.0,17.0,3.0,"Brandin Echols, Ja'Quan McMillian, Myles Harden",0.303,0.292,0.405,0.0,BAL
 48327,A.J. Brown,NE,WR,4,0.0,15.0,3.0,"Rock Ya-Sin, Paulson Adebo, Pat Surtain II",0.567,0.298,0.135,0.0,DEN
